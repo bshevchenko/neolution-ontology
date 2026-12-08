@@ -1,6 +1,6 @@
 <sub>🌐 **English** | [Русский](./GENESIS.ru.md)</sub>
 
-[Ontology](./README.md) · **Invisible College 2.0: Manifesto & Architecture** · [Support & Live Interaction](./SUPPORT.md)
+[Ontology](./README.md) · **Invisible College 2.0: Manifesto & Architecture** · [Mathematical Appendix (Lean 4)](./formal/README.md) · [Support & Live Interaction](./SUPPORT.md)
 
 # THE INVISIBLE COLLEGE 2.0: Manifesto & Genesis Architecture (`GENESIS.md`)
 

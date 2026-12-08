@@ -1,6 +1,6 @@
 <sub>🌐 **English** | [Русский](./SUPPORT.ru.md)</sub>
 
-[Ontology](./README.md) · [Invisible College 2.0: Manifesto & Architecture](./GENESIS.md) · **Support & Live Interaction**
+[Ontology](./README.md) · [Invisible College 2.0: Manifesto & Architecture](./GENESIS.md) · [Mathematical Appendix (Lean 4)](./formal/README.md) · **Support & Live Interaction**
 
 # Contact, Live Interaction & Research Patronage
 

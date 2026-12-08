@@ -1,0 +1,6 @@
+name = "NEOlution"
+version = "0.1.0"
+defaultTargets = ["NEOlution"]
+
+[[lean_lib]]
+name = "NEOlution"
