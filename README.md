@@ -179,7 +179,7 @@ The 8-limbed system of Ashtanga operates as this full-stack protocol of intentio
    * *Ahimsa (non-harming):* in the fabric of nature, the destruction of forms is inevitable, and surgically precise forceful action can serve higher ahimsa (preserving the Whole).
    * *Satya (truthfulness):* formal falsehood at the level of words can serve higher truth (protecting life and essence).
    * *Asteya (non-stealing):* removing resources from a destructive ego can serve the restoration of balance.
-   * *Brahmacharya:* not reducible to mechanical celibacy—intimacy and sex can serve brahmacharya, whose essence is conserving and directing vital energy rather than dissipating it.
+   * *Brahmacharya:* not mechanical celibacy—intimacy and sex can serve brahmacharya, whose essence is conserving and directing vital energy rather than dissipating it.
    * *Aparigraha (non-possessiveness):* the capacity to hold and steward any form or resource without being possessed by it.
 2. **Niyama / Somatic and Psychic Calibration** (ontological keys of the Yoga Sutras, Chapter II, 2.32, 2.40–2.45 [29]):
    * *Saucha (purification):* disidentification from the physical spacesuit—cooling the obsession with one's own body and contact with other bodies (a direct strike at the root of somatic *addiction* in Node 3).
