@@ -305,7 +305,7 @@
 **2.45.** From surrender to *Ishvara* — perfection of *samadhi*.
 > `samādhi-siddhir īśvara-praṇidhānāt`
 
-**2.46.** *Asana* is a steady and comfortable posture [of the body].
+**2.46.** *Asana* is a steady and comfortable posture.
 > `sthira-sukham āsanam`
 
 **2.47.** [*Asana* is attained] through the relaxation of effort and *samapatti* with the infinite.
