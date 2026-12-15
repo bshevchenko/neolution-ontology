@@ -7,26 +7,30 @@
       "name": "Shevchenko-Bogdanov, Boris"
     }
   ],
-  "description": "An integral scientific-philosophical synthesis unifying empirical findings in neurobiology, quantum contextuality, information theory, and metamathematics with classical consciousness mechanics (Samkhya, Patanjali's Yoga Sutras, Advaita). The preprint demonstrates that the human brain functions not as a generator of consciousness, but as a reductive filter operating on the biochemical principle of progressive addiction, and outlines a deterministic biomechanical protocol for releasing this filter. Alongside the core ontology, the repository specifies the Invisible College 2.0 Consortium (GENESIS.md) and its active contextual ledger (KARMA.md): a post-Cartesian, fractal organizational architecture of autonomous 12+1 cells governed by consent, subsidiarity, an open-protocol shared AI coordination layer, and cryptographically witnessed plain-text reputation without central hierarchies or speculative tokens.",
+  "description": "<p>Contemporary science and the philosophy of mind face three converging impasses. Causal analysis and neurobiology undermine autonomous, uncaused \"free will,\" yet within 19th-century reductive materialism they leave the subject trapped in existential nihilism and learned helplessness. Quantum physics rules out local realism and non-contextual hidden variables yet halts before subjective experience (<em>qualia</em>). Meanwhile, addiction medicine and psychotherapy attempt to resolve craving and suffering strictly inside the brain's dopaminergic and cognitive loops, while purely conceptual models of mind encounter self-referential closure (Gödel, Tarski) and the syntax–semantics and explanatory gaps (Shannon, Searle, Chalmers).</p><p><strong>NEOlution</strong> presents a unified, post-Cartesian ontological framework integrating empirical findings from neurobiology and quantum physics with formal results from contextuality, information theory, and metamathematics, alongside classical Indian philosophies of consciousness (<em>Samkhya</em>, Patanjali's <em>Yoga Sutras</em>, <em>Advaita</em>). Drawing on clinical and neurobiological phenomena—including Default Mode Network suppression, acquired savantism, global 40 Hz gamma synchrony, and top-down physiological and bioelectric regulation—it models the brain not as a generator of consciousness, but as a reductive filter sustained by chronic dopaminergic scarcity (structural addiction). Because a conceptual mind cannot escape its own syntactic closure through intellect or willpower alone, the preprint outlines a deterministic psychophysiological protocol for disidentifying from the acquired ego-filter. Combining direct relinquishment of executive control with bottom-up somatic and attentional calibration modeled on post-isometric relaxation, it frames this shift as a post-biological stage in the unfolding of consciousness.</p><p>Maintained in synchronized English and Russian editions, the repository includes:</p><ul><li><strong>Conceptual Preprint (<code>README.md</code>):</strong> the full five-node ontological synthesis integrating interdisciplinary empirical, formal, and philosophical literature.</li><li><strong>Machine-Checked Mathematical Appendix (<code>formal/</code>):</strong> zero-dependency Lean 4 proofs (no Mathlib, zero <code>sorry</code>, zero custom axioms) of the cited deductive no-go premises—volitional regress, Peres–Mermin contextuality, Bell–CHSH non-locality, quantum non-separability, and Lawvere–Tarski undefinability—explicitly verifying only these formal premises (not empirical or ontological bridges) and stopping at the boundary of formal syntax.</li><li><strong>Patanjali's <em>Yoga Sutras</em> (<code>patanjali/</code>):</strong> the complete 195-sutra Sanskrit text with a translation grounded in Paninian grammar (Chapters I–II complete; Chapters III–IV partially translated), stripped of later commentarial accretions.</li><li><strong>Invisible College 2.0 (<code>GENESIS.md</code>):</strong> a manifesto and decentralized research-community architecture inspired by the 17th-century Invisible College, combining first-principles inquiry-based education, cooperative physical infrastructure, autonomous Dunbar-capped cells governed by consent and an open-protocol AI coordination layer, and a Git-based, cryptographically witnessed plain-text contribution ledger without central hierarchies or speculative tokens.</li><li><strong>Unified Visual Mindmap (<code>mindmap/</code>):</strong> bilingual maps in Markdown and XMind uniting the ontology, <em>Yoga Sutras</em>, and Invisible College 2.0 architecture.</li></ul>",
   "keywords": [
     "ontology",
+    "philosophy of mind",
     "consciousness",
+    "hard problem of consciousness",
+    "post-Cartesian philosophy",
+    "free will",
+    "determinism",
+    "quantum foundations",
     "quantum contextuality",
     "neurobiology",
     "default mode network",
-    "determinism",
-    "analytical idealism",
+    "filter theory of consciousness",
+    "addiction",
+    "metamathematics",
+    "formal verification",
+    "Lean 4",
     "non-duality",
     "Patanjali",
-    "incompleteness theorem",
-    "invisible college",
-    "decentralized science",
-    "consent governance",
-    "organizational architecture",
-    "reputation ledger",
-    "ai coordination",
-    "panini",
-    "post-cartesian"
+    "Yoga Sutras",
+    "Panini",
+    "Invisible College",
+    "decentralized science"
   ],
   "license": "cc-by-4.0"
 }
