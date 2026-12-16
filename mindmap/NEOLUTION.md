@@ -1,5 +1,5 @@
 ---
-title: ∞ NEOlution
+title: ∞ Neolution
 markmap:
   foldLevel: 2
   layout: two-sided
@@ -837,6 +837,7 @@ markmap:
       - Christopher Wren (from the 1650s) — renowned English architect and astronomer (rebuilding of London after the 1666 Fire, St. Paul's Cathedral)
       - Robert Hooke (from the 1650s) — polymath engineer and first Curator of Experiments (Hooke's law of elasticity, discovery of the biological "cell" under the microscope, balance spring for accurate timekeeping)
       - Isaac Newton (later) — classical mechanics, universal gravitation, optics, calculus
+    - November 28, 1660: 12 of its practitioners met at Gresham College after a lecture by Christopher Wren and founded the Royal Society of London
     - Royal Society motto (1662) — *Nullius in verba* ("take nobody's word for it — verify through direct experience")
     - Meaning of the name "Invisible College"
       - "Invisible" — at the outset, no physical building, no dean's office, and no state budget
@@ -851,7 +852,7 @@ markmap:
       - The *Register Book*
         - The Royal Society's single manuscript ledger recording experiments, protocols, and authorship (open memory where verifiable results carried weight, not university titles)
       - From fundamental science to rebuilding the world (1666)
-        - After the Great Fire of London (1666), practitioners from this circle (Wren as Surveyor-General of the King's Works, Hooke as City Surveyor) designed and led the capital's reconstruction
+        - After the Great Fire of London (1666), practitioners from this circle (Wren—appointed a King's Commissioner for Rebuilding London and, from 1669, Surveyor-General of the King's Works—and Hooke as City Surveyor) designed and led the capital's reconstruction
         - Limit: economics remained tied to royal appointments, and the Society itself soon hardened into status bureaucracy
   - Synthesis of two historical lessons
     - East (Vidyaranya, see "Diagnosis")
@@ -872,7 +873,7 @@ markmap:
       - Anyone honestly auditing their own reactive automatisms in real time
   - Three inseparable layers
     - You cannot build a healthy autonomous environment by populating it with minds running legacy, conflict-driven firmware
-    - Ontological foundation — NEOlution (see "Diagnosis" and "Mechanics of Liberation")
+    - Ontological foundation — Neolution (see "Diagnosis" and "Mechanics of Liberation")
       - R&D Front #1 — scientific proof of the soul (*prana* as an organizing field; see "Diagnosis" → "Biophysical interface between soul and body")
         - Strategy: don't build labs from scratch — connect existing breakthrough teams and drive independent replications within a single framework
         - Where it leads
@@ -959,8 +960,8 @@ markmap:
       - We don't collect credentials — we gather mature people ready to inquire
       - The settlements themselves become a natural continuation of *Disciple* in shared daily life, craft, and practice
   - Buckminster Fuller's Geodesic Domes
-    - Spherical geometry and the principle of *tensegrity*
-      - Structural integrity through balanced tension without internal load-bearing pillars
+    - Spherical geometry and triangulated geodesic shell
+      - Distributes loads evenly across the entire lattice without internal load-bearing pillars
     - Living nature rarely builds out of rectangular boxes — from living cells to whole organisms, spheres, arches, and smooth curves predominate
     - Engineering and physiological advantages
       - Minimum surface area for maximum internal volume
@@ -1017,7 +1018,7 @@ markmap:
     - Hard ceiling of ~150 active participants (most coherent at 15–50)
     - No boss–subordinate hierarchy — the difference between the core and everyone else is depth of commitment, not rank
     - Core: up to 12 Core Maintainers + 13th node (shared Consortium AI)
-      - Admitted via the cell's multi-signature based on verifiable ledger history
+      - Admitted via M-of-N cryptographic attestation by the cell's maintainers based on verifiable ledger history
       - Act as direct executors and custodians of the cell
         - Hold the cell's local keys
         - Verify ledger entries
@@ -1072,8 +1073,8 @@ markmap:
     - Changes within the Council's mandate operate by consent, not majority vote
       - An objection window opens
         - AI flags noise and logical collisions for transparent human review, without unilateral veto power
-      - Once the window closes with no unresolved valid objections, the Council executes the merge via M-of-N multi-signature
-        - Cryptographic signature threshold (e.g., 7 of 12 maintainers): M > 1 prevents unilateral action; M < N prevents paralysis when some maintainers are offline
+      - Once the window closes with no unresolved valid objections, the Council executes the change via M-of-N cryptographic attestation
+        - Cryptographic threshold recorded directly in the portable Git history (e.g., 7 of 12 maintainers): M > 1 prevents unilateral action; M < N prevents paralysis when some maintainers are offline
     - In an irreconcilable split, any cell retains the unconditional right to `git fork` (an independent branch with full history)
 - Contextual Karma and Indestructible Ledger (`KARMA.md`)
   - Why modern cooperatives and decentralized organizations (DAOs) failed
@@ -1113,7 +1114,7 @@ markmap:
   - Technical indestructibility of the ledger (engineering minimalism over blockchain)
     - 1\. Git cryptographic chain and `Signed Commits`
       - Git as a directed acyclic graph (Merkle tree): every change's cryptographic hash mathematically incorporates all prior history
-      - Entries are signed with participants' private keys (`SSH`/`GPG`, `Verified` status), while merge commits are sealed by Core Maintainers
+      - Entries are signed with participants' private keys (`SSH`/`GPG`, `Verified` status), while merge commits are locally signed by Core Maintainers (never unsigned or left solely to a host's web-UI key)
       - Silently forging a signature or rewriting the past retroactively is technically impossible
     - 2\. Decentralized storage via `git clone`
       - The plain-text ledger weighs just a few kilobytes and clones onto any computer or phone
@@ -1128,11 +1129,13 @@ markmap:
       - Witnessed attestation (no self-certification)
         - Outside initial single-key Phase 0 bootstrap (before the first peers join), a `KARMA` entry is valid only when cryptographically signed in Git history by at least one witness
         - A witness either commits the entry directly or adds a confirming commit before merge
-      - Scoped merge authority (`CODEOWNERS` + `Branch Protection` — path-based merge rules)
-        - Local level (cells): after mitosis, each cell's Core Maintainers hold autonomous M-of-N merge authority strictly within their own `<Cell_ID>` namespace (`cells/cell-0/`, `cells/cell-1/`, etc.)
-        - Global level (Council): files in the Council's mandate (root DNA, `CODEOWNERS`, open AI protocol, `<Cell_ID>` registration) are protected by the consent rule and Council multi-signature
+      - Scoped merge authority and portable M-of-N attestation
+        - Host layer (`CODEOWNERS` + `Branch Protection`): path-based M-of-N review approvals separating local execution from global governance
+          - Local level (cells): after mitosis, each cell's Core Maintainers hold autonomous merge authority strictly within their own `<Cell_ID>` namespace (`cells/cell-0/`, `cells/cell-1/`, etc.)
+          - Global level (Council): files in the Council's mandate (root DNA, `CODEOWNERS`, open AI protocol, `<Cell_ID>` registration) require Council approval after the consent objection window closes unblocked
+        - Portable Git-graph layer: because host PR approvals live outside Git and native Git attaches only one SSH/GPG signature per commit, verifiable M-of-N thresholds in Git history itself are sealed either by M individually signed attestation commits before merge or via a dedicated Git cryptographic policy layer (such as `gittuf`)
   - Active ledger (`KARMA.md`)
-    - Every line records a real contribution (sealed in Git by a witness signature) and includes
+    - Every line records a real contribution (sealed in Git by a witness signature once the initial single-key Phase 0 bootstrap concludes) and includes
       - Date
       - Participant identifier
       - `<Witnesses>` field (counterparties or observers)
