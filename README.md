@@ -2,9 +2,9 @@
 
 **Ontology** · [Invisible College 2.0: Manifesto & Architecture](./GENESIS.md) · [Mathematical Appendix (Lean 4)](./formal/README.md) · [Support & Live Interaction](./SUPPORT.md)
 
-# ∞ NEOlution: An Ontological Framework and Mechanics of Transcending the Brain's Reductive Filter
+# ∞ Beyond Materialist Determinism: Limits of Agency and the Psychophysiological Mechanics of Disidentification
 
-**An Integral Scientific and Philosophical Synthesis (Whitepaper / Conceptual Preprint)**  
+**The Neolution Ontological Framework — An Integral Scientific and Philosophical Synthesis (Conceptual Preprint)**  
 **Author:** Boris Shevchenko-Bogdanov  
 
 **Date:** October 26, 2026  
@@ -12,15 +12,17 @@
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23691667-blue.svg)](https://doi.org/10.5281/zenodo.23691667)
 [![Lean 4](https://img.shields.io/badge/Lean_4-Verified_No--Go_Premises-blue.svg)](./formal/README.md)
 
-<sub><strong>Epistemic Scope:</strong> This paper explicitly operates outside default physicalist and institutional presuppositions. Standard academic consensus reflects a historical paradigm rather than an ontological proof, and systematically discounts first-person data; evaluating this framework requires engaging its stated axioms rather than mistaking default physicalism for neutrality. Machine-checked proofs of the cited mathematical and logical no-go premises (§§1.1, 2.1, 4.1) are provided in <a href="./formal/README.md"><code>formal/</code></a>; empirical neurobiology and first-person practice (§§3, 5) are intentionally left outside formal syntax.</sub>
+<sub><strong>Epistemic Scope:</strong> This paper explicitly operates outside default physicalist and institutional presuppositions. Standard academic consensus reflects a historical paradigm rather than an ontological proof, and systematically discounts first-person data; evaluating this framework requires engaging its stated axioms rather than mistaking default physicalism for neutrality.</sub>
 
 ---
 
 ## Abstract
 
-Contemporary science and the philosophy of mind find themselves in a methodological cul-de-sac born of fragmented knowledge. Neurobiology and causal analysis have undermined the notion of an autonomous, uncaused "free will" and exposed the illusory nature of a separate ego-controller; yet, remaining trapped within 19th-century naive materialism, they have produced existential nihilism and learned helplessness. Quantum physics has experimentally refuted local realism and the existence of locally independent, pre-defined building blocks of matter, yet halts before the threshold of subjective experience (*qualia*). Meanwhile, cognitive sciences and psychotherapy attempt to resolve human suffering and addiction solely from within the closed symbolic models of the mind itself, running up against fundamental self-referential limits analogous to Gödel's incompleteness theorems.
+Contemporary neuroscience and causal analysis undermine libertarian free will, yet reductive physicalism stops halfway: eliminating the autonomous self while leaving the subject identified with a vulnerable biological mechanism, a structural setup for learned helplessness. This preprint develops an alternative working model: the human brain operates as a reductive filter of consciousness sustained by dopaminergic reward-anticipation loops, and stepping outside this filter requires somatic and attentional disidentification rather than intellect or willpower.
 
-This paper presents a unified, end-to-end ontological model (**"NEOlution"**) that integrates rigorous empirical findings from neurobiology, quantum contextuality, information theory, and metamathematics with ancient practical consciousness engineering (*Samkhya*, *Patanjali's Yoga Sutras*, *Advaita*). We synthesize converging evidence indicating that the human brain functions not as a generator of consciousness, but as a **reductive filter** operating via the biochemical mechanism of progressive **addiction**. We show why this filter cannot be hacked through the efforts of the intellect itself, and outline a deterministic biomechanical protocol for "shedding the rudimentary tail of the ego"—marking the transition from biological evolution to the suprabiological stage of unfolding consciousness (Neolution).
+The argument unfolds in five linked steps. First, volitional regress rules out uncaused agency while action neuroscience undercuts executive-controller accounts, exposing the psychological cost of half-finished materialist determinism. Second, Bell–CHSH and Kochen–Specker / Peres–Mermin no-go results undercut classical bottom-up reductionism built on locally independent parts, opening room for a non-separable causal framework. Third, clinical and neurobiological observations (Default Mode Network suppression under psychedelics, acquired savantism, global 40 Hz gamma synchrony in meditators, and top-down physiological and bioelectric regulation) are weighed against standard cortical-disinhibition accounts to motivate a filter model of brain function (Bergson, Huxley, Kastrup) driven evolutionarily by dopaminergic anticipation and hedonic adaptation. Fourth, formal self-reference limits (Lawvere–Tarski), the syntax–semantics divide (Searle), and the hard problem of consciousness (Chalmers) indicate why a conceptual mind cannot dismantle its own representational filter from within. Fifth, because this closure cannot be broken from within and conceptual selfhood is itself installed externally through language and social tradition, unwinding it requires an external fulcrum. Drawing on Patanjali's *Yoga Sutras*, the preprint analyzes two deterministic psychophysiological routes to releasing executive control: direct relinquishment of agency (*Ishvara Pranidhana*, compared with fMRI work on effortless awareness) and bottom-up somatic and attentional calibration (*Ashtanga*, modeled on post-isometric relaxation).
+
+The preprint is accompanied by a standalone **Lean 4** appendix ([`formal/`](./formal/README.md): 3 modules, 20 theorems, no Mathlib, zero `sorry`, zero custom axioms) verifying strictly the cited deductive no-go premises: well-founded volitional regress, the 3×3 Peres–Mermin magic square, Bell–CHSH classical bounds and exact quantum violation, Bell-state non-separability, and definable-class Lawvere–Tarski undefinability. Empirical neurobiology, contemplative practice, and philosophical bridges are left outside formal syntax.
 
 ---
 
