@@ -296,8 +296,8 @@
 **2.42.** From contentment — the attainment of unsurpassed happiness.
 > `santoṣād anuttamaḥ sukha-lābhaḥ`
 
-**2.43.** From *tapas*, through the dwindling of impurities — perfection of the body and sense organs.
-> `kāyendriya-siddhir aśuddhi-kṣayāt tapasaḥ`
+**2.43.** From *tapas*, through the dwindling of impurities — perfection of the body<sup>&#42;</sup> and sense organs.
+> `kāyendriya-siddhir aśuddhi-kṣayāt tapasaḥ`<br>&#42; **body** (`kāya`) — both gross and subtle.
 
 **2.44.** From self-study — union with the chosen deity<sup>&#42;</sup>.
 > `svādhyāyād iṣṭa-devatā-saṃprayogaḥ`<br>&#42; **chosen deity** (`iṣṭa-devatā`, `√iṣ` "to seek, aspire" / `√yaj` "to revere" + `√div` "to shine") — not a deity picked on a whim, but the divine principle that corresponds to the practitioner's own nature and is revealed through self-study.

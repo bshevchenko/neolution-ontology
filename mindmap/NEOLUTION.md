@@ -262,8 +262,8 @@ markmap:
       - *Ananta* — the boundless, infinite
       - *Shunya* — the pregnant void (`0`)
     - Polarity of two centers
-      - In the yogic tradition, the figure-eight `∞` is not merely a symbol, but a living trajectory of energy movement in states of *samadhi*\*
-        - \* *Samadhi* (`sam-ā-√dhā` "complete bringing together") — the state in which the division between subject (Seer) and object disappears
+      - In the yogic tradition, the figure-eight `∞` is not merely a symbol, but a living trajectory of energy movement in states of trance\*
+        - \* Trance (*samadhi*, `sam-ā-√dhā` "complete bringing together") — the state in which the division between subject (Seer) and object disappears
       - Sadhguru's demonstration: unfolding a twisted figure-eight (`∞`) into a single oval (`0`)
         - Illustrates the polarization of undifferentiated unity into two focal centers
           - Subject and Object
@@ -293,7 +293,7 @@ markmap:
     - Indic tradition (*Jyotish*, *yoga*, *Leela*)
       - 9 *grahas* ("grasping" forces through which the field manifests)
       - 7 planets + 2 lunar nodes
-      - 72 squares of *Leela* (8 rows (planes) × 9 columns: 8 lateral + 1 central *Sushumna* axis)
+      - 72 squares of *Leela* (8 row-planes × 9 columns: 8 lateral + 1 central *Sushumna* axis)
       - 7 categories of chakras in the body (7 × 16 paths transmitted by the *Saptarishis* = 112 *tantra* techniques) + 2 outside the body
     - Pythagorean tradition ("All is number")
       - Matrix of 9 basic modes (Pythagorean square)
@@ -323,39 +323,44 @@ markmap:
         - language
         - culture
         - parental judgments
+        - false conceptual ego — misconception
+          - "That is mom"
+          - "And I am this body"
       - Self-awareness and self-reflection emerge
-    - Acquired conceptual ego as a temporary cocoon
-      - Byproduct of social installation — a protective cocoon necessary during maturation
-      - The stronger this false conceptual identity grows, the more powerfully the mirror of the mind duplicates reality
-      - Duplication amplifies the chain of reactive distortions (*kleshas*)
-    - Five *kleshas* (Patanjali's Yoga Sutras)
-      - *Kleshas* (Sanskrit `√kliś` — "suffering, torment") — the root distortions that generate suffering
-      - Ignorance (*avidya*) — the soil for the rest of the *kleshas*
+    - Acquired false ego as a temporary cocoon
+      - It is not labor that turns an ape into a human, but misconception
+      - The mirror of self-reflection doubles experience (reality + the image of an "I")
+      - The more the false ego expands, the more powerfully this reflection inflates the chain of reactive obscurations
+    - Five obscurations\*
+      - \* *Kleshas* (Sanskrit `√kliś` — "suffering, torment") — the root distortions that generate suffering, described in Patanjali's *Yoga Sutras*
+      - Ignorance (*avidya*) — the soil for the rest of the obscurations
         - Taking
           - the impermanent for eternal
           - the impure for pure
           - suffering for happiness
-          - non-Self for Self
+          - non-self for self
       - False identity (*asmita*)
         - The seeming identity of the power of the Seer and the power of the instrument of seeing
         - Identifying the Seer with the reflection in the mirror of the mind
       - Attachment (*raga*)
         - What follows upon pleasure
         - Compulsive attachment to pleasure
+        - What one likes
       - Aversion (*dvesha*)
         - What follows upon suffering
         - Together with attachment, they form the dopaminergic pendulum (see "Diagnosis" → "Biochemistry of the Prison")
+        - What one dislikes
       - Fear of non-being (*abhinivesha*)
         - The deep, momentum-driven grip on one's own identity
         - Existential terror of death, absent in animals as psychological dread of non-being
         - Flows by its own momentum, just as deeply rooted even in one who knows
-      - Four states of the *kleshas*
+      - Four states of the obscurations
         - Dormant
         - Weakened
         - Interrupted
         - Active
   - Stroke 2. Antitradition ("fighting fire with fire": using illusion for its own self-liquidation)
-    - External fulcrum for Munchausen
+    - External fulcrum for Baron Munchausen
       - In a deterministic system, an external fulcrum fights fire with fire, driving out social tradition with the tradition of the *Guru*'s dimension (Antitradition)
       - *Guru* — not a "teacher" or "instructor," but one in whose light the darkness of ignorance vanishes
     - The sole operational criterion of authenticity
@@ -372,34 +377,39 @@ markmap:
       - The ego-cocoon must ripen from within on its own
         - A butterfly must break out of its cocoon on its own so the pressure unfolds its wings
         - If the cocoon is cut open prematurely from the outside, the butterfly will never be able to fly
-- 1.1. Now — the discipline of *yoga* (Patanjali's Sutras)
-  - 1.2. *Yoga* is the cessation of the *vrittis*\*\* of *chitta*\*
-    - \* *Chitta* — the reflective apparatus of perception (crystal), distinct from the pure Seer
+- 1.1. Now — the discipline of *yoga* (sutras)
+  - 1.2. *Yoga* is the cessation of the waves\*\* of the mind\*
+    - \* *Chitta* (mind) — the reflective apparatus of perception (crystal), distinct from the pure Seer
       - Memory
         - Sensory (5 sense organs)
         - Evolutionary
         - Genetic
-        - Elemental (5 elements)
+        - Elemental
       - *Karma*
         - Action that produces consequences
       - *Samskaras*
-        - Latent imprints ("seeds") of past experience in *chitta*, from which *vrittis* sprout
+        - Latent imprints ("seeds") of past experience in the mind, from which waves sprout
         - When activated, such an imprint becomes memory
       - *Vasanas*
         - Lit. "impregnation" (like the scent of flowers lingering in cloth after the flowers are gone)
         - A persistent tendency where many similar *samskaras* merge into a pattern and drive one to seek similar experience again
-      - *Kriya*
-        - Conscious action leading toward liberation
-    - \*\* *Vritti* — any operating mode of *chitta*, not merely "thoughts" or "fluctuations"
-      - 1.5. The *vrittis* are of five kinds — bringing suffering and not bringing suffering
-      - 1.7. [The sources of] valid cognition
-        - Direct perception
-        - Inference
-        - Reliable testimony
-      - 1.8. Misconception is false knowledge not grounded in the nature of that [object]
-      - 1.9. Fiction is a verbal representation devoid of anything real
-      - 1.10. Sleep is the *vritti* grounded in the apprehension of absence
-      - 1.11. Memory is a perceived object not slipping away
+    - \*\* *Vritti* (wave) — any operating mode of the mind
+      - 5 kinds
+        - Valid cognition
+          - Sources
+            - Direct perception
+            - Inference
+            - Reliable testimony
+        - Misconception
+          - False knowledge not grounded in the nature of the object
+        - Fiction
+          - A verbal representation devoid of anything real
+        - Sleep
+          - The wave grounded in the apprehension of absence
+        - Memory
+          - A perceived object not slipping away
+      - Can be obscured and unobscured
+        - rooted or not rooted in the obscurations
     - *Buddhi* — intellect
       - Discernment
     - *Ahamkara* — ego
@@ -408,7 +418,7 @@ markmap:
       - Innate
       - Acquired
         - The "Mowgli" case
-    - *Manas* — mind
+    - *Manas* — sensory-thinking mind
       - Signal processing
       - *Sankalpa*
         - Intention
@@ -419,12 +429,13 @@ markmap:
         - Vacillation
         - Imagination (fantasy)
   - 1.3. Then — the Seer's abiding in its own nature
-    - The Seer (*Chit*) — cosmic consciousness
-  - 1.4. In any other [state] — [the Seer's] taking the form of the *vrittis*
-    - *Chidabhasa* — reflection of *Chit* in *chitta* (illusory "individual" consciousness)
-      - One sun (*Chit*), reflected in many ponds (*chittas*), creates the illusion of many separate consciousnesses
+    - The wave merges with the ocean (of Consciousness)
+  - 1.4. In any other [state] — [the Seer's] taking the form of the waves
+    - Reflection of Consciousness in the mind — illusory "individual" consciousness
+    - Just as one sun (Consciousness), reflected in many ponds (minds), creates the illusion of many suns (individual consciousnesses)
       - You are a "part" when you look into the mirror, and the "whole" when you look at the source
-  - 1.12. Cessation [of the *vrittis*] is through practice and dispassion
+    - For example, anger rises — you become angry
+  - 1.12. Cessation [of the waves] is through practice and dispassion
     - 1.13. Practice is the effort for steadiness in that [cessation]
     - 1.14. Attended to over a long time, without interruption, and with devotion, it becomes firmly grounded
     - 1.15. Dispassion is the awareness of independence in one free from craving for seen or heard-of objects
@@ -433,82 +444,26 @@ markmap:
         - Clarity (*sattva*)
         - Activity (*rajas*)
         - Inertia (*tamas*)
-      - \*\* *Purusha* — pure consciousness (the unchanging Seer), irreducible to *chitta* and the *gunas*
-  - 1.17. [*Samadhi*] with clear awareness is accompanied by one of four:
-    - Deliberation
-    - Contemplation
-    - Bliss
-    - *Asmita*\*
-      - \* *Asmita* (from `asmi` — cognate with English *am* + "-ness") — pure sense of being without a separate "I" (*am-ness*; distinct from the *klesha* of false identification)
-  - 1.18. The other [*samadhi*] is preceded by the practice whose content is the stopping [of *vrittis*]; in it, only *samskaras* remain
-  - 1.19. For the bodiless\* and those merged into *prakriti*\*\*, [it] is conditioned by [their] state of existence
-    - \* Bodiless (`videha`) — abiding in subtle states outside the physical body
-    - \*\* *Prakriti* (`pra-√kṛ` "primary creation") — nature as a whole: from its unmanifest ground to the manifest world of the *gunas*, distinct from *purusha*
-  - 1.20. For the others, [it] is preceded by:
-    - Trust
-    - Vitality
-    - Recollection
-    - *Samadhi* [with awareness]
-    - Understanding
+      - \*\* *Purusha* — the unchanging Seer, irreducible to the mind and the *gunas*
+  - Trance (*samadhi*) — stages on the path to complete cessation of the waves
+    - 1.17. [Trance] with clear awareness is accompanied by one of four:
+      - Deliberation
+      - Contemplation
+      - Bliss
+      - *Asmita*\*
+        - \* *Asmita* (from `asmi` — cognate with English *am* + "-ness") — pure sense of being without a separate "I" (*am-ness*; distinct from the obscuration of false identification)
+    - 1.18. The other [trance] is preceded by the practice whose content is the stopping [of waves]; in it, only *samskaras* remain
+      - 1.19. For the bodiless\* and those merged into *prakriti*\*\*, [it] is conditioned by [their] state of existence
+        - \* Bodiless (`videha`) — abiding in subtle states outside the physical body
+        - \*\* *Prakriti* (`pra-√kṛ` "primary creation") — nature as a whole: from its unmanifest ground to the manifest world of qualities (*gunas*), distinct from the Seer (*purusha*)
+      - 1.20. For the others, [it] is preceded by:
+        - Trust
+        - Vitality
+        - Recollection
+        - Trance [with awareness]
+        - Understanding
   - 1.21. For those whose aspiration is intense, [it] is near
   - 1.22. And even within that [nearness], there is a distinction — whether [the practice is] mild, moderate, or utmost
-  - 9 obstacles on the path (distractions of *chitta*)
-    - Illness
-    - Dullness
-    - Doubt
-    - Carelessness
-    - Laziness
-    - Lack of restraint
-    - Erroneous seeing
-    - Inability to find ground
-    - Inability to hold [it]
-  - 4 accompaniments of distraction
-    - Suffering
-    - Dejection
-    - Trembling of the body
-    - Inhalation and exhalation
-  - 1.32. To remove them — the practice [of holding *chitta* on] a single basis
-    - 1.33. Clarification of *chitta* comes through cultivating:
-      - Friendliness toward the happy
-      - Compassion toward the suffering
-      - Joy in the worthy
-      - Equanimity toward the unworthy
-    - 1.34. Or — through exhalation and retention of *prana*
-    - 1.35. Or — an arisen stream of sensory perception anchors the steadiness of the mind
-    - 1.36. Or — [a stream of perception] free from sorrow and full of light
-    - 1.37. Or — *chitta* turned toward one free from attachment [attains steadiness]
-    - 1.38. Or — [*chitta*] resting on the awareness of dreaming and sleep
-    - 1.39. Or — through *dhyana* (see Limb 7) on what is close to one
-    - 1.40. The dominion of such [a steady *chitta*] spans from the infinitesimally small to the infinitely great
-  - *Sadhana* — means of attainment
-    - 2.1. *Tapas*\*, self-study, and surrender to *Ishvara* (see Route A) are *kriya-yoga*
-      - \* *Tapas* (`√tap` "to burn, heat") — inner heat: conscious effort and endurance that burn away inertia and impurities (not self-mortification)
-    - 2.2. [It is] for cultivating *samadhi* and weakening the *kleshas*
-    - 2.10. In [their] subtle [state], these [*kleshas*] are removed by returning to the source
-    - 2.11. Their *vrittis* are removed by *dhyana* (see Limb 7)
-    - 2.12. The accumulation of *karma*, rooted in the *kleshas*, is experienced in the seen [present] or unseen [future] births
-    - 2.13. So long as the root exists, its ripening is birth, lifespan, and experience
-    - 2.14. They bear fruit as delight or torment, since their cause is the worthy or the unworthy
-    - 2.15. Because of the sufferings of change, anguish, and *samskaras*, and because of the conflict among the *vrittis* of the *gunas*, to one who discerns, all is suffering alone
-    - 2.16. Suffering that has not yet come is to be avoided
-    - 2.17. The conjunction of the Seer and the seen is the cause of what is to be avoided
-    - 2.18. The seen — whose nature is light, action, and stability, composed of the elements and the sense organs — [exists] for the sake of experience and liberation
-    - 2.19. Stages of the *gunas*:
-      - The differentiated
-      - The undifferentiated
-      - That which has only a mark
-      - That which is devoid of marks
-    - 2.20. The Seer is seeing itself alone; though pure, [it] looks along with the contents [of *chitta*]
-    - 2.21. The very essence of the seen is solely for the sake of that [Seer]
-    - 2.22. Though [the seen] has vanished for one whose purpose is fulfilled, [it] has not vanished [altogether], being common to the rest
-    - 2.23. Conjunction is the cause of apprehending the own nature of the power of the owned and the power of the owner
-    - 2.24. The cause of this [conjunction] is ignorance
-    - 2.25. With the disappearance [of ignorance], conjunction disappears — that is the release; that is the *kaivalya*\* of the Seer
-      - \* *Kaivalya* (`kevala` "alone, pure, undivided") — the complete freedom and aloneness of the Seer in its own nature
-      - The historical "dualism" of *Samkhya* and *Yoga* (*Purusha* vs. *Prakriti*) serves as methodological scaffolding that drops away in *kaivalya* once the dissociative boundary is de-energized
-    - 2.26. Unbroken clear discernment is the means of release
-    - 2.27. In one [who has attained clear discernment], understanding has seven ultimate stages
-    - 2.28. From practicing the limbs of *yoga*, as impurities dwindle — a radiance of knowledge reaching all the way to clear discernment
 - Two Routes to Total Non-Doing
   - The essence of unlocking the filter is the capacity to do nothing (cessation of the spasm of the illusory doer)
   - Route A: The Direct Shortcut — *Ishvara Pranidhana*
@@ -520,19 +475,27 @@ markmap:
       - Step 1 — complete admission of personal powerlessness ("I am bankrupt; I do not control this filter")
       - Handing over management to "a Higher Power, as each person understands It"
         - A psychological bypass of religious dogmatism: the sole requirement is recognizing a Power beyond one's own ego
+    - Neurobiology of surrender
+      - Shifting from resistance to "acceptance" in meditation-naïve adults (Kober et al., 2019)
+        - Down-regulates amygdala reactivity and neural pain signatures without recruiting top-down prefrontal control
+      - fMRI neurofeedback of the posterior cingulate cortex, a core *DMN* hub (Garrison et al., 2013)
+        - "Trying / controlling" mode is linked to *DMN* activation
+        - "Not efforting" mode (relinquishing the controller) is directly linked to *DMN* deactivation
+      - When internal resistance drops, the spasm of the filter releases on its own
+      - Affirmations vs. surrender: affirmations try to overwrite the brain's prediction with words — they work only so long as they don't clash with the internal controller, and backfire in a head-on collision (Wood et al., 2009); placebo and *Ishvara Pranidhana* bypass the controller by removing resistance itself
     - *Ishvara* (sutras)
-      - 1.23. Or [*samadhi* is attained] through surrender to *Ishvara*
-      - 1.24. *Ishvara* is a distinct *purusha*, untouched by *kleshas*, *karma*, [its] ripening, and accumulations
+      - 1.23. Or [trance is attained] through surrender to *Ishvara*
+      - 1.24. *Ishvara* is a distinct *purusha*, untouched by obscurations, *karma*, [its] ripening, and accumulations
       - 1.25. In him, the seed of omniscience is unsurpassed
       - 1.26. He is the *guru* even of the ancient [*gurus*], being unbounded by time
       - 1.27. His [sonic] designator is *pranava*\*
-        - \* *Pranava* — *AUM* (ॐ, not "Om"): the three fundamental vibrations of the manifest world (*Mandukya Upanishad*, 9–11)
+        - \* *Pranava* — *AUM* (ॐ, not "Om"): the three fundamental vibrations (*Mandukya Upanishad*, 9–11)
           - "A" — manifestation
             - Resonance in the abdomen and lower chest
             - Waking state: unfolding of the gross external world (matter and senses)
             - "Attains all desires and becomes the first" (material abundance / wealth)
           - "U" — preservation
-            - Resonance in the chest and throat
+            - Resonance in the chest
             - Dreaming and the subtle plane: bridging realm of mind, imagery, and energy
             - "Exalts the stream of knowledge and becomes balanced" (intellect / clarity)
           - "M" — dissolution and origin
@@ -547,7 +510,7 @@ markmap:
               - Prolonged humming exhalation activates the vagus nerve and lowers cortisol
             - *Bindu* (*hatha-yoga* / *tantra*)
               - Cranial resonance of "M" acts on the occipital region — source of *amrita* (lit. "nectar of immortality," elixir of rejuvenation)
-        - Unbroken vocal continuum `A–U–M`
+        - Smooth vocal continuum `A–U–M`
           - From open somatic and cranial resonance into dissolution in the silence of *turiya* (the source of sounds)
           - Produced entirely without the tongue — the organ of articulation that chops reality into conceptual labels
         - The same foundational sonic formula of surrender in Abrahamic traditions — *Amen / Amin*
@@ -556,19 +519,47 @@ markmap:
         - Anchored in devotion, it operates through the biophysical interface between soul and body (see "Diagnosis")
           - Harmonizes autonomic rhythms and energetic channels (*nadis*)
       - 1.29. From this — the attainment of inward-turned consciousness and the disappearance of obstacles
-    - Neurobiology of surrender
-      - Shifting from resistance to "acceptance" in meditation-naïve adults (Kober et al., 2019)
-        - Down-regulates amygdala reactivity and neural pain signatures without recruiting top-down prefrontal control
-      - fMRI neurofeedback of the posterior cingulate cortex, a core *DMN* hub (Garrison et al., 2013)
-        - "Trying / controlling" mode is linked to *DMN* activation
-        - "Not efforting" mode (relinquishing the controller) is directly linked to *DMN* deactivation
-      - When internal resistance drops, the spasm of the filter releases on its own
-      - Affirmations vs. surrender: affirmations try to overwrite the brain's prediction with words — they work only so long as they don't clash with the internal controller, and backfire in a head-on collision (Wood et al., 2009); placebo and *Ishvara Pranidhana* bypass the controller by removing resistance itself
+  - Obstacles
+    - 9 distractions of the mind
+      - Illness
+      - Dullness
+      - Doubt
+      - Carelessness
+      - Laziness
+      - Lack of restraint
+      - Erroneous seeing
+      - Inability to find ground
+      - Inability to hold [it]
+    - 4 accompaniments of distraction
+      - Suffering
+      - Dejection
+      - Trembling of the body
+      - Inhalation and exhalation
+    - 1.32. To remove them — the practice [of holding the mind on] a single basis
+      - 1.33. Clarification of the mind comes through cultivating:
+        - Friendliness toward the happy
+          - "If you are wealthy, very few people will feel empathy for you"
+        - Compassion toward the suffering
+        - Joy in the worthy
+          - that which heals
+        - Equanimity toward the unworthy
+      - 1.34. Or — through exhalation and retention of *prana*
+      - 1.35. Or — an arisen stream of sensory perception anchors the steadiness of the mind
+      - 1.36. Or — [a stream of perception] free from sorrow and full of light
+      - 1.37. Or — the mind turned toward one free from attachment [attains steadiness]
+      - 1.38. Or — [the mind] resting on the awareness of dreaming and sleep
+      - 1.39. Or — through *dhyana* (unbroken flow of attention, see Limb 7) on what is close to one
+      - 1.40. The dominion of such [a steady mind] [spans] from the infinitesimally small to the infinitely great
   - Route B: *Ashtanga* (the eight limbs of *yoga*, 2.29)
+    - Principle of PIR massage (post-isometric relaxation)
+      - Fighting fire with fire — tension to release tension
+      - A chronically spasmed muscle ignores commands to relax
+      - Intentional, targeted isometric tension brings tone to its threshold
+      - The Golgi tendon reflex fires, reflexively releasing muscular hypertonus
     - Purpose
-      - Calibrating the biological vessel and navigating embodied life
-      - Dismantling the chronic spasm of "I am the doer" where direct devotion is not yet accessible
-      - Releasing autonomic overload and psychosomatic resistance that persist even after the conceptual illusion of the doer has been seen through
+      - Stabilizes the organism in active life and progressively exhausts the ego-mechanism until it can do nothing
+      - Where devotion is not yet accessible
+      - Releasing autonomic overload and psychosomatic resistance that persist even after the illusion of the doer has been seen through
         - Vidyaranya and *Jivanmukti Viveka* (14th c.)
           - Liberation while living (*jivanmukti*) is not a single toggle switch, but stages
           - *Tattva-jnana* (direct insight that no separate doer exists) does not yet automatically dissolve old grooves (*vasanas*) in the nervous system
@@ -576,95 +567,167 @@ markmap:
         - Living contrast of two masters
           - Jiddu Krishnamurti and his "Process": purest *tattva-jnana*, yet after a forced breakthrough without preparatory work, his body was racked with pain for decades
           - Ramana Maharshi: drew on *Jivanmukti Viveka*, insisted on working through *vasanas*, recommended *pranayama* and proper diet, and kept his ashram in impeccable material order
-      - Oriented from the start toward relinquishing ownership of action
-      - Stabilizes the organism in active life and progressively exhausts the ego-mechanism until it can do nothing
-      - A distinct freedom, effectiveness, and grace in embodied life
-    - Principle of post-isometric relaxation (PIR / PNF stretching)
-      - A chronically spasmed muscle ignores commands to relax
-      - Intentional, targeted isometric tension brings tone to its threshold
-      - The Golgi tendon reflex fires, reflexively releasing muscular hypertonus
-    - External limbs (1–5): calibrating the environment and biological vessel
-      - 1\. *Yama* (`√yam` — to hold, direct) — environment
+      - A distinct freedom, effectiveness, and grace in embodied life. Perfections (see below)
+    - Practice
+      - 2.1. *Tapas*\*, self-study, and surrender to *Ishvara* (see Route A) are *kriya*\*\*-*yoga*
+        - \* *Tapas* — see *Niyama* → *Tapas*
+        - \*\* *Kriya* (`kriyā`, `√kṛ` "to do, act" — the same root as in *karma*, 1.24) — unlike *karma*, which binds through consequences, *kriya* is conscious action leading toward liberation
+      - 2.2. [It is] for cultivating trance and weakening obscurations
+      - 2.10. In [their] subtle [state], these [obscurations] are removed by returning to the source
+        - 2.11. Their waves are removed by *dhyana* (see Limb 7)
+        - 2.12. The accumulation of *karma*, rooted in obscurations, is experienced in the seen [present] or unseen [future] births
+        - 2.13. So long as the root exists, its ripening is birth, lifespan, and experience
+        - 2.14. They bear fruit as delight or torment, since their cause is the worthy or the unworthy
+      - 2.15. Because of the sufferings of change, anguish, and *samskaras*, and because of the conflict among the waves of the *gunas*, to one who discerns, all is suffering alone
+      - 2.16. Suffering that has not yet come is to be avoided
+      - 2.17. The conjunction of the Seer and the seen is the cause of what is to be avoided
+        - 2.18. The seen — whose nature is light, action, and stability, composed of the elements and the sense organs — [exists] **for the sake of experience and liberation**
+        - 2.19. Stages of the *gunas*:
+          - The differentiated
+          - The undifferentiated
+          - That which has only a mark
+          - That which is devoid of marks
+        - 2.20. The Seer is seeing itself alone; though pure, [it] looks along with the contents [of the mind]
+          - 2.21. The very essence of the seen is solely for the sake of that [Seer]
+          - 2.22. Though [the seen] has vanished for one whose purpose is fulfilled, [it] has not vanished [altogether], being common to the rest
+      - 2.23. Conjunction is the condition for apprehending the own nature of the power of the owned and the power of the owner
+        - 2.24. The cause of this [conjunction] is ignorance
+        - 2.25. With the disappearance [of ignorance], conjunction disappears — that is the release; that is the *kaivalya*\* of the Seer
+          - \* *Kaivalya* (`kevala` "alone, pure, undivided") — the complete freedom and aloneness of the Seer in its own nature
+          - The historical "dualism" of *Samkhya* and *Yoga* (*Purusha* vs. *Prakriti*) serves as methodological scaffolding that drops away in *kaivalya* once the dissociative boundary is de-energized
+      - 2.26. Unbroken clear discernment is the means of release
+        - 2.27. In one [who has attained clear discernment], understanding has seven ultimate stages
+      - 2.28. From practicing the limbs of *yoga*, as impurities dwindle — a radiance of knowledge reaching all the way to clear discernment
+    - External limbs (1–5): ingredients
+      - *Yama* — environment
+        - `√yam` — to hold, direct
         - Defined by intention rather than the literal form of an act
-        - 2.31. When [the *yamas* are] unbounded by birth, place, time, or circumstance and encompass all, [they are] the great vow
-        - Proactive formula of the Kabbalah Centre: shift from reactivity to conscious choice by taking a pause
-        - Gurdjieff's vow: wait until tomorrow to answer the one who angered you
+          - The great vow (2.31)
+            - When [the *yamas* are] unbounded by:
+              - birth
+              - place
+              - time
+              - circumstance
+            - And encompass all
+          - Taking a pause in a reactive impulse
+            - Gurdjieff's vow: answer the one who offended you tomorrow
+          - 2.33. When destructive impulses press in, [one should] cultivate [their] opposite
+            - 2.34. Cultivating the opposite is [recognizing that] destructive impulses (violence and the rest) bear endless fruits of suffering and lack of knowledge:
+              - By mode
+                - Done oneself
+                - Caused to be done
+                - Approved
+              - By root
+                - From greed
+                - From anger
+                - From delusion
+              - By degree
+                - Mild
+                - Moderate
+                - Utmost
         - *Ahimsa* (non-violence)
-          - In the fabric of nature, physical destruction of forms is unavoidable (even in preparing food)
-          - Genuine *ahimsa* is non-violence in intention: surgically precise forceful action can serve to preserve the Whole (Krishna's example in the *Bhagavad Gita*)
-          - Gandhi's distortion: twisted *ahimsa* into moralistic pacifism and self-mortification, turning violence against himself and his own people
+          - The principle "do no harm"
+          - Violence in life cannot be avoided
+            - Every breath kills millions of bacteria
+            - Even a vegan kills to eat
+          - Forceful action can be non-violence
+            - Krishna's example in the *Bhagavad Gita*
+            - Gandhi's distortion: twisted *ahimsa* into moralistic pacifism and self-mortification, turning violence against himself and his own people
           - 2.35. In the presence of one established in non-violence, hostility vanishes
-        - *Satya* (truthfulness)
-          - Formal falsehood at the level of words can serve higher truth — protecting life and essence
-          - 2.36. In one established in truthfulness, actions gain [the power] to bear fruit
+        - *Satya* (truth)
+          - *Sat* — existence (reality)
+          - Truth in reality — what works
+          - Falsehood at the level of words can serve truth and non-violence (the principle "do no harm")
+          - 2.36. In one established in truth, action\* gains [the power] to bear fruit
+            - \* Here `kriyā` ("action") includes not only physical deeds, but also thought, speech, intention, etc.
+            - "Do not try and bend the spoon — there is no spoon."
+              - the truth that lets you "bend the spoon"
         - *Asteya* (non-stealing)
           - Removing resources from a destructive ego can serve the restoration of balance
           - 2.37. Before one established in non-stealing, treasures of every kind present themselves
-        - *Brahmacharya* (`brahma` "the divine, boundless" + `√car` "to walk, follow" — the path of the divine)
-          - Not about sex and not mechanical celibacy — sex is merely the most frequent and potent energy leak
-          - The essence is conserving, holding, and integrally directing vital energy upward without dissipation
-          - The body as a ladder to the divine: raising and transforming energy against its natural downward leak through *apana* (downward flow of *prana*)
+        - *Brahmacharya* (sublimation)
+          - `brahma` "the divine, boundless" + `√car` "to walk, follow"
+          - Conservation and transformation of vital energy. Not only in sex
           - Intimacy and sex can serve *brahmacharya*
             - Tantric sex
             - Taoist sexual practices
               - For men — semen retention and directing energy upward
               - For women — "Taming the Red Dragon"
-          - Taoist alchemy ("Three Treasures")
-            - *Jing* — sexual / foundational essence
-            - *Qi* — vital energy
-            - *Shen* — spirit and clarity of consciousness
-          - Yogic sublimation of energy into *ojas* (subtle vitality)
+          - The body as a ladder to the divine: raising and transforming energy
+            - Against its natural downward leak through *apana* (downward flow of *prana*)
+            - Generating *ojas*
+              - TODO definition
+            - Taoist alchemy ("Three Treasures")
+              - *Jing* — sexual / foundational essence
+              - *Qi* — vital energy
+              - *Shen* — spirit and clarity of consciousness
           - 2.38. One established in *brahmacharya* gains vitality
+            - viability / resilience
+            - life force
         - *Aparigraha* (non-possessiveness)
           - The capacity to hold and steward any forms and resources without being possessed by them
           - 2.39. Upon steadiness in non-possessiveness — complete comprehension of the causes and nature of births
-        - 2.33. When destructive impulses press in, [one should] cultivate [their] opposite
-        - 2.34. Cultivating the opposite is [recognizing that] destructive impulses (violence and the rest) bear endless fruits of suffering and lack of knowledge:
-          - By mode
-            - Done oneself
-            - Caused to be done
-            - Approved
-          - By root
-            - From greed
-            - From anger
-            - From delusion
-          - By degree
-            - Mild
-            - Moderate
-            - Utmost
-      - 2\. *Niyama* (`ni-√yam` — inner ordering) — body and psyche
+      - *Niyama* — body and psyche
+        - `ni-√yam` — inner ordering
         - Regularity → Spontaneity
-          - Doing an action regularly (say, eating every day at 10 a.m.) turns it over time into a spontaneous desire — without effort or compulsion
-          - Yet without neurotic obsession with routine (Kant's example: the slightest disruption of familiar surroundings threw him off balance and made him fragile)
-        - Antifragility (Taleb)
-          - Fragile — breaks from stress and randomness
-          - Robust — stays unchanged
-          - Antifragile — grows stronger from stress, shocks, and variability
-          - Examples
-            - Muscles and bones grow stronger under load
-            - Immunity strengthens through contact with the environment
-          - Trying to eliminate every disruption and minor stressor (overprotection) makes a system fragile
-            - The case of Bryan Johnson
+          - Regularity turns over time into a spontaneous desire (without effort)
+            - e.g., eating every day at 10 a.m.
+            - or waking early and viewing bright light, and avoiding it at night
+          - Yet without neurotic obsession with routine
+          - Antifragility (criterion of a healthy regimen)
+            - Fragile — breaks from stress and randomness
+            - Robust — stays unchanged
+            - Antifragile — grows stronger from stress and shocks
+              - Muscles and bones grow stronger under load
+              - Immunity strengthens through contact with the environment
+              - Spirit
+            - Trying to eliminate every disruption and minor stressor (overprotection) makes a system fragile
+              - Kant's case: trees blocked the view from his window → fell ill
+              - Bryan Johnson's case: stop taking supplements → collapses like someone without a crutch
         - *Saucha* (purification)
-          - 2.40. From purification — disgust with one's own body and detachment from the [bodies] of others
-            - A direct strike at the root of somatic addiction (see "Diagnosis" → "Biochemistry of the Prison")
-          - 2.41. And also — purity of *sattva*, gladness of mind, one-pointedness, victory over the senses, and readiness for seeing the Self
-          - David Allen's GTD
+          - Brings (2.40–2.41)
+            - disgust with one's own body
+            - detachment from the [bodies] of others
+            - clarity of mind
+            - gladness of mind
+            - one-pointedness
+            - victory over the senses
+            - readiness for seeing the Self
+          - Ablutions
+            - volume and source of water matter
+          - Mental hygiene and planning / GTD method
+            - *Getting Things Done* by David Allen
+            - the brain is a processor, not a flash drive
+            - write things down (desires, tasks) so you can forget them
+            - clear the noise — and you can give 100% to one thing
+            - desires cool down on paper, the extraneous ones become obvious — only what is truly yours remains
         - *Santosha* (contentment)
-          - 2.42. From contentment — the attainment of unsurpassed happiness
-          - Ceasing the pursuit of bliss in external objects (halting the turkey's run)
-          - Internal biochemical laboratory
-            - An external object contains no pleasure — it is merely a conditional trigger for the brain to release endogenous compounds
-            - Well-established neuromodulators
-              - Anandamide — the endocannabinoid literally named by its discoverer R. Mechoulam after Sanskrit *Ananda* (bliss)
-              - Endorphins and serotonin
-            - Endogenous DMT
+          - Brings the attainment of unsurpassed happiness (2.42)
+          - Ceasing the pursuit of bliss in external objects
+          - Switching on the internal biochemical laboratory
+            - An external object contains no pleasure — it is merely a conditional trigger for the brain to release endogenous compounds:
+            - Anandamide — cannabinoid
+              - literally named by its discoverer R. Mechoulam after Sanskrit *Ananda* (bliss)
+            - Endorphins — opioids
+            - Serotonin — ecstasy
+            - DMT — psychedelic
               - Cortical biosynthesis in the mammalian brain experimentally demonstrated (Dean et al., 2019)
-              - Its functional role in modulating perceptual vividness and baseline presence in humans remains an open neurobiological question
-          - When the dopaminergic chase after the future stops, the biochemistry of full presence switches on
-        - *Tapas* (internal fire)
-          - 2.43. From *tapas*, through the dwindling of impurities — perfection of the body and sense organs
-          - Burning away karmic inertia and automatisms through the deliberate friction of discipline
+              - High-ventilation breathwork and DMT share a common EEG signature in humans (Lewis-Healey, Laukkonen et al., 2026)
+              - TODO: film *The Spirit Molecule*: the more DMT, the brighter and deeper the world — and vice versa
+        - *Tapas* (internal heat)
+          - `√tap` — to burn, heat
+          - Intensity through endurance
+            - Neither suppression (judgment and tension) nor self-mortification
+            - Not letting off steam, but staying in the heat and letting it bake you
+          - Boiling
+            - Sustained intensity brings the system to the boiling point
+            - "Water bubbles" — latent *samskaras* and automatisms rise from the bottom (burning away inertia and impurities)
+            - Boiling, water turns into steam (spirit) and begins to rise upward
+          - Brings through the dwindling of impurities (2.43)
+            - perfection of the bodies
+              - gross
+              - subtle
+            - perfection of the sense organs
         - *Svadhyaya* (self-study — *Sva* + *Adhyaya*)
           - 2.44. From self-study — union with the chosen deity\*
             - \* Chosen deity — not a deity picked on a whim, but the divine principle that corresponds to the practitioner's own nature and is revealed through self-study
@@ -674,74 +737,100 @@ markmap:
               - R&D Front #2 (see "Invisible College 2.0")
           - Principle: anything I can see as a mechanical schema of my body-mind is not Me (the Subject)
         - *Ishvara Pranidhana*
-          - 2.45. From surrender to *Ishvara* — perfection of *samadhi*
+          - 2.45. From surrender to *Ishvara* — perfection of trance
           - Intentionally repeated by Patanjali as the crown of *Niyama*
-          - Confirms that all preliminary effort exists solely for the final surrender of the doer
-      - 3\. *Asana* (`√ās` — to abide, sit) — posture
+          - Sets the vector of the entire discipline: work on body and psyche serves not to fortify the ego, but to surrender it to the Source
+          - (see Route A)
+      - *Asana* — posture
+        - `√ās` — to abide, sit
         - 2.46. *Asana* is a steady and comfortable posture
         - 2.47. [*Asana* is attained] through the relaxation of effort and *samapatti*\* with the infinite
-          - \* *Samapatti* (`sam-ā-√pad` "complete convergence, coincidence") — the state when the *vrittis* [of *chitta*] have subsided and, like a clear crystal, it takes on the coloring of whatever it rests upon
+          - \* *Samapatti* (`sam-ā-√pad` "complete convergence, coincidence") — the state when the waves [of the mind] have subsided and, like a clear crystal, it takes on the coloring of whatever it rests upon
         - 2.48. From this — immunity to the pairs of opposites
           - Heat and cold
           - Pain and pleasure
           - Hunger and fullness
-        - Literal physical embodiment of the PIR principle
-        - Through conscious alignment and holding of form, leads to complete stillness and comfort
-        - Switches off bodily restlessness and opens the transition to breathwork
-        - Posture
-          - Humans are upright beings with a vertical spinal axis
-          - In *yoga*, a straight, unstrained spine is the core of the central energy channel and the condition for free ascent of *prana* and breath
-          - Classical steady postures (e.g., *Siddhasana*) provide mechanical support without muscular struggle
+        - PIR massage
         - Psychosomatics
+          - Emotions and motions (movements)
+          - The stiller the body, the stiller the mind
           - Winner / loser posture
           - Fetal posture
           - Smile
-        - 84 and 21 *yogasanas*
-          - Blueprints for shedding evolutionary tails
-          - 84 Big Bangs
-          - 21 parallel universes
-        - Subtle-body practice
-        - *Mudras*
-        - *Bandhas* (locks)
-      - 4\. *Pranayama* (`prāṇa` + `āyāma` — extension, regulation of *prana*) — breath and energy
+        - Techniques
+          - 84 and 21 *yogasanas*
+            - Blueprints for shedding evolutionary tails
+            - 84 Big Bangs
+            - 21 parallel universes
+            - Posture
+              - *Homo erectus* ("upright human")
+              - A straight spine — the condition for free ascent of *prana*
+          - Subtle-body practice is primary over the gross body
+          - *Mudras* (seals)
+            - *Bandhas* (locks)
+              - *Mula* — drawing in the perineum redirects *apana* (downward flow of *prana*)
+            - *Yoga* (*gyan*) *mudra*
+            - *Shambhavi mudra* (eyes)
+          - (*Ardha*) *Siddhasana* gives ideal posture and lock with minimal effort
+          - *Surya*
+            - *Kriya*
+            - *Namaskar*
+            - *Shakti*
+      - *Pranayama* — breath and energy
+        - `prāṇa + āyāma` — extension, regulation of *prana*
         - 2.49. Once [*asana*] is established, the interruption of the [automatic] course of inhalation and exhalation is *pranayama*
-        - 2.50. [The breath's movement in it] is directed outward [exhalation], inward [inhalation], or suspended [retention]; observed by place, time, and number, [this movement] becomes long and subtle
-        - 2.51. The fourth [kind of *pranayama*] transcends the external [exhalation] and internal [inhalation]
-          - The breath stills on its own, without counting or effort
-          - The gap between breaths
-        - 2.52. From this, the veil covering the light wears thin
-        - 2.53. And the mind gains the capacity for *dharana* (see 6. *Dharana*)
-        - Resting on bodily stillness, uncouples the unconscious link between erratic mental impulses and respiratory rhythm
+          - With effort (2.50)
+            - 3 courses
+              - Outward (exhalation)
+              - Inward (inhalation)
+              - Suspension (retention)
+            - Observed by
+              - place
+              - time
+              - number
+            - Become
+              - long
+              - subtle
+          - Spontaneous course (2.51)
+            - The breath stills on its own, without counting or effort
+            - The gap between breaths
+          - 2.52. From this, the veil covering the light wears thin
+          - 2.53. And the mind gains the capacity for *dharana* (holding attention)
+        - Uncouples the link between erratic mental impulses and respiratory rhythm
+        - Psychosomatics
+          - Emotion — the juicy part of thought
+          - Every thought has its own breathing pattern
         - Air is a vehicle for *prana*
-        - Structure of the pranic body
-          - *Prana*
-            - The organism's analog of "electricity"
-            - 5 *Vayus* (currents of *prana*)
-              - *Prana-vayu*
-                - Inward movement
-                - Breathing / oxygen uptake
-                - Thinking, emotion, and movement
-              - *Apana-vayu*
-                - Outward and downward movement (elimination and purification)
-              - *Samana-vayu*
-                - Center (navel region) — digestion, assimilation, and thermoregulation
-              - *Udana-vayu*
-                - Upward movement — speech, growth, stability, and rising beyond inertia
-              - *Vyana-vayu*
-                - Distributed throughout the body — circulation, coordination, and maintaining system integrity
-            - 114 chakras (112 in the body + 2 outside the body)
-              - *Muladhara*
-                - Earth element (*bhumi*)
-                - *Kundalini*
-              - *Svadhishthana*
-                - Water element (*jala*)
-              - *Manipura*
-                - *Kanda* (energetic "battery" in the navel region — analog of the lower *dantian*)
-                  - 72,000 *nadis*
-                    - *Ida* (lunar / left channel)
-                    - *Pingala* (solar / right channel)
-                    - *Sushumna* (central channel)
-                - Fire element (*agni*)
+        - Pranic body
+          - The organism's analog of "electricity"
+          - 5 *Vayus* (currents of *prana*)
+            - *Prana-vayu*
+              - Inward movement
+              - Breathing / oxygen uptake
+              - Thinking, emotion, and movement
+            - *Apana-vayu*
+              - Outward and downward movement (elimination and purification)
+            - *Samana-vayu*
+              - Center (navel region) — digestion, assimilation, and thermoregulation
+            - *Udana-vayu*
+              - Upward movement — speech, growth, stability, and rising beyond inertia
+            - *Vyana-vayu*
+              - Distributed throughout the body — circulation, coordination, and maintaining system integrity
+          - 114 chakras (112 in the body + 2 outside the body)
+            - *Muladhara*
+              - Perineum
+              - Earth element (*bhumi*)
+                - *Tanmatra* of smell
+              - *Kundalini*
+            - *Svadhishthana*
+              - Genitals
+              - Water element (*jala*)
+                - *Tanmatra* of taste
+            - *Manipura*
+              - Navel
+              - Fire element (*agni*)
+                - *Tanmatra* of form / sight
+                - 4 fires
                   - *Jathara-agni*
                     - Food (digestion)
                     - Sex
@@ -750,73 +839,89 @@ markmap:
                     - Thinking
                   - *Bhuta-agni* (elemental fire — transformation of the elements)
                   - *Sarva-agni* (universal / cosmic fire)
-              - *Anahata*
-                - Air element (*vayu*)
-              - *Vishuddhi*
-                - Space / ether element (*akasha*)
-                  - Sound
-                  - Thought and emotion
-              - *Agna* (clarity and direct insight)
-              - *Sahasrara* (crown, stepping beyond bodily limits)
-              - *Vaikuntha*
-                - Linked to *Sahasrara* by a subtle energetic "umbilical cord"
-        - *Anuloma-Viloma* (alternate-nostril breathing)
-          - Electrical analogy: *Ida* and *Pingala* are alternating current (polar phases), *Sushumna* is direct current; balancing *Ida* and *Pingala* opens the ascent of energy through *Sushumna*
-          - Nasal cycle (*Svara-Yoga*): normally dominance of the left (*Ida* / parasympathetic) and right (*Pingala* / sympathetic) nostril switches on its own every ~1.5–3 hours; *Anuloma-Viloma* releases stuck dominance and widens the brief point of equilibrium
-          - Nostrils are only an external lever, not the *nadis* themselves: congestion introduces background noise from below, while deeper balance is regulated at the level of the pranic body, autonomic nervous system (extended exhalation, diaphragm), and attention
-      - 5\. *Pratyahara* (`prati-ā-√hṛ` — drawing [the senses] back in)
-        - 2.54. *Pratyahara* is [the state] when the sense organs disengage from their [external] objects and, as it were, take on the nature of *chitta* itself
+              - *Kanda* (energetic "battery" in the navel region — analog of the lower *dantian*)
+                - 72,000 *nadis*
+                  - *Ida* (lunar / left channel)
+                  - *Pingala* (solar / right channel)
+                  - *Sushumna* (central channel)
+            - *Anahata*
+              - Where the ribs meet
+              - Air element (*vayu*)
+                - *Tanmatra* of touch
+            - *Vishuddhi*
+              - Pit of the throat
+              - Space / ether element (*akasha*)
+                - *Tanmatra* of sound
+                - Thought and emotion
+            - *Agna* (clarity and direct insight)
+              - Between the eyebrows
+            - *Sahasrara*
+              - Crown of the head
+              - Stepping beyond bodily limits
+            - *Vaikuntha*
+              - Linked to *Sahasrara* by a subtle energetic "umbilical cord"
+        - Techniques
+          - *Anuloma-Viloma* (alternate-nostril breathing)
+            - Electrical analogy: *Ida* and *Pingala* are alternating current (polar phases), *Sushumna* is direct current; balancing *Ida* and *Pingala* opens the ascent of energy through *Sushumna*
+            - Nasal cycle (*Svara-Yoga*): normally dominance of the left (*Ida* / parasympathetic) and right (*Pingala* / sympathetic) nostril switches on its own every ~1.5–3 hours; *Anuloma-Viloma* releases stuck dominance and widens the brief point of equilibrium
+            - Nostrils are only an external lever, not the *nadis* themselves: congestion introduces background noise from below, while deeper balance is regulated at the level of the pranic body, autonomic nervous system (extended exhalation, diaphragm), and attention
+          - *Kapalabhati* (breath of fire)
+          - *Shakti Chalana Kriya*
+      - *Pratyahara* — senses
+        - `prati-ā-√hṛ` — drawing [the senses] back in
+        - 2.54. *Pratyahara* is [the state] when the sense organs disengage from their [external] objects and, as it were, take on the nature of the mind itself
+          - Disconnecting the external sensory channels — the fuel for dopaminergic novelty-seeking
+          - Halting the outward leakage of attention and turning it inward
+          - Everyday example — sleep: the sense organs are still there, yet you feel nothing
         - 2.55. From this — supreme command over the sense organs
-        - Disconnecting the external sensory channels through which the brain continuously feeds the dopaminergic novelty-seeking system
-        - Halting the outward leakage of attention and turning it inward
         - Removes the very need to fight distractions at the next limb
-    - Internal limbs (6–8): working with attention
-      - 6\. *Dharana* (`√dhṛ` — to hold [attention])
-        - 3.1. *Dharana* is holding *chitta* in a particular domain
-        - Not Western "concentration" (aggressively narrowing focus and fighting the background, which only tightens the filter's spasm)
-        - Calm anchoring of attention in a chosen domain, eliminating discreteness (the mind jumping from thought to thought)
-        - The final point of gentle "isometric holding" in the *Ashtanga* protocol
+    - Internal limbs (6–8): alchemy of attention
+      - *Dharana* — holding attention
+        - 3.1. *Dharana* is holding the mind in a particular domain
+        - Not Western "concentration"
+          - aggressively narrowing focus and fighting the background only tightens the doer's spasm
+        - Eliminates the mind jumping from thought to thought
         - 112 *dharanas* of the *Vigyana Bhairava Tantra*
           - Corresponding to the 112 chakras in the body
           - Osho's *The Book of Secrets*
-      - 7\. *Dhyana* (*chan*, *zen*)
+      - *Dhyana* (*Zen*) — unbroken flow of attention
         - 3.2. *Dhyana* is the unbroken flow of attention toward that [domain]
-        - When the anchoring of *Dharana* becomes an unbroken, effortless stream, a reflexive release of the spasm occurs
+        - When *Dharana* becomes an unbroken, effortless stream, a reflexive release of the spasm occurs
         - What becomes primary is the continuity of the stream of awareness itself (rather than the effort of holding onto the anchor-object)
         - Gurdjieff's self-remembering
           - The ultimate *dharana* on the subtlest possible object of observation — the sense "I am"
-      - 8\. *Samadhi*
-        - 3.3. That very [*dhyana*], when it shines as the object alone and is as if devoid of its own nature, is *samadhi*
+      - *Samadhi* — trance
+        - 3.3. That very [*dhyana*], when it shines as the object alone and is as if devoid of its own nature, is trance
         - In the still mirror of self-reflection, attention discovers its own Source
           - The separate conceptual "I" is exposed as an empty reflection
           - Only pure, formless presence remains — "Amness" (*Asmita*, see 1.17)
         - Next, even the subtlest stance of a separate "witness" dissolves
         - Consciousness abides in its primordial unity without division into subject and object
         - Cognition steps beyond syntax — words and logical inference — and becomes direct apprehension of living reality
-        - Stages of *samadhi* (with seed → without seed)
+        - Stages of trance (with seed → without seed)
           - 1.42. *Samapatti* (see 2.47) with deliberation is [the one] mixed with fictions [confusing] word, object, and knowledge
           - 1.43. [*Samapatti*] without deliberation is [the one that], upon the complete purification of memory, is as if devoid of its own nature and shines as the object alone
           - 1.44. By this very [principle], [*samapattis*] with contemplation and without contemplation, directed to subtle objects, are explained
           - 1.45. And the realm of subtle objects culminates in that which is devoid of marks
-          - 1.46. These very [*samapattis*] are *samadhi* with seed
+          - 1.46. These very [*samapattis*] are trance with seed
           - 1.47. When [*samapatti*] without contemplation matures, inner clarity [opens]
           - 1.48. In that [clarity], understanding is truth-bearing
           - 1.49. [It opens] something different from understanding born of what is heard and of inference, because [it apprehends] the concrete phenomenon
           - 1.50. The *samskara* born of this [understanding] displaces other *samskaras*
-          - 1.51. With the cessation of even this [*samskara*], since all [of them] cease, there is *samadhi* without seed
+          - 1.51. With the cessation of even this [*samskara*], since all [of them] cease, there is trance without seed
             - From "zero-learning" (rote memorization) to "learning Zero" (*nirbija-samadhi*)
       - 3.4. These three together [in one domain] are *samyama*\*
-        - \* *Samyama* (`sam-√yam` "complete holding together") — the synthesis of *dharana*, *dhyana*, and *samadhi*
+        - \* *Samyama* (`sam-√yam` "complete holding together") — the synthesis of *dharana*, *dhyana*, and trance (*samadhi*)
         - 3.5. From mastery over it — the light of understanding
         - 3.6. Its application is by stages
         - 3.7. These three [limbs] are internal compared to the preceding [five]
-        - 3.8. Yet even this [triad] is an external limb with respect to [*samadhi*] without seed
+        - 3.8. Yet even this [triad] is an external limb with respect to [trance] without seed
         - 3.23. [From *samyama*] on friendliness and the rest [of 1.33], [their] strengths [are gained]
         - 3.24. [From *samyama*] on strengths, [the corresponding strengths are gained] — the strength of an elephant and the like
         - 3.36. From this [knowledge of *purusha* through *samyama*] arise illumination, clairaudience, clairvoyance, and [similarly clear] touch, taste, and smell
-        - 3.37. For *samadhi*, these [powers] are obstacles, yet upon emerging [into the ordinary world], [they are] perfections
+        - 3.37. For trance, these [powers] are obstacles, yet upon emerging [into the ordinary world], [they are] perfections
         - 3.42. From *samyama* on the connection between body and space, and from *samapatti* with light cotton-down — levitation
-        - 4.1. Perfections arise from birth, substances, *mantras*\*, *tapas*, or *samadhi*
+        - 4.1. Perfections arise from birth, substances, *mantras*\*, *tapas*, or trance
           - \* *Mantra* (`√man` "mind, consciousness" + `-tra` "instrument, liberator") — precise sound as an instrument for acting upon reality
 
 ## 3. Invisible College 2.0
@@ -852,7 +957,7 @@ markmap:
       - The *Register Book*
         - The Royal Society's single manuscript ledger recording experiments, protocols, and authorship (open memory where verifiable results carried weight, not university titles)
       - From fundamental science to rebuilding the world (1666)
-        - After the Great Fire of London (1666), practitioners from this circle (Wren—appointed a King's Commissioner for Rebuilding London and, from 1669, Surveyor-General of the King's Works—and Hooke as City Surveyor) designed and led the capital's reconstruction
+        - After the Great Fire of London (1666), practitioners from this circle (Wren — appointed a King's Commissioner for Rebuilding London and, from 1669, Surveyor-General of the King's Works — and Hooke as City Surveyor) designed and led the capital's reconstruction
         - Limit: economics remained tied to royal appointments, and the Society itself soon hardened into status bureaucracy
   - Synthesis of two historical lessons
     - East (Vidyaranya, see "Diagnosis")
