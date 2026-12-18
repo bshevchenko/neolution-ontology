@@ -7,7 +7,7 @@
 **An Exact Translation Grounded in Sanskrit Grammar**  
 **Method:** Paninian morphology (`Aṣṭādhyāyī`) · Patanjali's usage (`Mahābhāṣya`) · Internal invariant across all 195 sutras (without *Vyasa-bhashya* and later accretions)
 
-> **Note:** Standard 195-sutra canon (51 + 55 + 55 + 34); the late interpolation `etena śabdādy-antardhānam uktam` (3.22 in 196-sutra editions) is omitted from numbering. The translation itself strictly follows Sanskrit grammar; square brackets `[...]` mark only Paninian *anuvritti* (carry-over from prior sutras) and minimal syntactic glue. Borrowed terms are italicized and accompanied by a `*` footnote at first appearance — footnotes serve as living explanations for the modern reader rather than literal grammatical commentary.
+> **Note:** Standard 195-sutra canon (51 + 55 + 55 + 34); the late interpolation `etena śabdādy-antardhānam uktam` (3.22 in 196-sutra editions) is omitted from numbering. The translation itself strictly follows Sanskrit grammar; square brackets `[...]` mark only Paninian *anuvritti* (carry-over from prior sutras) and minimal syntactic glue. Borrowed terms are italicized; both they and key translated concepts are accompanied by a `*` footnote at first appearance — footnotes serve as living explanations for the modern reader rather than literal grammatical commentary.
 
 ---
 
@@ -16,17 +16,17 @@
 **1.1.** Now — the discipline<sup>&#42;</sup> of *yoga*.
 > `atha yogānuśāsanam`<br>&#42; **discipline** (`anuśāsana`, `anu-√śās`) — in the original sense of Latin *discere* (direct learning and discernment, see [GENESIS.md](../GENESIS.md)), not obedience or drill.
 
-**1.2.** *Yoga* is the cessation of the *vrittis*<sup>&#42;&#42;</sup> of *chitta*<sup>&#42;</sup>.
-> `yogaś citta-vṛtti-nirodhaḥ`<br>&#42; ***chitta*** (`citta`, `√cit` "to perceive, be aware") — the reflective apparatus of perception, distinct from the pure Seer (1.3).<br>&#42;&#42; ***vritti*** (`vṛtti`, `√vṛt` "to turn, operate") — any operating mode of *chitta*, not merely "thoughts" or "fluctuations" (five kinds in 1.5–1.11).
+**1.2.** *Yoga* is the cessation of the waves<sup>&#42;&#42;</sup> of the mind<sup>&#42;</sup>.
+> `yogaś citta-vṛtti-nirodhaḥ`<br>&#42; **mind** (`citta`, `√cit` "to perceive, be aware") — the reflective apparatus of perception (crystal), distinct from the pure Seer (1.3).<br>&#42;&#42; **waves** (`vṛtti`, `√vṛt` "to turn, operate") — any operating mode of the mind (five kinds in 1.5–1.11).
 
 **1.3.** Then — the Seer's abiding in its own nature.
 > `tadā draṣṭuḥ svarūpe 'vasthānam`
 
-**1.4.** In any other [state] — [the Seer's] taking the form of the *vrittis*.
+**1.4.** In any other [state] — [the Seer's] taking the form of the waves.
 > `vṛtti-sārūpyam itaratra`
 
-**1.5.** The *vrittis* are of five kinds — bringing suffering and not bringing suffering.
-> `vṛttayaḥ pañcatayyaḥ kliṣṭākliṣṭāḥ`
+**1.5.** The waves are of five kinds [and can be] obscured<sup>&#42;</sup> and unobscured.
+> `vṛttayaḥ pañcatayyaḥ kliṣṭākliṣṭāḥ`<br>&#42; **obscured** (`kliṣṭa`, from `√kliś` "suffering, torment") — from the same root as the five obscurations (`kleśa`, see 1.24, 2.3–2.9).
 
 **1.6.** [They are] valid cognition, misconception, fiction, sleep, and memory.
 > `pramāṇa-viparyaya-vikalpa-nidrā-smṛtayaḥ`
@@ -40,13 +40,13 @@
 **1.9.** Fiction is a verbal representation devoid of anything real.
 > `śabda-jñānānupātī vastu-śūnyo vikalpaḥ`
 
-**1.10.** Sleep is the *vritti* grounded in the apprehension of absence.
+**1.10.** Sleep is the wave grounded in the apprehension of absence.
 > `abhāva-pratyayālambanā vṛttir nidrā`
 
 **1.11.** Memory is a perceived object not slipping away.
 > `anubhūta-viṣayāsaṃpramoṣaḥ smṛtiḥ`
 
-**1.12.** Cessation [of the *vrittis*] is through practice and dispassion.
+**1.12.** Cessation [of the waves] is through practice and dispassion.
 > `abhyāsa-vairāgyābhyāṃ tan-nirodhaḥ`
 
 **1.13.** Practice is the effort for steadiness in that [cessation].
@@ -59,18 +59,18 @@
 > `dṛṣṭānuśravika-viṣaya-vitṛṣṇasya vaśīkāra-saṃjñā vairāgyam`
 
 **1.16.** The highest [dispassion] is freedom from craving for the *gunas*<sup>&#42;</sup> through the recognition of *purusha*<sup>&#42;&#42;</sup>.
-> `tat paraṃ puruṣa-khyāter guṇa-vaitṛṣṇyam`<br>&#42; ***guna*** (`guṇa`, lit. "strand, constituent quality") — the three fundamental qualities of the manifest world: clarity (*sattva*), activity (*rajas*), and inertia (*tamas*).<br>&#42;&#42; ***purusha*** (`puruṣa`) — pure consciousness (the same unchanging Seer of 1.3), irreducible to *chitta* and the *gunas*.
+> `tat paraṃ puruṣa-khyāter guṇa-vaitṛṣṇyam`<br>&#42; ***guna*** (`guṇa`, lit. "strand, constituent quality") — the three fundamental qualities of the manifest world: clarity (*sattva*), activity (*rajas*), and inertia (*tamas*).<br>&#42;&#42; ***purusha*** (`puruṣa`) — pure consciousness (the same unchanging Seer of 1.3), irreducible to the mind and the *gunas*.
 
-**1.17.** [*Samadhi*]<sup>&#42;</sup> with clear awareness is accompanied by deliberation, contemplation, bliss, or *asmita*<sup>&#42;&#42;</sup>.
-> `vitarka-vicārānandāsmitā-rūpānugamāt saṃprajñātaḥ`<br>&#42; ***samadhi*** (`samādhi`, `sam-ā-√dhā` "complete bringing together") — the state in which the division between subject (Seer) and object disappears (see also 3.3).<br>&#42;&#42; ***asmita*** (`asmitā`, from `asmi` — cognate with English *am* + "-ness") — pure sense of being without a separate "I" (*am-ness*; in 2.6, its coarsened form as false identification).
+**1.17.** [Trance]<sup>&#42;</sup> with clear awareness is accompanied by deliberation, contemplation, bliss, or *asmita*<sup>&#42;&#42;</sup>.
+> `vitarka-vicārānandāsmitā-rūpānugamāt saṃprajñātaḥ`<br>&#42; **trance** (`samādhi`, `sam-ā-√dhā` "complete bringing together") — the state in which the division between subject (Seer) and object disappears (see also 3.3).<br>&#42;&#42; ***asmita*** (`asmitā`, from `asmi` — cognate with English *am* + "-ness") — pure sense of being without a separate "I" (*am-ness*; in 2.6, its coarsened form as false identification).
 
-**1.18.** The other [*samadhi*] is preceded by the practice whose content is the stopping [of *vrittis*]; in it, only *samskaras*<sup>&#42;</sup> remain.
-> `virāma-pratyayābhyāsa-pūrvaḥ saṃskāra-śeṣo 'nyaḥ`<br>&#42; ***samskara*** (`saṃskāra`, `sam-√kṛ` "to put together, form") — latent imprints ("seeds") of past experience in *chitta*, from which *vrittis* sprout. When activated, such an imprint becomes memory (1.11).
+**1.18.** The other [trance] is preceded by the practice whose content is the stopping [of waves]; in it, only *samskaras*<sup>&#42;</sup> remain.
+> `virāma-pratyayābhyāsa-pūrvaḥ saṃskāra-śeṣo 'nyaḥ`<br>&#42; ***samskara*** (`saṃskāra`, `sam-√kṛ` "to put together, form") — latent imprints ("seeds") of past experience in the mind, from which waves sprout. When activated, such an imprint becomes memory (1.11).
 
 **1.19.** For the bodiless<sup>&#42;</sup> and those merged into *prakriti*<sup>&#42;&#42;</sup>, [it] is conditioned by [their] state of existence.
 > `bhava-pratyayo videha-prakṛti-layānām`<br>&#42; **bodiless** (`videha`) — abiding in subtle states outside the physical body (see 3.43).<br>&#42;&#42; ***prakriti*** (`prakṛti`, `pra-√kṛ` "primary creation") — nature as a whole: from its unmanifest ground to the manifest world of the *gunas* (1.16), distinct from *purusha*; "those merged into *prakriti*" (`prakṛti-laya`) — those dissolved in it without reaching *purusha*.
 
-**1.20.** For the others, [it] is preceded by trust, vitality, recollection, *samadhi* [with awareness], and understanding.
+**1.20.** For the others, [it] is preceded by trust, vitality, recollection, trance [with awareness], and understanding.
 > `śraddhā-vīrya-smṛti-samādhi-prajñā-pūrvaka itareṣām`
 
 **1.21.** For those whose aspiration is intense, [it] is near.
@@ -79,11 +79,11 @@
 **1.22.** And even within that [nearness], there is a distinction — whether [the practice is] mild, moderate, or utmost.
 > `mṛdu-madhyādhimātratvāt tato 'pi viśeṣaḥ`
 
-**1.23.** Or [*samadhi* is attained] through surrender to *Ishvara*<sup>&#42;</sup>.
+**1.23.** Or [trance is attained] through surrender to *Ishvara*<sup>&#42;</sup>.
 > `īśvara-praṇidhānād vā`<br>&#42; ***Ishvara*** (`īśvara`, `√īś` + `-vara` "possessing, sovereign") — defined below, in 1.24–1.26.
 
-**1.24.** *Ishvara* is a distinct *purusha*, untouched by *kleshas*<sup>&#42;</sup>, *karma*<sup>&#42;&#42;</sup>, [its] ripening, and accumulations.
-> `kleśa-karma-vipākāśayair aparāmṛṣṭaḥ puruṣa-viśeṣa īśvaraḥ`<br>&#42; ***klesha*** (`kleśa`, `√kliś` "suffering, torment" — the same root as in 1.5) — the five root distortions that generate suffering (see 2.3–2.9).<br>&#42;&#42; ***karma*** (`karma`, `√kṛ` "to do, act") — action that leaves a trace in *chitta* and produces consequences (see 2.12–2.14, 4.7).
+**1.24.** *Ishvara* is a distinct *purusha*, untouched by obscurations<sup>&#42;</sup>, *karma*<sup>&#42;&#42;</sup>, [its] ripening, and accumulations.
+> `kleśa-karma-vipākāśayair aparāmṛṣṭaḥ puruṣa-viśeṣa īśvaraḥ`<br>&#42; **obscurations** (`kleśa`, `√kliś` "suffering, torment" — the same root as in 1.5) — the five root distortions that generate suffering (see 2.3–2.9).<br>&#42;&#42; ***karma*** (`karma`, `√kṛ` "to do, act") — action that leaves a trace in the mind and produces consequences (see 2.12–2.14, 4.7).
 
 **1.25.** In him, the seed of omniscience is unsurpassed.
 > `tatra niratiśayaṃ sarvajña-bījam`
@@ -100,40 +100,40 @@
 **1.29.** From this — the attainment of inward-turned consciousness and the disappearance of obstacles.
 > `tataḥ pratyak-cetanādhigamo 'py antarāyābhāvaś ca`
 
-**1.30.** Illness, dullness, doubt, carelessness, laziness, lack of restraint, erroneous seeing, inability to find ground, and inability to hold [it] — these are distractions of *chitta*; they are the obstacles.
+**1.30.** Illness, dullness, doubt, carelessness, laziness, lack of restraint, erroneous seeing, inability to find ground, and inability to hold [it] — these are distractions of the mind; they are the obstacles.
 > `vyādhi-styāna-saṃśaya-pramādālasyāvirati-bhrāntidarśanālabdhabhūmikatvānavasthitatvāni citta-vikṣepās te 'ntarāyāḥ`
 
 **1.31.** Suffering, dejection, trembling of the body, inhalation, and exhalation accompany distraction.
 > `duḥkha-daurmanasyāṅgamejayatva-śvāsapraśvāsā vikṣepa-sahabhuvaḥ`
 
-**1.32.** To remove them — the practice [of holding *chitta* on] a single basis.
+**1.32.** To remove them — the practice [of holding the mind on] a single basis.
 > `tat-pratiṣedhārtham eka-tattvābhyāsaḥ`
 
-**1.33.** Clarification of *chitta* comes through cultivating friendliness toward the happy, compassion toward the suffering, joy in the worthy, and equanimity toward the unworthy.
+**1.33.** Clarification of the mind comes through cultivating friendliness toward the happy, compassion toward the suffering, joy in the worthy, and equanimity toward the unworthy.
 > `maitrī-karuṇā-muditopekṣāṇāṃ sukha-duḥkha-puṇyāpuṇya-viṣayāṇāṃ bhāvanātaś citta-prasādanam`
 
 **1.34.** Or — through exhalation and retention of *prana*<sup>&#42;</sup>.
 > `pracchardana-vidhāraṇābhyāṃ vā prāṇasya`<br>&#42; ***prana*** (`prāṇa`, `pra-√an` "to breathe, animate," cognate with Latin *anima*) — vital energy.
 
-**1.35.** Or — an arisen stream of sensory perception anchors the steadiness of the mind.
-> `viṣayavatī vā pravṛttir utpannā manasaḥ sthiti-nibandhanī`
+**1.35.** Or — an arisen stream of sensory perception anchors the steadiness of the mind<sup>&#42;</sup>.
+> `viṣayavatī vā pravṛttir utpannā manasaḥ sthiti-nibandhanī`<br>&#42; Here **mind** translates `manas` (`√man` "to think, coordinate" — cognate with English *mind*), the sensory-thinking faculty within the broader reflective mind (`citta`, 1.2; see also 2.41, 2.53).
 
 **1.36.** Or — [a stream of perception] free from sorrow and full of light.
 > `viśokā vā jyotiṣmatī`
 
-**1.37.** Or — *chitta* turned toward one free from attachment [attains steadiness].
+**1.37.** Or — the mind turned toward one free from attachment [attains steadiness].
 > `vītarāga-viṣayaṃ vā cittam`
 
-**1.38.** Or — [*chitta*] resting on the awareness of dreaming and sleep.
+**1.38.** Or — [the mind] resting on the awareness of dreaming and sleep.
 > `svapna-nidrā-jñānālambanaṃ vā`
 
 **1.39.** Or — through *dhyana*<sup>&#42;</sup> on what is close to one.
 > `yathābhimata-dhyānād vā`<br>&#42; ***dhyana*** (`dhyāna` — whence Chinese *chan* and Japanese *zen*) — the unbroken flow of attention (see 3.2); commonly translated as "meditation."
 
-**1.40.** The dominion of such [a steady *chitta*] spans from the infinitesimally small to the infinitely great.
+**1.40.** The dominion of such [a steady mind] [spans] from the infinitesimally small to the infinitely great.
 > `paramāṇu-paramamahattvānto 'sya vaśīkāraḥ`
 
-**1.41.** *Samapatti*<sup>&#42;</sup> is [the state] when the *vrittis* [of *chitta*] have subsided and, like a clear crystal, it takes on the coloring of whatever it rests upon: the perceiver, the perceiving, or the perceived.
+**1.41.** *Samapatti*<sup>&#42;</sup> is [the state] when the waves [of the mind] have subsided and, like a clear crystal, it takes on the coloring of whatever it rests upon: the perceiver, the perceiving, or the perceived.
 > `kṣīṇa-vṛtter abhijātasyeva maṇer grahītṛ-grahaṇa-grāhyeṣu tatstha-tadañjanatā samāpattiḥ`<br>&#42; ***samapatti*** (`samāpatti`, `sam-ā-√pad` "complete convergence, coincidence").
 
 **1.42.** Of these, *samapatti* with deliberation is [the one] mixed with fictions [confusing] word, object, and knowledge.
@@ -148,7 +148,7 @@
 **1.45.** And the realm of subtle objects culminates in that which is devoid of marks.
 > `sūkṣma-viṣayatvaṃ cāliṅga-paryavasānam`
 
-**1.46.** These very [*samapattis*] are *samadhi* with seed.
+**1.46.** These very [*samapattis*] are trance with seed.
 > `tā eva sabījaḥ samādhiḥ`
 
 **1.47.** When [*samapatti*] without contemplation matures, inner clarity [opens].
@@ -163,23 +163,23 @@
 **1.50.** The *samskara* born of this [understanding] displaces other *samskaras*.
 > `taj-jaḥ saṃskāro 'nya-saṃskāra-pratibandhī`
 
-**1.51.** With the cessation of even this [*samskara*], since all [of them] cease, there is *samadhi* without seed.
+**1.51.** With the cessation of even this [*samskara*], since all [of them] cease, there is trance without seed.
 > `tasyāpi nirodhe sarva-nirodhān nirbījaḥ samādhiḥ`
 
 ---
 
 ## Chapter 2: Sadhana-Pada (2.1–2.55)
 
-**2.1.** *Tapas*<sup>&#42;</sup>, self-study, and surrender to *Ishvara* are *kriya-yoga*<sup>&#42;&#42;</sup>.
-> `tapaḥ-svādhyāyeśvara-praṇidhānāni kriyā-yogaḥ`<br>&#42; ***tapas*** (`tapas`, `√tap` "to burn, heat") — inner heat: conscious effort and endurance that burn away inertia and impurities (not self-mortification; see 2.43).<br>&#42;&#42; ***kriya-yoga*** (`kriyā-yoga`, `√kṛ` "to do, act" — the same root as in *karma*, 1.24) — the *yoga* of action; unlike *karma*, which binds through consequences, *kriya* is conscious action leading toward liberation.
+**2.1.** *Tapas*<sup>&#42;</sup>, self-study, and surrender to *Ishvara* are *kriya*<sup>&#42;&#42;</sup>-*yoga*.
+> `tapaḥ-svādhyāyeśvara-praṇidhānāni kriyā-yogaḥ`<br>&#42; ***tapas*** (`tapas`, `√tap` "to burn, heat") — internal heat: intensity sustained through endurance that burns away inertia and impurities (neither suppression nor self-mortification; see 2.43).<br>&#42;&#42; ***kriya*** (`kriyā`, `√kṛ` "to do, act" — the same root as in *karma*, 1.24) — unlike *karma*, which binds through consequences, *kriya* is conscious action leading toward liberation.
 
-**2.2.** [It is] for cultivating *samadhi* and weakening the *kleshas*.
+**2.2.** [It is] for cultivating trance and weakening obscurations.
 > `samādhi-bhāvanārthaḥ kleśa-tanūkaraṇārthaś ca`
 
-**2.3.** Ignorance, *asmita*, attachment, aversion, and *abhinivesha*<sup>&#42;</sup> are the *kleshas*.
+**2.3.** Ignorance, *asmita*, attachment, aversion, and *abhinivesha*<sup>&#42;</sup> are the obscurations.
 > `avidyāsmitā-rāga-dveṣābhiniveśāḥ kleśāḥ`<br>&#42; ***abhinivesha*** (`abhiniveśa`, `abhi-ni-√viś` "to cling tenaciously, settle deeply into") — the deep, momentum-driven grip on one's own identity, the fear of non-being (see 2.9).
 
-**2.4.** Ignorance is the soil for the rest [of the *kleshas*] — dormant, weakened, interrupted, or active.
+**2.4.** Ignorance is the soil for the rest [of the obscurations] — dormant, weakened, interrupted, or active.
 > `avidyā kṣetram uttareṣāṃ prasupta-tanu-vicchinnodārāṇām`
 
 **2.5.** Ignorance is taking the impermanent for eternal, the impure for pure, suffering for happiness, and non-Self for Self.
@@ -197,13 +197,13 @@
 **2.9.** *Abhinivesha* flows by its own momentum, just as deeply rooted even in one who knows.
 > `svarasavāhī viduṣo 'pi tathārūḍho 'bhiniveśaḥ`
 
-**2.10.** In [their] subtle [state], these [*kleshas*] are removed by returning to the source.
+**2.10.** In [their] subtle [state], these [obscurations] are removed by returning to the source.
 > `te pratiprasava-heyāḥ sūkṣmāḥ`
 
-**2.11.** Their *vrittis* are removed by *dhyana*.
+**2.11.** Their waves are removed by *dhyana*.
 > `dhyāna-heyās tad-vṛttayaḥ`
 
-**2.12.** The accumulation of *karma*, rooted in the *kleshas*, is experienced in the seen [present] or unseen [future] births.
+**2.12.** The accumulation of *karma*, rooted in obscurations, is experienced in the seen [present] or unseen [future] births.
 > `kleśa-mūlaḥ karmāśayo dṛṣṭādṛṣṭa-janma-vedanīyaḥ`
 
 **2.13.** So long as the root exists, its ripening is birth, lifespan, and experience.
@@ -212,7 +212,7 @@
 **2.14.** They bear fruit as delight or torment, since their cause is the worthy or the unworthy.
 > `te hlāda-paritāpa-phalāḥ puṇyāpuṇya-hetutvāt`
 
-**2.15.** Because of the sufferings of change, anguish, and *samskaras*, and because of the conflict among the *vrittis* of the *gunas*, to one who discerns, all is suffering alone.
+**2.15.** Because of the sufferings of change, anguish, and *samskaras*, and because of the conflict among the waves of the *gunas*, to one who discerns, all is suffering alone.
 > `pariṇāma-tāpa-saṃskāra-duḥkhair guṇa-vṛtti-virodhāc ca duḥkham eva sarvaṃ vivekinaḥ`
 
 **2.16.** Suffering that has not yet come is to be avoided.
@@ -227,7 +227,7 @@
 **2.19.** The differentiated, the undifferentiated, that which has only a mark, and that which is devoid of marks are the stages of the *gunas*.
 > `viśeṣāviśeṣa-liṅga-mātrāliṅgāni guṇa-parvāṇi`
 
-**2.20.** The Seer is seeing itself alone; though pure, [it] looks along with the contents [of *chitta*].
+**2.20.** The Seer is seeing itself alone; though pure, [it] looks along with the contents [of the mind].
 > `draṣṭā dṛśi-mātraḥ śuddho 'pi pratyayānupaśyaḥ`
 
 **2.21.** The very essence of the seen is solely for the sake of that [Seer].
@@ -236,7 +236,7 @@
 **2.22.** Though [the seen] has vanished for one whose purpose is fulfilled, [it] has not vanished [altogether], being common to the rest.
 > `kṛtārthaṃ prati naṣṭam apy anaṣṭaṃ tad-anya-sādhāraṇatvāt`
 
-**2.23.** Conjunction is the cause of apprehending the own nature of the power of the owned and the power of the owner.
+**2.23.** Conjunction is the condition for apprehending the own nature of the power of the owned and the power of the owner.
 > `sva-svāmi-śaktyoḥ svarūpopalabdhi-hetuḥ saṃyogaḥ`
 
 **2.24.** The cause of this [conjunction] is ignorance.
@@ -254,11 +254,11 @@
 **2.28.** From practicing the limbs of *yoga*, as impurities dwindle — a radiance of knowledge reaching all the way to clear discernment.
 > `yogāṅgānuṣṭhānād aśuddhi-kṣaye jñāna-dīptir ā viveka-khyāteḥ`
 
-**2.29.** *Yama*, *niyama*, *asana*, *pranayama*, *pratyahara*, *dharana*, *dhyana*, and *samadhi* are the eight limbs [of *yoga*]<sup>&#42;</sup>.
+**2.29.** *Yama*, *niyama*, *asana*, *pranayama*, *pratyahara*, *dharana*, *dhyana*, and trance are the eight limbs [of *yoga*]<sup>&#42;</sup>.
 > `yama-niyamāsana-prāṇāyāma-pratyāhāra-dhāraṇā-dhyāna-samādhayo 'ṣṭāv aṅgāni`<br>&#42; Patanjali defines the first six limbs below: ***yama*** (`√yam` "to hold, direct," 2.30), ***niyama*** (`ni-√yam` "inner ordering," 2.32), ***asana*** (`√ās` "to abide, sit," 2.46), ***pranayama*** (`prāṇa` + `āyāma` "extension, regulation of *prana*," 2.49), ***pratyahara*** (`prati-ā-√hṛ` "drawing [the senses] back in," 2.54), ***dharana*** (`√dhṛ` "to hold [attention]," 3.1).
 
-**2.30.** Non-violence, truthfulness, non-stealing, *brahmacharya*<sup>&#42;</sup>, and non-possessiveness are the *yamas*<sup>&#42;&#42;</sup>.
-> `ahiṃsā-satyāsteya-brahmacaryāparigrahā yamāḥ`<br>&#42; ***brahmacharya*** (`brahmacarya`, `brahma` "the divine, boundless" + `√car` "to walk, follow") — literally "walking the divine path": conserving and integrally directing vital energy without dissipation (not mechanical celibacy; see 2.38).<br>&#42;&#42; The ***yamas*** are defined by intention rather than the literal form of an act (for instance, outward force or verbal falsehood can serve non-violence and truth).
+**2.30.** Non-violence, truth<sup>&#42;</sup>, non-stealing, *brahmacharya*<sup>&#42;&#42;</sup>, and non-possessiveness are the *yamas*<sup>&#42;&#42;&#42;</sup>.
+> `ahiṃsā-satyāsteya-brahmacaryāparigrahā yamāḥ`<br>&#42; **truth** (`satya`, from `sat` "that which exists, reality") — alignment with reality rather than formal verbal truthfulness.<br>&#42;&#42; ***brahmacharya*** (`brahmacarya`, `brahma` "the divine, boundless" + `√car` "to walk, follow") — literally "walking the divine path": conserving and transforming vital energy (see 2.38).<br>&#42;&#42;&#42; The ***yamas*** are defined by intention rather than the literal form of an act (for instance, outward force or verbal falsehood can serve non-violence and truth).
 
 **2.31.** When [the *yamas* are] unbounded by birth, place, time, or circumstance and encompass all, [they are] the great vow.
 > `jāti-deśa-kāla-samayānavacchinnāḥ sārvabhaumā mahāvratam`
@@ -275,8 +275,8 @@
 **2.35.** In the presence of one established in non-violence, hostility vanishes.
 > `ahiṃsā-pratiṣṭhāyāṃ tat-sannidhau vaira-tyāgaḥ`
 
-**2.36.** In one established in truthfulness, actions<sup>&#42;</sup> gain [the power] to bear fruit.
-> `satya-pratiṣṭhāyāṃ kriyā-phalāśrayatvam`<br>&#42; Here `kriyā` ("action") includes not only physical deeds, but also speech and intention: what is spoken ceases to diverge from reality and comes true.
+**2.36.** In one established in truth, action<sup>&#42;</sup> gains [the power] to bear fruit.
+> `satya-pratiṣṭhāyāṃ kriyā-phalāśrayatvam`<br>&#42; Here `kriyā` ("action") includes not only physical deeds, but also thought, speech, and intention.
 
 **2.37.** Before one established in non-stealing, treasures of every kind present themselves.
 > `asteya-pratiṣṭhāyāṃ sarva-ratnopasthānam`
@@ -284,8 +284,8 @@
 **2.38.** One established in *brahmacharya* gains vitality.
 > `brahmacarya-pratiṣṭhāyāṃ vīrya-lābhaḥ`
 
-**2.39.** Upon steadiness in non-possessiveness — complete comprehension of the causes and nature of births.
-> `aparigraha-sthairye janma-kathaṃtā-sambodhaḥ`
+**2.39.** Upon steadiness in non-possessiveness<sup>&#42;</sup> — complete comprehension of the causes and nature of births.
+> `aparigraha-sthairye janma-kathaṃtā-sambodhaḥ`<br>&#42; **non-possessiveness** (`aparigraha`, `a-pari-√grah` "not grasping, absence of possessive grip") — the capacity to hold any form or resource without being possessed by it.
 
 **2.40.** From purification — disgust with one's own body and detachment from the [bodies] of others.
 > `śaucāt svāṅga-jugupsā parair asaṃsargaḥ`
@@ -302,7 +302,7 @@
 **2.44.** From self-study — union with the chosen deity<sup>&#42;</sup>.
 > `svādhyāyād iṣṭa-devatā-saṃprayogaḥ`<br>&#42; **chosen deity** (`iṣṭa-devatā`, `√iṣ` "to seek, aspire" / `√yaj` "to revere" + `√div` "to shine") — not a deity picked on a whim, but the divine principle that corresponds to the practitioner's own nature and is revealed through self-study.
 
-**2.45.** From surrender to *Ishvara* — perfection of *samadhi*.
+**2.45.** From surrender to *Ishvara* — perfection of trance.
 > `samādhi-siddhir īśvara-praṇidhānāt`
 
 **2.46.** *Asana* is a steady and comfortable posture.
@@ -329,7 +329,7 @@
 **2.53.** And the mind gains the capacity for *dharana*.
 > `dhāraṇāsu ca yogyatā manasaḥ`
 
-**2.54.** *Pratyahara* is [the state] when the sense organs disengage from their [external] objects and, as it were, take on the nature of *chitta* itself.
+**2.54.** *Pratyahara* is [the state] when the sense organs disengage from their [external] objects and, as it were, take on the nature of the mind itself.
 > `sva-viṣayāsaṃprayoge cittasya svarūpānukāra ivendriyāṇāṃ pratyāhāraḥ`
 
 **2.55.** From this — supreme command over the sense organs.
@@ -339,17 +339,17 @@
 
 ## Chapter 3: Vibhuti-Pada (3.1–3.55)
 
-**3.1.** *Dharana* is holding *chitta* in a particular domain.
+**3.1.** *Dharana* is holding the mind in a particular domain.
 > `deśa-bandhaś cittasya dhāraṇā`
 
 **3.2.** *Dhyana* is the unbroken flow of attention toward that [domain].
 > `tatra pratyayaikatānatā dhyānam`
 
-**3.3.** That very [*dhyana*], when it shines as the object alone and is as if devoid of its own nature, is *samadhi*.
+**3.3.** That very [*dhyana*], when it shines as the object alone and is as if devoid of its own nature, is trance.
 > `tad evārtha-mātra-nirbhāsaṃ svarūpa-śūnyam iva samādhiḥ`
 
 **3.4.** These three together [in one domain] are *samyama*<sup>&#42;</sup>.
-> `trayam ekatra saṃyamaḥ`<br>&#42; ***samyama*** (`saṃyama`, `sam-√yam` "complete holding together") — the synthesis of *dharana*, *dhyana*, and *samadhi*.
+> `trayam ekatra saṃyamaḥ`<br>&#42; ***samyama*** (`saṃyama`, `sam-√yam` "complete holding together") — the synthesis of *dharana*, *dhyana*, and trance.
 
 **3.5.** From mastery over it — the light of understanding.
 > `taj-jayāt prajñālokaḥ`
@@ -360,7 +360,7 @@
 **3.7.** These three [limbs] are internal compared to the preceding [five].
 > `trayam antaraṅgaṃ pūrvebhyaḥ`
 
-**3.8.** Yet even this [triad] is an external limb with respect to [*samadhi*] without seed.
+**3.8.** Yet even this [triad] is an external limb with respect to [trance] without seed.
 > `tad api bahiraṅgaṃ nirbījasya`
 
 **3.9.** —
@@ -447,7 +447,7 @@
 **3.36.** From this [knowledge of *purusha* through *samyama*] arise illumination, clairaudience, clairvoyance, and [similarly clear] touch, taste, and smell.
 > `tataḥ prātibha-śrāvaṇa-vedanādarśāsvāda-vārtā jāyante`
 
-**3.37.** For *samadhi*, these [powers] are obstacles, yet upon emerging [into the ordinary world], [they are] perfections.
+**3.37.** For trance, these [powers] are obstacles, yet upon emerging [into the ordinary world], [they are] perfections.
 > `te samādhāv upasargā vyutthāne siddhayaḥ`
 
 **3.38.** —
@@ -508,7 +508,7 @@
 
 ## Chapter 4: Kaivalya-Pada (4.1–4.34)
 
-**4.1.** Perfections arise from birth, substances, *mantras*<sup>&#42;</sup>, *tapas*, or *samadhi*.
+**4.1.** Perfections arise from birth, substances, *mantras*<sup>&#42;</sup>, *tapas*, or trance.
 > `janmauṣadhi-mantra-tapaḥ-samādhi-jāḥ siddhayaḥ`<br>&#42; ***mantra*** (`mantra`, `√man` "mind, consciousness" + `-tra` "instrument, liberator") — precise sound as an instrument for acting upon reality.
 
 **4.2.** —
