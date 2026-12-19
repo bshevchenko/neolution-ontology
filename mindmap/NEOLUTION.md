@@ -199,9 +199,12 @@ markmap:
     - Stockholm Syndrome — the captive (consciousness) falls in love with its jailer (the brain), identifies with dopaminergic withdrawal, and defends the rules of its cage
   - The Turkey Problem (Taleb, 2007) and the Crack in the Illusion
     - A turkey fed for 1,000 days grows ever more convinced that the world was made for its pleasure and safety — right up until the Wednesday before Thanksgiving
-    - As long as external desires are fulfilled, the dopaminergic illusion is impenetrable
-    - People chase goals their entire lives and die without ever exhausting their desires
-    - Awakening begins when desires go unfulfilled and a crack opens in the wall of the filter
+    - As long as the belief holds that anything external can bring fulfillment, the illusion remains impenetrable: what is desired feeds hope, while what is gained merely moves the goalposts
+    - Many spend their entire lives in this chase and die without ever questioning it, even on their own Thanksgiving
+    - Awakening begins when the dopamine loop breaks down, opening a crack in the filter
+      - Loss or direct recognition of its inevitability exposes the impermanence of everything external
+      - The very mechanics of the loop become evident
+      - What is gained fails to satisfy, laying bare the futility of the chase
   - Question
     - Yet if this filter generates the illusory tail of "I," can it be hacked and shed from within using logic, self-analysis, and intellect alone?
 - The Meta-Logical Deadlock: Why Baron Munchausen Cannot Pull Himself Out by His Hair
@@ -372,7 +375,7 @@ markmap:
         - The stick used to stir the funeral pyre ultimately burns up along with the pyre itself (Ramana Maharshi)
     - Determinism of awakening ("when the student is ready, the master appears")
       - Student's readiness — the state of the "turkey in the oven" (see "Diagnosis" → "The Turkey Problem")
-        - Unfulfilled desires and the suffocation of one's own ego-filter make life inside unbearably cramped
+        - The futility of chasing external things and the suffocation of one's own ego-filter make life inside unbearably cramped
       - Any attempt by a teacher to "sit on the student's pot" to cook them prematurely is useless and harmful to both
       - The ego-cocoon must ripen from within on its own
         - A butterfly must break out of its cocoon on its own so the pressure unfolds its wings
