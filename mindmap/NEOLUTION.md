@@ -393,9 +393,6 @@ markmap:
       - *Samskaras*
         - Latent imprints ("seeds") of past experience in the mind, from which waves sprout
         - When activated, such an imprint becomes memory
-      - *Vasanas*
-        - Lit. "impregnation" (like the scent of flowers lingering in cloth after the flowers are gone)
-        - A persistent tendency where many similar *samskaras* merge into a pattern and drive one to seek similar experience again
     - \*\* *Vritti* (wave) — any operating mode of the mind
       - 5 kinds
         - Valid cognition
@@ -413,8 +410,7 @@ markmap:
           - A perceived object not slipping away
       - Can be obscured and unobscured
         - rooted or not rooted in the obscurations
-    - *Buddhi* — intellect
-      - Discernment
+    - *Buddhi* — intellect (discernment)
     - *Ahamkara* — ego
       - Identification ("this is me")
       - Appropriation ("this is mine")
@@ -423,6 +419,7 @@ markmap:
         - The "Mowgli" case
     - *Manas* — sensory-thinking mind
       - Signal processing
+      - Thinking
       - *Sankalpa*
         - Intention
         - Resolve
@@ -448,14 +445,45 @@ markmap:
         - Activity (*rajas*)
         - Inertia (*tamas*)
       - \*\* *Purusha* — the unchanging Seer, irreducible to the mind and the *gunas*
-  - Trance (*samadhi*) — stages on the path to complete cessation of the waves
-    - 1.17. [Trance] with clear awareness is accompanied by one of four:
-      - Deliberation
-      - Contemplation
-      - Bliss
-      - *Asmita*\*
+  - Trance (*samadhi*) — states of cessation of the waves (see "Types of Trance..." below)
+  - 1.21. For those whose aspiration is intense, [trance] is near
+  - 1.22. And even within that [nearness], there is a distinction — whether [the practice is] mild, moderate, or utmost
+- The essence of unlocking the filter is the capacity to do nothing, brought by the accumulation of ***antihabits***
+  - Conscious action (*kriya*\*, 2.1) leaves an antihabit that weakens old *samskaras* and habits
+    - \* *Kriya* (`kriyā`, `√kṛ` "to do, act" — the same root as in *karma*, 1.24) — unlike *karma*, which binds through consequences, *kriya* is conscious action leading toward liberation
+  - An old habit cannot be erased by command, nor does replacing it with "good" habits suffice — it is displaced only by a competing inhibitory imprint of cessation itself
+    - *nirodha-samskara* (3.9–3.10) — the imprint of cessation
+    - in neurobiology — extinction learning
+  - Antihabits dissolve *vasanas*\* before old seeds ripen into new scenarios — preventing future suffering (2.16)
+    - *Vasana* from `√vās` — "to perfume, impregnate with scent"; resonates with `√vas` "to dwell, settle within"
+    - Like the scent of flowers lingering in cloth after the flowers are gone
+    - A persistent tendency where many similar *samskaras* merge into a pattern and drive one to seek similar experience again
+    - Attract and reproduce similar scenarios in life
+    - Urges and cast of character
+  - Types of Trance and the Ultimate Antihabit
+    - 1.17. [Trance] with clear awareness (*samapatti*\*, with seed, 1.46) is accompanied by one of four:
+      - \* 1.41. *Samapatti* — when the waves [of the mind] have subsided, the mind, like a clear crystal, takes on the coloring of whatever it rests upon:
+        - `sam-ā-√pad` "complete convergence, coincidence"
+        - the perceiver
+        - the perceiving
+        - the perceived
+      - Deliberation (the perceived: gross objects)
+        - Mixed with fictions confusing word, object, and knowledge (1.42)
+        - Upon the complete purification of memory, as if devoid of its own nature and shining as the object alone (1.43)
+      - Contemplation (the perceived: subtle objects, 1.44 — culminating in that which is devoid of marks, 1.45)
+        - The same admixture of fictions on the subtle level
+        - Pure radiance of the subtle object without fictions
+          - Upon maturing, inner clarity opens (1.47)
+          - In that clarity, understanding is truth-bearing (1.48)
+          - Different from what is heard and from inference — apprehends the concrete phenomenon (1.49)
+          - **The ultimate antihabit** — the *samskara* born of this understanding displaces other *samskaras* (1.50)
+          - Cessation of even this *samskara* → trance without seed (1.51)
+      - Bliss (the perceiving)
+      - *Asmita*\* (the perceiver)
         - \* *Asmita* (from `asmi` — cognate with English *am* + "-ness") — pure sense of being without a separate "I" (*am-ness*; distinct from the obscuration of false identification)
-    - 1.18. The other [trance] is preceded by the practice whose content is the stopping [of waves]; in it, only *samskaras* remain
+    - 1.18. The other [trance] (without seed, 1.51) is preceded by the practice whose content is the stopping [of waves]; in it, only *samskaras* remain
+      - Neither an anchor-object nor a seed of new waves
+      - From "zero-learning" (rote memorization) to "learning Zero"
       - 1.19. For the bodiless\* and those merged into *prakriti*\*\*, [it] is conditioned by [their] state of existence
         - \* Bodiless (`videha`) — abiding in subtle states outside the physical body
         - \*\* *Prakriti* (`pra-√kṛ` "primary creation") — nature as a whole: from its unmanifest ground to the manifest world of qualities (*gunas*), distinct from the Seer (*purusha*)
@@ -463,12 +491,9 @@ markmap:
         - Trust
         - Vitality
         - Recollection
-        - Trance [with awareness]
+        - Trance [with seed]
         - Understanding
-  - 1.21. For those whose aspiration is intense, [it] is near
-  - 1.22. And even within that [nearness], there is a distinction — whether [the practice is] mild, moderate, or utmost
 - Two Routes to Total Non-Doing
-  - The essence of unlocking the filter is the capacity to do nothing (cessation of the spasm of the illusory doer)
   - Route A: The Direct Shortcut — *Ishvara Pranidhana*
     - Direct exit without preliminary stages — surrender to the Source
       - For a mind ripened in the "oven" of life to the capacity for genuine devotion and stripped of faith in personal control
@@ -572,35 +597,51 @@ markmap:
           - Ramana Maharshi: drew on *Jivanmukti Viveka*, insisted on working through *vasanas*, recommended *pranayama* and proper diet, and kept his ashram in impeccable material order
       - A distinct freedom, effectiveness, and grace in embodied life. Perfections (see below)
     - Practice
-      - 2.1. *Tapas*\*, self-study, and surrender to *Ishvara* (see Route A) are *kriya*\*\*-*yoga*
-        - \* *Tapas* — see *Niyama* → *Tapas*
-        - \*\* *Kriya* (`kriyā`, `√kṛ` "to do, act" — the same root as in *karma*, 1.24) — unlike *karma*, which binds through consequences, *kriya* is conscious action leading toward liberation
-      - 2.2. [It is] for cultivating trance and weakening obscurations
-      - 2.10. In [their] subtle [state], these [obscurations] are removed by returning to the source
-        - 2.11. Their waves are removed by *dhyana* (see Limb 7)
+      - *Kriya-yoga* — for cultivating trance and weakening obscurations (2.1–2.2)
+        - see *Niyama*
+          - *Tapas*
+          - Self-study
+          - Surrender to *Ishvara*
+        - 2.10. In [their] subtle [state], these [obscurations] are removed by returning to the source
+        - 2.11. Their waves are removed by *dhyana* (unbroken flow of attention, see Limb 7)
         - 2.12. The accumulation of *karma*, rooted in obscurations, is experienced in the seen [present] or unseen [future] births
         - 2.13. So long as the root exists, its ripening is birth, lifespan, and experience
         - 2.14. They bear fruit as delight or torment, since their cause is the worthy or the unworthy
-      - 2.15. Because of the sufferings of change, anguish, and *samskaras*, and because of the conflict among the waves of the *gunas*, to one who discerns, all is suffering alone
+          - good and bad *karma*
+          - the good is the enemy of the Great
+      - **To one who discerns, all is suffering alone** (2.15)
+        - Because of the sufferings of change
+        - Anguish and *samskaras*
+        - Conflicts among the waves of the *gunas*
       - 2.16. Suffering that has not yet come is to be avoided
-      - 2.17. The conjunction of the Seer and the seen is the cause of what is to be avoided
-        - 2.18. The seen — whose nature is light, action, and stability, composed of the elements and the sense organs — [exists] **for the sake of experience and liberation**
+        - Cause: the conjunction of the Seer and the seen (2.17)
+        - The seen exists for the sake of experience and liberation (2.18) of the Seer (2.21)
+          - light (*sattva*)
+          - action (*rajas*)
+          - stability (*tamas*)
+          - composed of:
+            - 5 elements
+            - the sense organs (*indriyas*)
+              - 5 organs of perception
+              - 5 organs of action
+              - mind (*manas*)
         - 2.19. Stages of the *gunas*:
           - The differentiated
           - The undifferentiated
           - That which has only a mark
           - That which is devoid of marks
         - 2.20. The Seer is seeing itself alone; though pure, [it] looks along with the contents [of the mind]
-          - 2.21. The very essence of the seen is solely for the sake of that [Seer]
-          - 2.22. Though [the seen] has vanished for one whose purpose is fulfilled, [it] has not vanished [altogether], being common to the rest
+        - 2.22. Though [the seen] has vanished for one whose purpose is fulfilled, [it] has not vanished [altogether], being common to the rest
       - 2.23. Conjunction is the condition for apprehending the own nature of the power of the owned and the power of the owner
         - 2.24. The cause of this [conjunction] is ignorance
         - 2.25. With the disappearance [of ignorance], conjunction disappears — that is the release; that is the *kaivalya*\* of the Seer
           - \* *Kaivalya* (`kevala` "alone, pure, undivided") — the complete freedom and aloneness of the Seer in its own nature
           - The historical "dualism" of *Samkhya* and *Yoga* (*Purusha* vs. *Prakriti*) serves as methodological scaffolding that drops away in *kaivalya* once the dissociative boundary is de-energized
-      - 2.26. Unbroken clear discernment is the means of release
+      - Exit: unbroken clear discernment (2.26)
         - 2.27. In one [who has attained clear discernment], understanding has seven ultimate stages
-      - 2.28. From practicing the limbs of *yoga*, as impurities dwindle — a radiance of knowledge reaching all the way to clear discernment
+          - 4 stages of the completed task (suffering is known → its causes have dwindled → cessation is attained → discernment is realized)
+          - 3 stages of the mind's release (its task is fulfilled → the *gunas* fold back into the source → the Seer abides in its own nature)
+      - Key: the 8 limbs (*ashtanga*) of *yoga* (2.28)
     - External limbs (1–5): ingredients
       - *Yama* — environment
         - `√yam` — to hold, direct
@@ -659,7 +700,22 @@ markmap:
           - The body as a ladder to the divine: raising and transforming energy
             - Against its natural downward leak through *apana* (downward flow of *prana*)
             - Generating *ojas*
-              - TODO definition
+              - `√vaj` "strength, vitality"
+              - Ayurveda: the subtle quintessence of all bodily tissues and sublimated reproductive energy; foundation of immunity, resilience, and clarity of mind
+              - The "lubricant" of frictionless life: a subtle non-physical field and conduit between the physical and the boundless
+              - With abundant *ojas*, the subtle / "divine" becomes ordinary communication and direct perception, while one's very presence stabilizes the surrounding space
+              - Built through
+                - *kriyas*
+                  - convert food resources from gross mass into *ojas*
+                - meditativeness
+                - a steady rhythm of life
+              - Depleted by
+                - compulsiveness
+                - excess sex and food
+                - stimulants
+                - emotional swings
+                - constant shifting of priorities
+                - toxic environment
             - Taoist alchemy ("Three Treasures")
               - *Jing* — sexual / foundational essence
               - *Qi* — vital energy
@@ -716,7 +772,7 @@ markmap:
             - DMT — psychedelic
               - Cortical biosynthesis in the mammalian brain experimentally demonstrated (Dean et al., 2019)
               - High-ventilation breathwork and DMT share a common EEG signature in humans (Lewis-Healey, Laukkonen et al., 2026)
-              - TODO: film *The Spirit Molecule*: the more DMT, the brighter and deeper the world — and vice versa
+              - Rick Strassman's hypothesis (*The Spirit Molecule*): endogenous DMT modulates the vividness and depth of the experienced world
         - *Tapas* (internal heat)
           - `√tap` — to burn, heat
           - Intensity through endurance
@@ -726,6 +782,8 @@ markmap:
             - Sustained intensity brings the system to the boiling point
             - "Water bubbles" — latent *samskaras* and automatisms rise from the bottom (burning away inertia and impurities)
             - Boiling, water turns into steam (spirit) and begins to rise upward
+          - "Roasting"
+          - Original *ascesis* (Greek *áskēsis* — "training, tempering") and simplicity
           - Brings through the dwindling of impurities (2.43)
             - perfection of the bodies
               - gross
@@ -738,6 +796,8 @@ markmap:
             - Ontological schemas (such as this one)
             - Classical systems mapping cycles and conditioning (see "Cosmology" → "Dimensions of Reality in Traditions and Physics")
               - R&D Front #2 (see "Invisible College 2.0")
+          - Repetition of *pranava* (*AUM*) — quintessence / "seed" of the Vedas
+            - *Chandogya* 2.23.2, *Manusmriti* 2.76–78
           - Principle: anything I can see as a mechanical schema of my body-mind is not Me (the Subject)
         - *Ishvara Pranidhana*
           - 2.45. From surrender to *Ishvara* — perfection of trance
@@ -747,8 +807,7 @@ markmap:
       - *Asana* — posture
         - `√ās` — to abide, sit
         - 2.46. *Asana* is a steady and comfortable posture
-        - 2.47. [*Asana* is attained] through the relaxation of effort and *samapatti*\* with the infinite
-          - \* *Samapatti* (`sam-ā-√pad` "complete convergence, coincidence") — the state when the waves [of the mind] have subsided and, like a clear crystal, it takes on the coloring of whatever it rests upon
+        - 2.47. [*Asana* is attained] through the relaxation of effort and *samapatti* with the infinite
         - 2.48. From this — immunity to the pairs of opposites
           - Heat and cold
           - Pain and pleasure
@@ -901,18 +960,7 @@ markmap:
         - Next, even the subtlest stance of a separate "witness" dissolves
         - Consciousness abides in its primordial unity without division into subject and object
         - Cognition steps beyond syntax — words and logical inference — and becomes direct apprehension of living reality
-        - Stages of trance (with seed → without seed)
-          - 1.42. *Samapatti* (see 2.47) with deliberation is [the one] mixed with fictions [confusing] word, object, and knowledge
-          - 1.43. [*Samapatti*] without deliberation is [the one that], upon the complete purification of memory, is as if devoid of its own nature and shines as the object alone
-          - 1.44. By this very [principle], [*samapattis*] with contemplation and without contemplation, directed to subtle objects, are explained
-          - 1.45. And the realm of subtle objects culminates in that which is devoid of marks
-          - 1.46. These very [*samapattis*] are trance with seed
-          - 1.47. When [*samapatti*] without contemplation matures, inner clarity [opens]
-          - 1.48. In that [clarity], understanding is truth-bearing
-          - 1.49. [It opens] something different from understanding born of what is heard and of inference, because [it apprehends] the concrete phenomenon
-          - 1.50. The *samskara* born of this [understanding] displaces other *samskaras*
-          - 1.51. With the cessation of even this [*samskara*], since all [of them] cease, there is trance without seed
-            - From "zero-learning" (rote memorization) to "learning Zero" (*nirbija-samadhi*)
+        - see 1.17–1.18 and 1.41–1.51
       - 3.4. These three together [in one domain] are *samyama*\*
         - \* *Samyama* (`sam-√yam` "complete holding together") — the synthesis of *dharana*, *dhyana*, and trance (*samadhi*)
         - 3.5. From mastery over it — the light of understanding
