@@ -210,7 +210,7 @@ The 8-limbed system of Ashtanga is not a rigid sequence of steps, but an interde
 The final "shedding of the tail" of the illusory ego nullifies the obscuration of ego-identification (*asmita*) and the chain of *kleshas*: the root of psychological suffering vanishes even while the living body remains in the world (*jivanmukti*, though without calibrating the vessel as in Section 5.3, sustaining the body after such a shift often becomes fragile or impossible). The confinement of the cocoon merely throws this freedom into relief upon awakening: stepping out of the dopamine chase frees lived experience from finite substitutes and restores its immediate taste. Thus the "unripe mango" of determinism (Node 1) finally ripens into freedom *from* the illusory doer.
 
 Here two vantage points on the indivisible Whole converge, like a river that rushes swiftly up close yet turns still when seen whole from high above. Within time, living growth unfolds as the infinite manifests through finite forms and their contrast: the seed outgrows its shell and recognizes itself as the Tree. Beyond time, the ground is already whole and needs nothing; the very question of an external cause or a "design" driven by lack loses meaning (Nodes 1 and 4). At this point, natural, uncaused bliss (*Ananda*) stands revealed:
-* **Beyond form** (since any fixed form is a boundary and an end);
+* **Beyond form** (since any form is a boundary and an end);
 * As the **eternally unfolding Tree of Life**.
 
 ---
