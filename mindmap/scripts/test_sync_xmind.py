@@ -839,6 +839,15 @@ class TestRealRepoSnapshot(unittest.TestCase):
 
             orig_en_md = (tmp_mindmap / "NEOLUTION.md").read_text(encoding="utf-8")
             orig_ru_md = (tmp_mindmap / "NEOLUTION.ru.md").read_text(encoding="utf-8")
+            orig_counts: dict[str, int] = {}
+            for lang, cfg in sync_xmind.LANG_CONFIGS.items():
+                orig_full = sync_xmind.read_xmind(
+                    tmp_mindmap / cfg.xmind_subdir / cfg.full_filename
+                )
+                orig_counts[lang] = len(
+                    sync_xmind.collect_topic_ids(orig_full.content[0]["rootTopic"])
+                )
+                self.assertGreaterEqual(orig_counts[lang], 1290)
 
             rc = sync_xmind.main(["--mindmap-dir", str(tmp_mindmap)])
             self.assertEqual(rc, 0)
@@ -858,7 +867,7 @@ class TestRealRepoSnapshot(unittest.TestCase):
                 full_arc = sync_xmind.read_xmind(xdir / cfg.full_filename)
                 self.assertFalse(full_arc.has_thumbnail)
                 full_ids = sync_xmind.collect_topic_ids(full_arc.content[0]["rootTopic"])
-                self.assertEqual(len(full_ids), 1290)
+                self.assertEqual(len(full_ids), orig_counts[lang])
                 self.assertEqual(len(full_arc.content[0]["relationships"]), 8)
 
                 part_node_sum = 0
@@ -870,7 +879,7 @@ class TestRealRepoSnapshot(unittest.TestCase):
                         sync_xmind.collect_topic_ids(parc.content[0]["rootTopic"])
                     )
                     part_rel_sum += len(parc.content[0]["relationships"])
-                self.assertEqual(part_node_sum + 1, 1290)
+                self.assertEqual(part_node_sum + 1, orig_counts[lang])
                 self.assertEqual(part_rel_sum, 8)
 
 
