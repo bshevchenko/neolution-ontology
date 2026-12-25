@@ -3,6 +3,7 @@ message: "If you reference this ontological framework, please cite it as below."
 authors:
   - family-names: "Shevchenko-Bogdanov"
     given-names: "Boris"
+    orcid: "https://orcid.org/0009-0003-7172-1585"
 title: "Beyond Materialist Determinism: Limits of Agency and the Psychophysiological Mechanics of Disidentification"
 version: "1.10.2"
 date-released: 2026-12-25
@@ -63,6 +64,7 @@ preferred-citation:
   authors:
     - family-names: "Shevchenko-Bogdanov"
       given-names: "Boris"
+      orcid: "https://orcid.org/0009-0003-7172-1585"
   title: "Beyond Materialist Determinism: Limits of Agency and the Psychophysiological Mechanics of Disidentification"
   year: 2026
   doi: "10.5281/zenodo.23691667"

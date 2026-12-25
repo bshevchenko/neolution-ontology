@@ -13,7 +13,7 @@ locale: en_US
 
 author:
   name: "Boris Shevchenko-Bogdanov"
-  url: "https://github.com/bshevchenko"
+  url: "https://orcid.org/0009-0003-7172-1585"
 
 social:
   name: "NEOlution Ontology"
@@ -28,6 +28,7 @@ plugins:
 
 webmaster_verifications:
   google: "8cCQrrznHJEhu_5fHx4Fp7T2jKWWE-EHef2jrNcw7iY"
+  yandex: "cdfaf6c1bd892fc2"
 
 # Jekyll 3.x replaces its default exclude list when `exclude:` is set, so keep
 # standard defaults alongside repo-internal files. Do NOT exclude `llms.txt`,
