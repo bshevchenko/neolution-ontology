@@ -149,7 +149,8 @@ markmap:
       - At the foundation of reality, there are no "building blocks"
       - The "bottom" (isolated atoms) cannot be severed from the "top" (the indivisible Whole)
   - Holographic determinism of the Whole
-    - The wave function of the entire Universe evolves continuously and deterministically (Schrödinger equation)
+    - At the physical level, the wave function of the entire Universe evolves continuously and deterministically (Schrödinger equation)
+      - Establishes the unbroken wholeness of the physical fabric with no independent parts, yet does not reduce all of reality to physics (see "The Meta-Logical Deadlock")
     - Quantum uncertainty is no loophole for free will
       - Sapolsky defends strict biological determinism, while Faggin (2024) argues for quantum indeterminism of consciousness as the source of free will
       - Yet the quantum "randomness" that indeterminism leans on appears only when a local observer artificially cuts a slice of the system out of the Whole
@@ -157,13 +158,14 @@ markmap:
       - A separate "I" lacks free will not because of dead atoms from below, but because no part of a hologram changes independently of the entire picture (holographic order, Bohm, 1980)
       - A single wave cannot move separately from the entire ocean
   - Question
-    - If locally independent building blocks of matter do not exist and physical properties arise only contextually within an indivisible Whole, what is the true role of the brain?
+    - If locally independent building blocks of matter do not exist and physical properties arise only contextually within an indivisible Whole, yet subjective experience still cannot be derived even from non-local physical structure (see "The Meta-Logical Deadlock"), what is the true role of the brain?
 - The Brain as a Reductive Filter
   - A reductive valve, not a generator of consciousness (Bergson, Huxley, Kastrup)
     - The brain does not "produce" consciousness; it compresses an unbounded field of perception into a narrow corridor of biological survival
     - Weakening filtering hubs expands experience
       - Suppressing the Default Mode Network (*DMN*, the ego-narrative hub) under classic psychedelics (Carhart-Harris et al., 2012, 2014) is accompanied by an oceanic expansion of experience
       - Near-death experiences and deep hypoxia produce vivid, expanded awareness during global metabolic failure
+      - The mechanism of cortical *disinhibition* struggles to explain hypercoherent expanded experience during cardiac arrest (NDE) or global cortical synchrony (40 Hz)
     - Acquired Savant Syndrome (Snyder, Treffert)
       - After trauma or dementia in higher inhibitory circuits, the filter's control weakens
       - Mathematical, musical, or artistic abilities suddenly emerge where none existed before
@@ -171,13 +173,24 @@ markmap:
       - In ordinary waking life, localized 40 Hz rhythms stitch together a narrow frame of perception inside the filter
       - In non-dual meditation masters, global high-amplitude 40 Hz synchrony emerges across the entire cortex simultaneously
       - No contradiction with *DMN* quieting: the filter is not a master volume knob for brain power, but a "censor" chopping experience into small pieces for ego tasks
+    - *Tunable interface* (M. Levin hypothesis, 2026)
+      - The body and brain are not a "factory" assembling form and mind bottom-up from molecules, but more like a "radio receiver"
+      - The body's physical configuration sets which patterns of form and behavior it couples to (see "Tissue level" below)
   - Biophysical interface between soul and body
     - The soul in the pre-Cartesian sense (Latin *anima*, Greek *psyche* — living breath, vital current; *prana* / *qi*) — an organizing flow governing biology top-down
-    - Three nested scales stand as leading candidates for the transducer between the pranic and gross bodies
+    - Without Cartesian dualism or violating conservation laws
+      - Within the non-local Whole, this is a single dynamics rather than an external substance "injecting" energy into the body from outside physics
+      - A living organism is an open system sustained by its own metabolic energy flow: near critical points, shifts in boundary conditions, local resonance, and phase coherence switch its regimes
+    - Three nested scales and a mechano-electrical link between tissue and cell stand as leading candidates for the transducer linking subtle energetic topology (*nadis*, distinct from gross anatomical nerves) with the gross body
       - Whole-organism level (Wager & Atlas, 2015; Kox et al., 2014)
         - Placebo, nocebo, and conscious breathing directly alter brain biochemistry, vascular tone, and immune response — this top-down regulation can both worsen local physiological breakdowns and rapidly override their inertia
-      - Tissue level (Levin, 2021)
+      - Tissue level (Levin, 2021, 2026; Blackiston & Levin, 2013)
         - Intercellular bioelectric fields specify body form and direct regeneration above the DNA program
+        - *Xenopus* tadpole experiment (Blackiston & Levin, 2013): an ectopic eye transplanted onto the tail wires into the spinal cord (bypassing the optic tectum) and enables visual learning — tissues solve goals outside any pre-wired DNA scenario
+        - *Ingressing Minds* hypothesis (Levin, 2026): the body as a physical *pointer* (like tuning a receiver) to patterns of form and behavior — deterministic coupling of manifest forms, neither cellular "free will" nor a substitute for formless Consciousness
+      - Mechano-electrical link (tissue ↔ cell)
+        - *Tensegrity* architecture and mechanotransduction (Wang, Butler & Ingber, 1993): continuous mechanical chain "extracellular matrix → integrins → cytoskeleton / microtubules"
+        - Local electromechanical response: collagen piezoelectricity (weak in living hydrated tissue; Fukada & Yasuda, 1964) operating alongside ionic currents and mechanosensitive membrane channels
       - Subcellular level (frontier working hypotheses)
         - Dependence of xenon anesthesia on nuclear spin (Li et al., 2018) points to a quantum nature of the interface
         - Microtubule resonances (Penrose & Hameroff, 2014; Bandyopadhyay, 2020) and UV bursts in networks of the amino acid tryptophan inside microtubules (Babcock et al., 2024) — candidates for signaling faster than nerve impulses
@@ -186,17 +199,19 @@ markmap:
   - Biochemistry of the Prison: The Brain as Structural Addiction
     - Addiction — a progressive narrowing of the things that bring you pleasure (Conti, Huberman)
     - The brain's evolutionary mandate is survival and genetic expansion, not fulfillment
-      - A being in bliss has no reason to run, fear, or compete
-      - So the filter dampens the baseline fullness of being, holding consciousness in chronic deficiency
+      - Outside the filter's defensive spasm (in neurobiology: *DMN* drop and global 40 Hz synchrony), what contemplative traditions describe as an uncaused, self-sufficient fullness of being (*Ananda*) opens up
+      - A being overflowing with such fullness has no reason to run, fear, or compete
+      - So the filter dampens access to baseline fullness (*Ananda*), holding consciousness in chronic deficiency to drive survival
     - Dopamine loop and hedonic adaptation (Lembke, 2021)
       - Dopamine is the molecule of anticipation and scarcity, not pleasure: at the moment a goal is reached, the tension of the dopaminergic chase briefly drops, and the mind misattributes that fleeting glimpse of baseline bliss to the external object
+      - Unlike basic bodily needs, which reach satiety, psychological craving is bottomless: pursuing finite objects (from food and sex to power, emotional intensity, and accumulated knowledge) to feed a hunger for unconditional fullness makes satiation impossible
       - Brief dopamine spikes → receptor downregulation → baseline drops below its starting level
       - The more complex the nervous system, the tighter the tunnel of boredom and insatiability constricts
       - The limit of modern addiction science (Lembke, Huberman, Conti)
         - Accepts the brain's dopamine loop as an immutable biological norm
         - Searches for exits strictly inside the loop — through detox, pleasure/pain balancing, and redirecting craving into adaptive habits
         - Essentially offers to furnish the cell inside the same cage rather than step outside the filter
-    - Stockholm Syndrome — the captive (consciousness) falls in love with its jailer (the brain), identifies with dopaminergic withdrawal, and defends the rules of its cage
+    - Stockholm Syndrome — the captive (consciousness) falls in love with its jailer (not the living body itself, but the cramped mode of the filter), identifies with dopaminergic withdrawal, and defends the rules of its cage
   - The Turkey Problem (Taleb, 2007) and the Crack in the Illusion
     - A turkey fed for 1,000 days grows ever more convinced that the world was made for its pleasure and safety — right up until the Wednesday before Thanksgiving
     - As long as the belief holds that anything external can bring fulfillment, the illusion remains impenetrable: what is desired feeds hope, while what is gained merely moves the goalposts
@@ -220,6 +235,7 @@ markmap:
     - No sufficiently complex closed system of rules can prove its own consistency (that it harbors no hidden contradictions) from within
     - True statements always remain inside it that cannot be proven by its internal rules — a view from an external meta-system is required
     - By structural analogy, a purely conceptual model of "I" in the mind is trapped inside its own syntactic closure
+    - Formal verification of the diagonal limit in Lean 4: Lawvere's fixed-point theorem (1969) and Tarski's undefinability of truth (1936)
   - Why logic and words cannot leap into living experience
     - The intellect operates solely on syntax (symbols and rules), from which living experience cannot be derived
     - Information theory (Shannon, 1948) deliberately brackets out the subjective meaning of a message
@@ -238,6 +254,7 @@ markmap:
 - How Neolution Is Triggered
   - Not by the fictitious "free will" of the character
   - By the very same global determinism of the Whole that first coiled Consciousness into form and subsequently uncoils it back
+  - Not fatalism: the causality of the Whole operates *through* Antitradition and practice rather than bypassing them — apparent effort acts as a lever ("fighting fire with fire") that exhausts old inertia
 - Cosmology: Involution and Evolution
   - The Ramanujan Phenomenon and Newton's Paradox
     - Srinivasa Ramanujan and theoretical physics
@@ -251,24 +268,26 @@ markmap:
         - Local negentropy funded by low-entropy solar photons, osmosis, and transpiration
       - Yet physics still hits two fundamental walls
         - The origin of the Universe's ultra-low initial entropy (*Past Hypothesis*)
-        - The origin of a collective "intelligence of form" directing cellular growth top-down toward a unified goal (echoing Levin's bioelectric networks)
+        - The origin of a collective "intelligence of form" directing cellular growth top-down toward a unified goal (echoing Levin's findings on bioelectric regulation and goal-directed tissue plasticity; see "Diagnosis")
       - Classical traditions called this ascending organizing vector Grace
     - The blind spot of popular scientism
       - Modern scientific culture eagerly deploys the equations of Newton and Ramanujan
       - Still reacting against the "fires of the Inquisition," it often erases the contemplative and metaphysical context from which their insights emerged
       - As a result, mainstream popularization stays focused on downward mechanics and blind to the ascending organizing principle of life
-  - For anything to unfold (*Evolution*, from Latin *evolvere*), it must first be infolded into a foundational form (*Involution*)
-    - *Involution* — the self-limitation of infinite Consciousness within its continuous expansion
-  - Geometry of primary infolding: Zero, Infinity, and Polarity
-    - Zero `0` and Infinity `∞`
-      - Both concepts crystallized in the non-dual tradition of India not merely as accounting abstractions, but as direct ontological descriptions
-      - *Ananta* — the boundless, infinite
-      - *Shunya* — the pregnant void (`0`)
-    - Polarity of two centers
+  - For anything to unfold (*Evolution*, from Latin *evolvere*), it must first be infolded into a generative form (*Involution*)
+    - *Involution* — a local coiling within boundless Consciousness that leaves the ground undiminished
+  - Geometry of primary infolding: Infinity, Fullness, and Polarity
+    - Infinity ∞ and Zero (*Shunya*)
+      - Crystallized in the non-dual tradition of India not as accounting abstractions, but as two faces of one boundless ground
+      - *Ananta* (∞) — limitless fullness
+      - *Shunya* — an open, pregnant void without fixed boundaries
+      - *Isha Upanishad* (*Purnam adah*): "from Fullness, Fullness emerges, and Fullness remains" — the arising of forms creates no deficit in the Source
+      - Infinite-set arithmetic: the natural numbers partition into even and odd subsets, each equinumerous with the whole — not a metaphysical proof, yet directly undercutting the familiar arithmetic of finite loss
+    - Polarity of two centers (ellipse of form)
       - In the yogic tradition, the figure-eight `∞` is not merely a symbol, but a living trajectory of energy movement in states of trance\*
         - \* Trance (*samadhi*, `sam-ā-√dhā` "complete bringing together") — the state in which the division between subject (Seer) and object disappears
-      - Sadhguru's demonstration: unfolding a twisted figure-eight (`∞`) into a single oval (`0`)
-        - Illustrates the polarization of undifferentiated unity into two focal centers
+      - Sadhguru's demonstration: unfolding a twisted figure-eight (∞) into a closed ellipse (graphically, the "zero" of form)
+        - Illustrates how a primary boundary with two focal centers emerges from a single continuous line
           - Subject and Object
           - *Shiva* and *Shakti*
           - *Purusha* and *Prakriti*
@@ -278,7 +297,6 @@ markmap:
       - In both evolutionary biology and cosmology, the compressed seed or egg is primary relative to the unfolded organism
       - Before a macro-form can unfold, its generative code is coiled into a compact capsule
         - In Indic cosmology — the primordial seed or cosmic egg (*Hiranyagarbha*)
-      - By the same logic, the human brain coils boundless Consciousness into a narrow protective ego-cocoon
   - Dimensions of Reality in Traditions and Physics
     - The transition between undifferentiated unity and dense manifestation is modeled through discrete multi-layered stratification
     - Higher-dimensional models in physics (10 dimensions of superstring theory / 11 dimensions of M-theory)
@@ -351,7 +369,7 @@ markmap:
         - What one likes
       - Aversion (*dvesha*)
         - What follows upon suffering
-        - Together with attachment, they form the dopaminergic pendulum (see "Diagnosis" → "Biochemistry of the Prison")
+        - Together with attachment, they lock the pull toward fullness into the dopaminergic pendulum (see "Diagnosis" → "Biochemistry of the Prison")
         - What one dislikes
       - Fear of non-being (*abhinivesha*)
         - The deep, momentum-driven grip on one's own identity
@@ -362,6 +380,7 @@ markmap:
         - Weakened
         - Interrupted
         - Active
+    - Thus what begins as a protective cocoon for maturation eventually hardens into a cramped cell
   - Stroke 2. Antitradition ("fighting fire with fire": using illusion for its own self-liquidation)
     - External fulcrum for Baron Munchausen
       - In a deterministic system, an external fulcrum fights fire with fire, driving out social tradition with the tradition of the *Guru*'s dimension (Antitradition)
@@ -374,9 +393,9 @@ markmap:
         - Systematically dissolves dependence on the tool, the community, and the teacher alike
         - The stick used to stir the funeral pyre ultimately burns up along with the pyre itself (Ramana Maharshi)
     - Determinism of awakening ("when the student is ready, the master appears")
-      - Student's readiness — the state of the "turkey in the oven" (see "Diagnosis" → "The Turkey Problem")
-        - The futility of chasing external things and the suffocation of one's own ego-filter make life inside unbearably cramped
-      - Any attempt by a teacher to "sit on the student's pot" to cook them prematurely is useless and harmful to both
+      - Readiness comes when a crack opens in the dopaminergic illusion (see "Diagnosis" → "The Turkey Problem (Taleb, 2007) and the Crack in the Illusion")
+        - The futility of chasing external things and the suffocation of one's own ego-cocoon make life inside unbearably cramped
+      - Any attempt by a teacher to force this process from the outside is futile and harmful to both
       - The ego-cocoon must ripen from within on its own
         - A butterfly must break out of its cocoon on its own so the pressure unfolds its wings
         - If the cocoon is cut open prematurely from the outside, the butterfly will never be able to fly
@@ -449,9 +468,9 @@ markmap:
   - 1.21. For those whose aspiration is intense, [trance] is near
   - 1.22. And even within that [nearness], there is a distinction — whether [the practice is] mild, moderate, or utmost
 - The essence of unlocking the filter is the capacity to do nothing, brought by the accumulation of ***antihabits***
-  - Conscious action (*kriya*\*, 2.1) leaves an antihabit that weakens old *samskaras* and habits
+  - Conscious practice (*kriya yoga*\*, 2.1–2.2) leaves an antihabit that weakens old *samskaras* and habits
     - \* *Kriya* (`kriyā`, `√kṛ` "to do, act" — the same root as in *karma*, 1.24) — unlike *karma*, which binds through consequences, *kriya* is conscious action leading toward liberation
-  - An old habit cannot be erased by command, nor does replacing it with "good" habits suffice — it is displaced only by a competing inhibitory imprint of cessation itself
+  - An old habit cannot be erased by command, nor does replacing it with "good" habits suffice (they merely trade one automatism for another) — it is displaced only by a competing inhibitory imprint of cessation itself
     - *nirodha-samskara* (3.9–3.10) — the imprint of cessation
     - in neurobiology — extinction learning
   - Antihabits dissolve *vasanas*\* before old seeds ripen into new scenarios — preventing future suffering (2.16)
@@ -496,7 +515,7 @@ markmap:
 - Two Routes to Total Non-Doing
   - Route A: The Direct Shortcut — *Ishvara Pranidhana*
     - Direct exit without preliminary stages — surrender to the Source
-      - For a mind ripened in the "oven" of life to the capacity for genuine devotion and stripped of faith in personal control
+      - For a mind ripened in the confinement of life to genuine devotion and stripped of faith in personal control
     - Empirical proof: Alcoholics Anonymous (Steps 1–3) and Carl Jung (*Spiritus contra spiritum*)
       - Correspondence between Carl Jung and Bill Wilson and nearly a century of AA practice across millions of cases
       - In severe, refractory addiction, escaping the deadlock of willpower rarely succeeds through egoic struggle and self-control alone
@@ -585,6 +604,8 @@ markmap:
       - Intentional, targeted isometric tension brings tone to its threshold
       - The Golgi tendon reflex fires, reflexively releasing muscular hypertonus
     - Purpose
+      - Not sequential steps "one after another," but an interdependent protocol: one can enter from different limbs, and work on one reinforces the others
+      - At its core, everything comes down to unbroken attention (internal limbs 6–8), while the five external limbs (1–5) align environment and body-mind, clearing away whatever can break it
       - Stabilizes the organism in active life and progressively exhausts the ego-mechanism until it can do nothing
       - Where devotion is not yet accessible
       - Releasing autonomic overload and psychosomatic resistance that persist even after the illusion of the doer has been seen through
@@ -636,13 +657,13 @@ markmap:
         - 2.24. The cause of this [conjunction] is ignorance
         - 2.25. With the disappearance [of ignorance], conjunction disappears — that is the release; that is the *kaivalya*\* of the Seer
           - \* *Kaivalya* (`kevala` "alone, pure, undivided") — the complete freedom and aloneness of the Seer in its own nature
-          - The historical "dualism" of *Samkhya* and *Yoga* (*Purusha* vs. *Prakriti*) serves as methodological scaffolding that drops away in *kaivalya* once the dissociative boundary is de-energized
+          - The historical "dualism" of *Samkhya* and *Yoga* (*Purusha* vs. *Prakriti*), like the working distance between "I" and *Ishvara* in *Ishvara Pranidhana*, serves as methodological scaffolding that drops away in *kaivalya* once the dissociative boundary dissolves
       - Exit: unbroken clear discernment (2.26)
         - 2.27. In one [who has attained clear discernment], understanding has seven ultimate stages
           - 4 stages of the completed task (suffering is known → its causes have dwindled → cessation is attained → discernment is realized)
           - 3 stages of the mind's release (its task is fulfilled → the *gunas* fold back into the source → the Seer abides in its own nature)
       - Key: the 8 limbs (*ashtanga*) of *yoga* (2.28)
-    - External limbs (1–5): ingredients
+    - External limbs (1–5): aligning environment and body-mind, freeing attention
       - *Yama* — environment
         - `√yam` — to hold, direct
         - Defined by intention rather than the literal form of an act
@@ -687,6 +708,7 @@ markmap:
             - "Do not try and bend the spoon — there is no spoon."
               - the truth that lets you "bend the spoon"
         - *Asteya* (non-stealing)
+          - Absence of selfish appropriation and taking without giving back
           - Removing resources from a destructive ego can serve the restoration of balance
           - 2.37. Before one established in non-stealing, treasures of every kind present themselves
         - *Brahmacharya* (sublimation)
@@ -778,6 +800,7 @@ markmap:
           - Intensity through endurance
             - Neither suppression (judgment and tension) nor self-mortification
             - Not letting off steam, but staying in the heat and letting it bake you
+            - Not discharging a rising impulse into a habitual reaction — for example, simply sitting still with eyes closed
           - Boiling
             - Sustained intensity brings the system to the boiling point
             - "Water bubbles" — latent *samskaras* and automatisms rise from the bottom (burning away inertia and impurities)
@@ -801,8 +824,8 @@ markmap:
           - Principle: anything I can see as a mechanical schema of my body-mind is not Me (the Subject)
         - *Ishvara Pranidhana*
           - 2.45. From surrender to *Ishvara* — perfection of trance
-          - Intentionally repeated by Patanjali as the crown of *Niyama*
-          - Sets the vector of the entire discipline: work on body and psyche serves not to fortify the ego, but to surrender it to the Source
+          - Intentionally repeated by Patanjali across the practice chapter and placed as the crown of *Niyama* (Sutras 2.1, 2.32, 2.45)
+          - Sets the vector of the entire discipline in active life: offering actions to the Source without claiming their fruits (work on body and psyche serves to surrender the ego-controller rather than fortify it)
           - (see Route A)
       - *Asana* — posture
         - `√ās` — to abide, sit
@@ -937,7 +960,7 @@ markmap:
           - Everyday example — sleep: the sense organs are still there, yet you feel nothing
         - 2.55. From this — supreme command over the sense organs
         - Removes the very need to fight distractions at the next limb
-    - Internal limbs (6–8): alchemy of attention
+    - Internal limbs (6–8): working with attention itself
       - *Dharana* — holding attention
         - 3.1. *Dharana* is holding the mind in a particular domain
         - Not Western "concentration"
@@ -974,6 +997,19 @@ markmap:
         - 3.42. From *samyama* on the connection between body and space, and from *samapatti* with light cotton-down — levitation
         - 4.1. Perfections arise from birth, substances, *mantras*\*, *tapas*, or trance
           - \* *Mantra* (`√man` "mind, consciousness" + `-tra` "instrument, liberator") — precise sound as an instrument for acting upon reality
+- Finale: Shedding the Tail
+  - Shedding the illusory ego nullifies the obscuration of *asmita* and the chain of *kleshas* — the root of psychological suffering vanishes while the body still lives (*jivanmukti*)
+    - Without calibrating the vessel (see Route B), sustaining the body after such a shift often becomes fragile or impossible
+  - Contrast of the cocoon's confinement
+    - The confinement passed through merely throws freedom into relief upon awakening
+    - Stepping out of the dopamine chase frees lived experience from finite substitutes and restores its immediate taste
+    - The "unripe mango" of determinism (see "Diagnosis") finally ripens into freedom *from* the illusory doer
+  - Two vantage points on the indivisible Whole — like a river (rushing swiftly up close, still when seen whole from high above)
+    - Within time: living growth in which the infinite manifests through finite forms and their contrast — the seed outgrows its shell and recognizes itself as the Tree
+    - Beyond time: the ground is already whole and needs nothing — the question of an external cause or a "design" driven by lack loses meaning
+  - At this point, natural, uncaused bliss (*Ananda*) stands revealed
+    - Beyond form (since any form is a boundary and an end)
+    - As the eternally unfolding Tree of Life
 
 ## 3. Invisible College 2.0
 - Strategy and Historical Precedent
