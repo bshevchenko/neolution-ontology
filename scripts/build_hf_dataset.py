@@ -1030,7 +1030,7 @@ configs:
 
 # NEOlution & Invisible College 2.0 Dataset (`v{meta["version"]}`)
 
-**{meta["title"]}** — a structured, bilingual (English / Russian + Sanskrit IAST) research corpus combining the post-Cartesian ontological preprint *NEOlution*, the *Invisible College 2.0* manifesto and Git-signed contextual ledger, a standalone **Lean 4** (`{lean_version}`) formal verification appendix (zero Mathlib, zero `sorry`, zero custom axioms), a grammar-grounded Paninian edition of Patanjali's {counts["yoga_sutras"]} *Yoga Sutras*, and the complete hierarchical bilingual mindmap.
+**{meta["title"]}** — a structured, bilingual (English / Russian + Sanskrit IAST) research corpus combining the post-Cartesian ontological preprint *NEOlution*, the *Invisible College 2.0* manifesto, a standalone **Lean 4** (`{lean_version}`) formal verification appendix (zero Mathlib, zero `sorry`, zero custom axioms), a grammar-grounded Paninian edition of Patanjali's {counts["yoga_sutras"]} *Yoga Sutras*, and the complete hierarchical bilingual mindmap.
 
 - **Author:** {meta["authors_display"]}
 - **Source Version:** `v{meta["version"]}` ({meta["date_released"]})
