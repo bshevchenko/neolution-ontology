@@ -1,0 +1,45 @@
+# NEOlution & Invisible College 2.0
+
+> Beyond Materialist Determinism: Limits of Agency and the Psychophysiological Mechanics of Disidentification (EN / RU). A bilingual post-Cartesian ontological preprint with a zero-dependency Lean 4 (`v4.36.0`) formal verification appendix (3 modules, 20 theorems, no Mathlib, zero `sorry`, zero custom axioms), a grammar-grounded Paninian translation of Patanjali's 195 *Yoga Sutras*, full visual mindmaps, and the open manifesto and governance architecture of Invisible College 2.0.
+
+За пределами материалистического детерминизма: Границы агентности и психофизиологическая механика разотождествления. Двуязычный постдекартовский онтологический препринт (EN / RU) с автономной формальной верификацией дедуктивных no-go посылок на Lean 4, грамматически точным переводом 195 *Йога-сутр* Патанджали (без наслоений Вьясы), полными картами и открытой архитектурой «Невидимого Колледжа 2.0».
+
+- Author / Автор: Boris Shevchenko-Bogdanov (Борис Шевченко-Богданов)
+- DOI (Zenodo / CERN): https://doi.org/10.5281/zenodo.23691667
+- Web (GitHub Pages): https://bshevchenko.github.io/neolution-ontology/
+- Repository: https://github.com/bshevchenko/neolution-ontology
+- License: CC BY 4.0
+
+## Core Preprint (Ontology / Онтология)
+
+- [Preprint — English (`README.md`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/README.md): Full conceptual preprint in 5 linked nodes (55 references) — (1) volitional regress & half-finished materialist determinism ("unripe mango"), (2) Bell–CHSH & Kochen–Specker / Peres–Mermin quantum contextuality and holographic determinism, (3) brain-as-filter model (Bergson–Huxley–Kastrup), DMN / acquired savantism / 40 Hz neurobiology, biophysical soul-body interface (open non-equilibrium dynamics, Levin bioelectricity & *Ingressing Minds* hypothesis, tensegrity mechanotransduction, subcellular spin/microtubule hypotheses) & dopaminergic addiction loop, (4) Gödel / Lawvere–Tarski self-reference limits, Searle's syntax–semantics divide & Chalmers's hard problem, (5) involution/neolution cosmology, Patanjali's two deterministic psychophysiological routes (*Ishvara Pranidhana* and 8-limbed *Ashtanga* modeled on PIR), and dual-vantage finale (*jivanmukti*, *Ananda*).
+- [Препринт — Русский (`README.ru.md`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/README.ru.md): Полная синхронизированная русская версия препринта (5 узлов, 55 библиографических источников).
+
+## Formal Verification Appendix (Lean 4)
+
+- [Formal Appendix Overview — English (`formal/README.md`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/formal/README.md): Zero-dependency Lean 4 (`v4.36.0`) package (3 modules, 20 theorems, no Mathlib, zero `sorry`, zero custom axioms). Enforces two explicit epistemic boundaries: verifies cited deductive no-go premises only (not philosophical bridges), and deliberately omits empirical neurobiology (§3) and contemplative practice (§5) at the boundary of formal syntax.
+- [Математическое приложение — Русский (`formal/README.ru.md`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/formal/README.ru.md): Русское описание формального приложения на Lean 4 и его эпистемических границ.
+- [Node 1 — Volitional Regress (`formal/NEOlution/Node1_VolitionalRegress.lean`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/formal/NEOlution/Node1_VolitionalRegress.lean): Machine-checked Schopenhauer / Strawson volitional regress (`schopenhauer_regress_well_founded` over arbitrary well-founded causal orders and `Nat` corollary).
+- [Node 2 — Quantum Contextuality (`formal/NEOlution/Node2_QuantumContextuality.lean`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/formal/NEOlution/Node2_QuantumContextuality.lean): Complete 3x3 Peres–Mermin magic square (4x4 matrices over Z[i]), Bell–CHSH classical bound (|S| <= 2) and exact quantum 2√2 violation over Q(√2), and Bell-state non-separability over any commutative ring with c^2 != 0.
+- [Node 4 — Meta-Logical Limits (`formal/NEOlution/Node4_MetaLogicalLimits.lean`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/formal/NEOlution/Node4_MetaLogicalLimits.lean): Zero-axiom definable-class Lawvere fixed-point theorem (valid on countable syntax) and Boolean + constructive propositional Tarski-style self-truth undefinability.
+
+## Invisible College 2.0 (Manifesto, Governance & Participation)
+
+- [Manifesto & Architecture — English (`GENESIS.md`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/GENESIS.md): Diagnosis of legacy academic and wellness deadlocks (Cobra effect, zero-learning), the 1645 Invisible College precedent, the *Disciple* living-education framework & Panini/Patanjali AI syntactic filter, autonomous geodesic-dome settlements, 12+1 cell mitosis governance with consent and `git fork` exit rights, and Git-signed contextual reputation ledger.
+- [Манифест и архитектура — Русский (`GENESIS.ru.md`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/GENESIS.ru.md): Русская версия манифеста и архитектуры Консорциума «Невидимый Колледж 2.0».
+- [Contextual Contribution Ledger (`KARMA.md`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/KARMA.md): Append-only Git-signed Identity Registry (SSH public keys) and relational Action Ledger with witness entanglement.
+- [Support & Live Interaction — English (`SUPPORT.md`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/SUPPORT.md): Closed workshop "NEOlution", 1-on-1 Individual Ontological Audit (*Svadhyaya* Breakdown), direct Telegram contact, and research patronage details.
+- [Участие и поддержка — Русский (`SUPPORT.ru.md`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/SUPPORT.ru.md): Закрытый практикум «НЕОлюция», индивидуальный онтологический аудит (*Свадхьяя*-разбор), контакты и поддержка исследования.
+
+## Primary Sources & Structured Mindmaps
+
+- [Patanjali's Yoga Sutras — English (`patanjali/YOGA_SUTRAS.md`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/patanjali/YOGA_SUTRAS.md): Exact grammar-grounded translation of the 195-sutra canon (Paninian morphology from *Aṣṭādhyāyī*, Patanjali's *Mahābhāṣya* usage, internal invariant stripped of *Vyasa-bhashya* and later accretions) with Sanskrit transliteration and modern living footnotes.
+- [Йога-сутры Патанджали — Русский (`patanjali/YOGA_SUTRAS.ru.md`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/patanjali/YOGA_SUTRAS.ru.md): Грамматически точный русский перевод 195 сутр Патанджали (метод Панини + *Махабхашья*, без наслоений Вьясы) с транслитерацией и живыми пояснениями.
+- [Full Mindmap — English (`mindmap/NEOLUTION.md`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/mindmap/NEOLUTION.md): Markmap/Markdown export of the complete visual atlas (Diagnosis, Mechanics of Liberation, Invisible College 2.0).
+- [Полная карта — Русский (`mindmap/NEOLUTION.ru.md`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/mindmap/NEOLUTION.ru.md): Полная структурированная карта системы (Диагноз, Механика освобождения, Невидимый Колледж 2.0).
+
+## Optional
+
+- [Citation Metadata (`CITATION.cff`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/CITATION.cff): Machine-readable citation metadata (CFF 1.2.0).
+- [Zenodo Metadata (`.zenodo.json`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/.zenodo.json): Structured Zenodo archive description and keywords.
+- [Lean Root Module (`formal/NEOlution.lean`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/formal/NEOlution.lean): Top-level Lean 4 import file uniting all three formal verification modules.
