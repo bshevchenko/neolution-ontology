@@ -26,6 +26,9 @@ plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
 
+webmaster_verifications:
+  google: "8cCQrrznHJEhu_5fHx4Fp7T2jKWWE-EHef2jrNcw7iY"
+
 # Jekyll 3.x replaces its default exclude list when `exclude:` is set, so keep
 # standard defaults alongside repo-internal files. Do NOT exclude `llms.txt`,
 # `formal/lean-toolchain`, `formal/NEOlution/*.lean`, `CITATION.cff`, or `LICENSE`.
