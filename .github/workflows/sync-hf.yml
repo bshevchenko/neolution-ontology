@@ -1,0 +1,93 @@
+name: Sync Hugging Face Dataset
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Validate and print upload plan without publishing to Hugging Face"
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Build & Validate Dataset
+    runs-on: ubuntu-latest
+    concurrency:
+      group: sync-hf-validate-${{ github.ref }}
+      cancel-in-progress: false
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install validation dependencies
+        run: python3 -m pip install --no-cache-dir "pyarrow>=17,<22" "PyYAML>=6,<7"
+
+      - name: Build and validate Hugging Face dataset bundle
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+          IS_PRERELEASE: ${{ github.event.release.prerelease }}
+        run: |
+          if [ "$EVENT_NAME" = "release" ] && [ "$IS_PRERELEASE" != "true" ]; then
+            python3 scripts/build_hf_dataset.py --validate --check-tag "$RELEASE_TAG"
+          else
+            python3 scripts/build_hf_dataset.py --validate
+          fi
+
+  publish:
+    name: Publish to Hugging Face Hub
+    needs: validate
+    if: (github.event_name == 'release' && !github.event.release.prerelease) || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: sync-hf-publish
+      cancel-in-progress: false
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build & publish dependencies
+        run: python3 -m pip install --no-cache-dir "pyarrow>=17,<22" "PyYAML>=6,<7" "huggingface_hub>=0.25,<1.0"
+
+      - name: Publish dataset to Hugging Face Hub
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          EVENT_NAME: ${{ github.event_name }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$DRY_RUN" = "true" ]; then
+            python3 scripts/build_hf_dataset.py --validate --upload --dry-run
+            exit 0
+          fi
+
+          if [ -z "$HF_TOKEN" ]; then
+            echo "::error::Missing HF_TOKEN secret. Add a Hugging Face Write token in Repository Settings -> Secrets and variables -> Actions -> New repository secret (name: HF_TOKEN)."
+            exit 1
+          fi
+
+          if [ "$EVENT_NAME" = "release" ]; then
+            python3 scripts/build_hf_dataset.py --validate --upload --check-tag "$RELEASE_TAG"
+          else
+            python3 scripts/build_hf_dataset.py --validate --upload
+          fi
