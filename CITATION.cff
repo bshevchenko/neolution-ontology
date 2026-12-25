@@ -6,8 +6,58 @@ authors:
 title: "Beyond Materialist Determinism: Limits of Agency and the Psychophysiological Mechanics of Disidentification"
 version: "1.10.2"
 date-released: 2026-12-25
-url: "https://github.com/bshevchenko/neolution-ontology"
+license: CC-BY-4.0
+repository-code: "https://github.com/bshevchenko/neolution-ontology"
+url: "https://bshevchenko.github.io/neolution-ontology/"
 doi: "10.5281/zenodo.23691667"
+abstract: >-
+  [English]
+  Contemporary neuroscience and causal analysis undermine libertarian free will, yet reductive physicalism stops halfway: eliminating the autonomous self while leaving the subject identified with a vulnerable biological mechanism, a structural setup for learned helplessness. This preprint develops an alternative working model: the human brain operates as a reductive filter of consciousness sustained by dopaminergic reward-anticipation loops, and stepping outside this filter requires disidentification through direct relinquishment of control or somatic and attentional practice, rather than through intellect or willpower. Synchronized English and Russian editions are accompanied by a standalone Lean 4 appendix (3 modules, 20 theorems, no Mathlib, zero sorry, zero custom axioms) verifying only the cited deductive no-go premises.
+
+  [Русский]
+  За пределами материалистического детерминизма: Границы агентности и психофизиологическая механика разотождествления. Современная нейробиология и причинный анализ подрывают либертарианскую (беспричинную) свободу воли, однако редуктивный физикализм останавливается на полпути: упраздняя автономное «я», он оставляет субъекта отождествлённым с уязвимым биологическим механизмом — что создаёт структурную основу для выученной беспомощности. Данный препринт развивает альтернативную рабочую модель: человеческий мозг функционирует как редукционный фильтр сознания, поддерживаемый дофаминовыми петлями предвкушения вознаграждения, а выход за пределы этого фильтра требует разотождествления через прямое отпускание контроля или работу с телом и вниманием, а не усилий интеллекта и воли. Синхронизированные английское и русское издания сопровождаются автономным математическим приложением на Lean 4 (3 модуля, 20 теорем, без Mathlib, ноль sorry, ноль пользовательских аксиом), машинно проверяющим исключительно цитируемые дедуктивные no-go посылки.
+keywords:
+  - "ontology"
+  - "philosophy of mind"
+  - "consciousness"
+  - "hard problem of consciousness"
+  - "post-Cartesian philosophy"
+  - "analytic idealism"
+  - "free will"
+  - "determinism"
+  - "quantum foundations"
+  - "quantum contextuality"
+  - "neurobiology"
+  - "default mode network"
+  - "filter theory of consciousness"
+  - "addiction"
+  - "metamathematics"
+  - "formal verification"
+  - "Lean 4"
+  - "non-duality"
+  - "Patanjali"
+  - "Yoga Sutras"
+  - "Neolution"
+  - "онтология"
+  - "философия сознания"
+  - "сознание"
+  - "трудная проблема сознания"
+  - "постдекартовская философия"
+  - "аналитический идеализм"
+  - "свобода воли"
+  - "детерминизм"
+  - "основания квантовой механики"
+  - "квантовая контекстуальность"
+  - "нейробиология"
+  - "сеть пассивного режима работы мозга"
+  - "модель мозга-фильтра"
+  - "аддикция"
+  - "метаматематика"
+  - "формальная верификация"
+  - "недвойственность"
+  - "Патанджали"
+  - "Йога-сутры"
+  - "Неолюция"
 preferred-citation:
   type: report
   authors:

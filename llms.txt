@@ -42,4 +42,5 @@
 
 - [Citation Metadata (`CITATION.cff`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/CITATION.cff): Machine-readable citation metadata (CFF 1.2.0).
 - [Zenodo Metadata (`.zenodo.json`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/.zenodo.json): Structured Zenodo archive description and keywords.
+- [License — CC BY 4.0 (`LICENSE`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/LICENSE): Full Creative Commons Attribution 4.0 International legal code.
 - [Lean Root Module (`formal/NEOlution.lean`)](https://raw.githubusercontent.com/bshevchenko/neolution-ontology/main/formal/NEOlution.lean): Top-level Lean 4 import file uniting all three formal verification modules.
