@@ -1,0 +1,150 @@
+# GitHub Pages / Jekyll configuration for bshevchenko/neolution-ontology
+# Published at: https://bshevchenko.github.io/neolution-ontology/
+
+theme: jekyll-theme-primer
+
+url: "https://bshevchenko.github.io"
+baseurl: "/neolution-ontology"
+
+title: "NEOlution Ontology"
+description: "Post-Cartesian ontology preprint (EN/RU) with Lean 4 no-go proofs: limits of agency, mechanics of releasing the ego-filter, and open civilizational architecture."
+lang: en
+locale: en_US
+
+author:
+  name: "Boris Shevchenko-Bogdanov"
+  url: "https://github.com/bshevchenko"
+
+social:
+  name: "NEOlution Ontology"
+  links:
+    - "https://github.com/bshevchenko/neolution-ontology"
+    - "https://doi.org/10.5281/zenodo.23691667"
+    - "https://huggingface.co/datasets/bshevchenko/neolution-ontology"
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Jekyll 3.x replaces its default exclude list when `exclude:` is set, so keep
+# standard defaults alongside repo-internal files. Do NOT exclude `llms.txt`,
+# `formal/lean-toolchain`, `formal/NEOlution/*.lean`, `CITATION.cff`, or `LICENSE`.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - AGENTS.md
+  - scripts/
+  - mindmap/scripts/
+  - mindmap/xmind/
+
+# Per-page metadata injected cleanly without adding YAML front matter to Markdown
+# documents (preserving GitHub rendering, Hugging Face verbatim documents, and
+# mindmap sync scripts).
+defaults:
+  - scope:
+      path: "README.md"
+    values:
+      title: "Beyond Materialist Determinism: Limits of Agency and the Psychophysiological Mechanics of Disidentification"
+      description: "Post-Cartesian preprint on limits of agency, quantum contextuality, the brain as a dopaminergic consciousness filter, and Patanjali's disidentification."
+      lang: "en"
+      locale: "en_US"
+
+  - scope:
+      path: "README.ru.md"
+    values:
+      title: "За пределами материалистического детерминизма: Границы агентности и психофизиологическая механика разотождествления"
+      description: "Постдекартовский препринт о границах агентности, квантовой контекстуальности, мозге как дофаминовом фильтре сознания и механике разотождествления."
+      lang: "ru"
+      locale: "ru_RU"
+
+  - scope:
+      path: "GENESIS.md"
+    values:
+      title: "The Invisible College 2.0: Manifesto & Genesis Architecture"
+      description: "Decentralized Consortium manifesto built on three pillars: NEOlution ontology, Disciple direct-discernment education, and harmonious autonomous settlements."
+      lang: "en"
+      locale: "en_US"
+
+  - scope:
+      path: "GENESIS.ru.md"
+    values:
+      title: "Невидимый Колледж 2.0: Манифест и архитектура Генезиса"
+      description: "Манифест Консорциума на трёх опорах: онтология «НЕОлюция», живое образование Disciple и гармоничные автономные поселения с митозом ячеек 12+1."
+      lang: "ru"
+      locale: "ru_RU"
+
+  - scope:
+      path: "formal/README.md"
+    values:
+      title: "Mathematical Appendix (Lean 4) — Machine-Checked No-Go Theorems"
+      description: "Zero-dependency Lean 4 (v4.36.0) appendix: 3 modules, 20 theorems, 0 sorry, verifying deductive no-go premises (volitional regress, Bell–CHSH, Lawvere–Tarski)."
+      lang: "en"
+      locale: "en_US"
+
+  - scope:
+      path: "formal/README.ru.md"
+    values:
+      title: "Математическое приложение (Lean 4) — Машинная верификация no-go теорем"
+      description: "Автономное приложение на Lean 4 (v4.36.0): 3 модуля, 20 теорем, 0 sorry — проверка дедуктивных no-go посылок (регресс воли, Белл–CHSH, Ловер–Тарский)."
+      lang: "ru"
+      locale: "ru_RU"
+
+  - scope:
+      path: "patanjali/YOGA_SUTRAS.md"
+    values:
+      title: "Patanjali's Yoga Sutras — Exact Paninian Grammar Translation"
+      description: "Grammar-grounded English translation of Patanjali's 195-sutra Sanskrit canon (120 translated, ongoing) via Paninian morphology, stripped of Vyasa-bhashya."
+      lang: "en"
+      locale: "en_US"
+
+  - scope:
+      path: "patanjali/YOGA_SUTRAS.ru.md"
+    values:
+      title: "Йога-сутры Патанджали — Грамматически точный перевод"
+      description: "Точный русский перевод канона из 195 сутр Патанджали (переведено 120, в работе) по грамматике Панини и Махабхашье, без наслоений Вьяса-бхашьи."
+      lang: "ru"
+      locale: "ru_RU"
+
+  # mindmap/NEOLUTION*.md preserve their own Markmap YAML frontmatter `title:`.
+  - scope:
+      path: "mindmap/NEOLUTION.md"
+    values:
+      description: "Complete structured NEOlution visual atlas (~1,286 nodes) mapping Diagnosis, Mechanics of Liberation, and the Invisible College 2.0 consortium architecture."
+      lang: "en"
+      locale: "en_US"
+
+  - scope:
+      path: "mindmap/NEOLUTION.ru.md"
+    values:
+      description: "Полная структурированная карта системы «Неолюция» (~1 286 узлов): Диагноз, Механика освобождения и архитектура Консорциума «Невидимый Колледж 2.0»."
+      lang: "ru"
+      locale: "ru_RU"
+
+  - scope:
+      path: "KARMA.md"
+    values:
+      title: "KARMA Ledger — Contextual Contribution Memory of the Invisible College"
+      description: "Non-tokenized, scoreless, append-only Git-signed Identity Registry (SSH keys) and witness-entangled Action Ledger for Invisible College 2.0 contributors."
+      lang: "en"
+      locale: "en_US"
+
+  - scope:
+      path: "SUPPORT.md"
+    values:
+      title: "Contact, Live Interaction & Research Patronage"
+      description: "Closed NEOlution workshop, 1-on-1 Individual Ontological Audit (Svadhyaya Breakdown), direct Telegram contact, and open-research patronage details."
+      lang: "en"
+      locale: "en_US"
+
+  - scope:
+      path: "SUPPORT.ru.md"
+    values:
+      title: "Контакты, живое взаимодействие и поддержка исследования"
+      description: "Закрытый практикум «НЕОлюция», индивидуальный онтологический аудит (Свадхьяя-разбор), прямая связь в Telegram и поддержка открытого исследования."
+      lang: "ru"
+      locale: "ru_RU"
