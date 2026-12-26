@@ -400,19 +400,8 @@ markmap:
         - A butterfly must break out of its cocoon on its own so the pressure unfolds its wings
         - If the cocoon is cut open prematurely from the outside, the butterfly will never be able to fly
 - 1.1. Now — the discipline of *yoga* (sutras)
-  - 1.2. *Yoga* is the cessation of the waves\*\* of the mind\*
-    - \* *Chitta* (mind) — the reflective apparatus of perception (crystal), distinct from the pure Seer
-      - Memory
-        - Sensory (5 sense organs)
-        - Evolutionary
-        - Genetic
-        - Elemental
-      - *Karma*
-        - Action that produces consequences
-      - *Samskaras*
-        - Latent imprints ("seeds") of past experience in the mind, from which waves sprout
-        - When activated, such an imprint becomes memory
-    - \*\* *Vritti* (wave) — any operating mode of the mind
+  - 1.2. *Yoga* is the cessation of the waves\* of the mind\*\*
+    - \* *Vritti* (wave) — any operating mode of the mind
       - 5 kinds
         - Valid cognition
           - Sources
@@ -427,8 +416,27 @@ markmap:
           - The wave grounded in the apprehension of absence
         - Memory
           - A perceived object not slipping away
-      - Can be obscured and unobscured
-        - rooted or not rooted in the obscurations
+      - Can be obscured and unobscured (1.5)
+        - rooted or not rooted in the obscurations (*kleshas*)
+    - \*\* *Chitta* (mind) — the reflective apparatus of perception (crystal), distinct from the pure Seer
+      - Memory storage layers
+        - Sensory (5 sense organs)
+        - Evolutionary
+        - Genetic
+        - Elemental
+        - Karmic — *samskaras*
+      - *Samskaras* (imprints of experience)
+        - Latent imprints of past experience in the mind, from which waves sprout
+        - Like a groove on a vinyl record, a riverbed in soil, or neural network weights
+        - While dormant — invisible; upon a resonant cue, resonance fires and they reproduce the wave of memory (and other waves in its wake)
+        - Unobscured
+          - Passive inertia — fade away without practice
+          - For example, tying shoelaces or remembering the multiplication table
+        - Obscured (2.12)
+          - "living seeds"
+          - Coupling with *kleshas* creates tension, driving one to discharge it through a habitual scenario and thereby deepen the groove and multiply that *karma*
+          - Ripen into future circumstances and experience (2.13)
+          - Without *kleshas* (the soil of ignorance), they are like "roasted seeds" — the experience remains, yet can no longer sprout into suffering
     - *Buddhi* — intellect (discernment)
     - *Ahamkara* — ego
       - Identification ("this is me")
@@ -469,16 +477,31 @@ markmap:
   - 1.22. And even within that [nearness], there is a distinction — whether [the practice is] mild, moderate, or utmost
 - The essence of unlocking the filter is the capacity to do nothing, brought by the accumulation of ***antihabits***
   - Conscious practice (*kriya yoga*\*, 2.1–2.2) leaves an antihabit that weakens old *samskaras* and habits
-    - \* *Kriya* (`kriyā`, `√kṛ` "to do, act" — the same root as in *karma*, 1.24) — unlike *karma*, which binds through consequences, *kriya* is conscious action leading toward liberation
-  - An old habit cannot be erased by command, nor does replacing it with "good" habits suffice (they merely trade one automatism for another) — it is displaced only by a competing inhibitory imprint of cessation itself
+    - \* *Kriya* (kriyā, √kṛ "to do, act" — the same root as in *karma*, 1.24) — unlike *karma* (action that binds through consequences), *kriya* is conscious action leading toward liberation
+  - An old habit cannot be erased by command, nor does replacing it with "good" habits suffice (they merely trade one automatism for another)
+  - A habit is displaced only by a competing inhibitory imprint of cessation itself
     - *nirodha-samskara* (3.9–3.10) — the imprint of cessation
     - in neurobiology — extinction learning
-  - Antihabits dissolve *vasanas*\* before old seeds ripen into new scenarios — preventing future suffering (2.16)
-    - *Vasana* from `√vās` — "to perfume, impregnate with scent"; resonates with `√vas` "to dwell, settle within"
-    - Like the scent of flowers lingering in cloth after the flowers are gone
-    - A persistent tendency where many similar *samskaras* merge into a pattern and drive one to seek similar experience again
-    - Attract and reproduce similar scenarios in life
+  - Antihabits dissolve impure *vasanas*\* before old seeds ripen into new scenarios — preventing future suffering (2.16)
+    - \* *Vasana* from √vās — "to perfume, impregnate with scent"; resonates with √vas "to dwell, settle within"
+      - Like the scent of flowers lingering in cloth after the flowers are gone
+    - A persistent tendency where many similar *samskaras* merge into a pattern
     - Urges and cast of character
+    - Pure
+      - Functional inclinations without ego-clinging (remain even in the liberated)
+      - Draw toward order, simplicity, or silence
+      - Disinterested curiosity
+      - Friendliness
+      - Respect for knowledge and teachers, etc.
+    - Impure
+      - Rooted in *kleshas*
+      - Compulsive reactions
+        - anger
+        - anxiety
+        - resentment
+        - craving for recognition, etc.
+      - Drive one to seek similar experience again
+      - Attract and reproduce similar scenarios in life
   - Types of Trance and the Ultimate Antihabit
     - 1.17. [Trance] with clear awareness (*samapatti*\*, with seed, 1.46) is accompanied by one of four:
       - \* 1.41. *Samapatti* — when the waves [of the mind] have subsided, the mind, like a clear crystal, takes on the coloring of whatever it rests upon:
@@ -604,19 +627,47 @@ markmap:
       - Intentional, targeted isometric tension brings tone to its threshold
       - The Golgi tendon reflex fires, reflexively releasing muscular hypertonus
     - Purpose
-      - Not sequential steps "one after another," but an interdependent protocol: one can enter from different limbs, and work on one reinforces the others
-      - At its core, everything comes down to unbroken attention (internal limbs 6–8), while the five external limbs (1–5) align environment and body-mind, clearing away whatever can break it
       - Stabilizes the organism in active life and progressively exhausts the ego-mechanism until it can do nothing
       - Where devotion is not yet accessible
       - Releasing autonomic overload and psychosomatic resistance that persist even after the illusion of the doer has been seen through
-        - Vidyaranya and *Jivanmukti Viveka* (14th c.)
-          - Liberation while living (*jivanmukti*) is not a single toggle switch, but stages
-          - *Tattva-jnana* (direct insight that no separate doer exists) does not yet automatically dissolve old grooves (*vasanas*) in the nervous system
-          - Even after insight, living work with the vessel, proper diet, and a strong environment remain necessary
-        - Living contrast of two masters
-          - Jiddu Krishnamurti and his "Process": purest *tattva-jnana*, yet after a forced breakthrough without preparatory work, his body was racked with pain for decades
-          - Ramana Maharshi: drew on *Jivanmukti Viveka*, insisted on working through *vasanas*, recommended *pranayama* and proper diet, and kept his ashram in impeccable material order
       - A distinct freedom, effectiveness, and grace in embodied life. Perfections (see below)
+      - Liberation while living is not a single toggle switch, but stages (*Jivanmukti Viveka*, Vidyaranya, 14th c.)
+        - *Tattva-jnana* (direct insight that no separate doer exists) does not automatically dissolve impure *vasanas*
+        - Even after insight, living work with the vessel, its purification, proper diet, a supportive environment, etc. remain necessary
+        - Confusion of levels
+          - *Prarabdha-karma* — the body's already-launched destiny: the released arrow will reach its mark, practice cannot cancel it
+            - Illness
+            - Old age
+            - Financial ruin
+            - Encountering rudeness
+          - Impure *vasanas* — the mind's automatic internal reaction to that *prarabdha*: not part of destiny, but uncleared debris that can be cleared
+            - Emotional reactivity
+              - anger
+              - anxiety
+              - resentment
+              - lust
+              - arrogance
+              - envy, etc.
+            - Social
+              - craving for recognition and status
+              - dependence on others' opinions
+              - fear of judgment
+            - Bodily
+              - clinging to appearance and comfort
+              - chasing sensory pleasures
+              - fear of illness and aging
+            - Intellectual
+              - need to be right
+              - intellectual pride
+              - obsession with concepts
+              - addiction to endless study
+              - formalism / nitpicking
+        - Clearing impure *vasanas* removes noise and leaks of attention — opening the way to steady *samadhi* (and from there to *samyama* / perfections)
+        - Point of no return
+          - *dharma-megha-samadhi* ("*samadhi* of the cloud of *dharma*", 4.29–4.30): a stage beyond initial insight (*tattva-jnana* / the *brahmavid* level), after which seeds are physically incapable of yielding a harvest (both *kleshas* and *karma* cease)
+      - Living contrast of two masters
+        - Jiddu Krishnamurti and his "Process": purest *tattva-jnana*, yet after a forced breakthrough without preparatory work, his body was racked with pain for decades
+        - Ramana Maharshi: drew on *Jivanmukti Viveka*, insisted on working through *vasanas*, recommended *pranayama* and proper diet, and kept his ashram in impeccable material order
     - Practice
       - *Kriya-yoga* — for cultivating trance and weakening obscurations (2.1–2.2)
         - see *Niyama*
@@ -663,6 +714,9 @@ markmap:
           - 4 stages of the completed task (suffering is known → its causes have dwindled → cessation is attained → discernment is realized)
           - 3 stages of the mind's release (its task is fulfilled → the *gunas* fold back into the source → the Seer abides in its own nature)
       - Key: the 8 limbs (*ashtanga*) of *yoga* (2.28)
+        - Not sequential steps "one after another," but an interdependent protocol
+          - one can enter from different limbs, and work on one reinforces the others
+        - At its core, everything comes down to unbroken attention (internal limbs 6–8), while the five external limbs (1–5) align environment and body-mind, clearing away whatever can break it
     - External limbs (1–5): aligning environment and body-mind, freeing attention
       - *Yama* — environment
         - `√yam` — to hold, direct
@@ -806,6 +860,9 @@ markmap:
             - "Water bubbles" — latent *samskaras* and automatisms rise from the bottom (burning away inertia and impurities)
             - Boiling, water turns into steam (spirit) and begins to rise upward
           - "Roasting"
+            - On an intensive path, especially after certain initiations, instead of one problem every (roughly) 6 months, a new one surfaces every 6 hours
+            - Problems haven't increased — the dormant backlog has simply risen from the bottom
+            - Initiation turns on the "burner" and cracks open the storehouse (*sanchita*), while daily practice serves as the "skillet" — so rising seeds get roasted rather than sprouting outward into suffering
           - Original *ascesis* (Greek *áskēsis* — "training, tempering") and simplicity
           - Brings through the dwindling of impurities (2.43)
             - perfection of the bodies
