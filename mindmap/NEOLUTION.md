@@ -460,6 +460,7 @@ markmap:
   - 1.4. In any other [state] — [the Seer's] taking the form of the waves
     - Reflection of Consciousness in the mind — illusory "individual" consciousness
     - Just as one sun (Consciousness), reflected in many ponds (minds), creates the illusion of many suns (individual consciousnesses)
+      - No single pond reflects the Sun in full — only the rays directed toward it / its projection
       - You are a "part" when you look into the mirror, and the "whole" when you look at the source
     - For example, anger rises — you become angry
   - 1.12. Cessation [of the waves] is through practice and dispassion
@@ -502,6 +503,9 @@ markmap:
         - craving for recognition, etc.
       - Drive one to seek similar experience again
       - Attract and reproduce similar scenarios in life
+  - The parable of the two wolves
+    - one wolf is bad (habit), while the other is good (antihabit)
+    - the one you feed more will win
   - Types of Trance and the Ultimate Antihabit
     - 1.17. [Trance] with clear awareness (*samapatti*\*, with seed, 1.46) is accompanied by one of four:
       - \* 1.41. *Samapatti* — when the waves [of the mind] have subsided, the mind, like a clear crystal, takes on the coloring of whatever it rests upon:
@@ -693,6 +697,8 @@ markmap:
           - stability (*tamas*)
           - composed of:
             - 5 elements
+              - play on 5 screens (*tanmatras*) like a 5D movie
+              - (see "Pranic body")
             - the sense organs (*indriyas*)
               - 5 organs of perception
               - 5 organs of action
@@ -765,6 +771,11 @@ markmap:
           - Absence of selfish appropriation and taking without giving back
           - Removing resources from a destructive ego can serve the restoration of balance
           - 2.37. Before one established in non-stealing, treasures of every kind present themselves
+            - Nourished by *yajna*, the *devas* will grant you the gifts you desire; yet one who enjoys what they have given without offering anything in return is truly a thief (*Gita* 3.12)
+            - Whoever here does not keep turning the wheel [of *yajna*] thus set in motion lives in vain (*Gita* 3.16)
+            - Coming to know truth is the highest *yajna* (see the other kinds of *yajna* in the *Gita*, 4.25–4.37)
+            - "The vessel is created by the exhale": the depth of what comes in is limited by the depth of what is let go
+            - What is received for free, without one's own contribution, is not assimilated — "bread of shame"
         - *Brahmacharya* (sublimation)
           - `brahma` "the divine, boundless" + `√car` "to walk, follow"
           - Conservation and transformation of vital energy. Not only in sex
@@ -805,6 +816,17 @@ markmap:
       - *Niyama* — body and psyche
         - `ni-√yam` — inner ordering
         - Regularity → Spontaneity
+          - Evolutionary habits
+            - The rhythm has been hardwired over millions of years
+            - For example, artificial light at night throws off the system, just as it disorients insects around a streetlamp
+            - Technology removes the need for physical activity, yet out of inertia the body still allocates energy for it and other activities (winding up springs)
+            - If energy allocated for a specific activity goes unspent, it disrupts the work of the other centers
+              - motor
+              - sexual
+              - emotional
+              - mental (thoughts)
+            - You cannot sit on wound-up springs and meditate
+          - Abruptly disrupting or dropping an old habit is harmful and dangerous
           - Regularity turns over time into a spontaneous desire (without effort)
             - e.g., eating every day at 10 a.m.
             - or waking early and viewing bright light, and avoiding it at night
@@ -820,6 +842,28 @@ markmap:
               - Kant's case: trees blocked the view from his window → fell ill
               - Bryan Johnson's case: stop taking supplements → collapses like someone without a crutch
         - *Saucha* (purification)
+          - External cleanliness is a direct extension of inner cleanliness: one cannot stay clean inside while living in filth
+            - including the air
+          - Bodily hygiene (including internal)
+            - *Shatkarmas* (6 purification practices)
+            - And the like
+          - Ablutions
+            - for both the gross and the subtle
+            - volume and source of water matter
+            - numerology of the immersion count
+          - Dietary purity / Detox
+          - Thought and speech
+            - Precision of wording (*shabda* / *Mahabhashya*)
+            - No superfluous words
+            - Absence of harshness and toxicity
+          - Purity of mind / emotions
+            - Information diet
+            - Planning / GTD method
+              - *Getting Things Done* by David Allen
+              - the brain is a processor, not a flash drive
+              - write things down (desires, tasks) so you can forget them
+              - clear the noise — and you can give 100% to one thing
+              - desires cool down on paper, the extraneous ones become obvious — only what is truly yours remains
           - Brings (2.40–2.41)
             - disgust with one's own body
             - detachment from the [bodies] of others
@@ -828,14 +872,6 @@ markmap:
             - one-pointedness
             - victory over the senses
             - readiness for seeing the Self
-          - Ablutions
-            - volume and source of water matter
-          - Mental hygiene and planning / GTD method
-            - *Getting Things Done* by David Allen
-            - the brain is a processor, not a flash drive
-            - write things down (desires, tasks) so you can forget them
-            - clear the noise — and you can give 100% to one thing
-            - desires cool down on paper, the extraneous ones become obvious — only what is truly yours remains
         - *Santosha* (contentment)
           - Brings the attainment of unsurpassed happiness (2.42)
           - Ceasing the pursuit of bliss in external objects
@@ -882,7 +918,8 @@ markmap:
         - *Ishvara Pranidhana*
           - 2.45. From surrender to *Ishvara* — perfection of trance
           - Intentionally repeated by Patanjali across the practice chapter and placed as the crown of *Niyama* (Sutras 2.1, 2.32, 2.45)
-          - Sets the vector of the entire discipline in active life: offering actions to the Source without claiming their fruits (work on body and psyche serves to surrender the ego-controller rather than fortify it)
+          - Sets the vector of the entire discipline in active life: offering actions (*yajna*) to the Source without claiming their fruits
+          - Work on body and psyche serves to surrender the ego-controller rather than fortify it
           - (see Route A)
       - *Asana* — posture
         - `√ās` — to abide, sit
@@ -893,6 +930,7 @@ markmap:
           - Pain and pleasure
           - Hunger and fullness
         - PIR massage
+          - instinctive stretching (pandiculation)
         - Psychosomatics
           - Emotions and motions (movements)
           - The stiller the body, the stiller the mind
@@ -958,12 +996,23 @@ markmap:
               - Upward movement — speech, growth, stability, and rising beyond inertia
             - *Vyana-vayu*
               - Distributed throughout the body — circulation, coordination, and maintaining system integrity
+          - 72,000 *nadis*
+            - *Ida* (lunar / left channel)
+            - *Pingala* (solar / right channel)
+            - *Sushumna* (central channel)
+            - Electrical analogy: *Ida* and *Pingala* are alternating current (polar phases); *Sushumna* is direct current
           - 114 chakras (112 in the body + 2 outside the body)
             - *Muladhara*
+              - Root center (*mūla* "root" + *ādhāra* "support") — the connection point to an inexhaustible source (*Kundalini*, see below)
+              - An "outlet" connected to a power station, rather than a finite battery
               - Perineum
               - Earth element (*bhumi*)
                 - *Tanmatra* of smell
               - *Kundalini*
+                - Ordinarily lies in a "dormant" state, sealing the entrance to the central channel (*Sushumna*)
+                - While that channel remains closed, vital energy (*prana*) moves only through the lateral channels (*Ida* and *Pingala*), sustaining the ordinary dualistic state of mind
+                - When *Kundalini* awakens, the scale of energy, clarity, and action expands sharply (in ordinary mode, only a tiny fraction of this energy is engaged)
+                - In extreme situations (shock, threat to life) or under the influence of substances (cf. 4.1), this potential can break through uncontrollably and unstably — practice prepares the vessel and unlocks this potential steadily through *Sushumna*
             - *Svadhishthana*
               - Genitals
               - Water element (*jala*)
@@ -982,10 +1031,8 @@ markmap:
                   - *Bhuta-agni* (elemental fire — transformation of the elements)
                   - *Sarva-agni* (universal / cosmic fire)
               - *Kanda* (energetic "battery" in the navel region — analog of the lower *dantian*)
-                - 72,000 *nadis*
-                  - *Ida* (lunar / left channel)
-                  - *Pingala* (solar / right channel)
-                  - *Sushumna* (central channel)
+              - The meeting of *prana-vayu* and *apana* in the *Kanda* kindles the inner fire (*agni*) that awakens *Kundalini*
+                - for example, *prana-vayu* is redirected by observing the breath, and *apana* through *Siddhasana*
             - *Anahata*
               - Where the ribs meet
               - Air element (*vayu*)
@@ -993,7 +1040,7 @@ markmap:
             - *Vishuddhi*
               - Pit of the throat
               - Space / ether element (*akasha*)
-                - *Tanmatra* of sound
+                - *Tanmatra* of vibration / sound (*shabda*)
                 - Thought and emotion
             - *Agna* (clarity and direct insight)
               - Between the eyebrows
@@ -1004,7 +1051,7 @@ markmap:
               - Linked to *Sahasrara* by a subtle energetic "umbilical cord"
         - Techniques
           - *Anuloma-Viloma* (alternate-nostril breathing)
-            - Electrical analogy: *Ida* and *Pingala* are alternating current (polar phases), *Sushumna* is direct current; balancing *Ida* and *Pingala* opens the ascent of energy through *Sushumna*
+            - Balancing *Ida* and *Pingala* opens the ascent of energy through *Sushumna*
             - Nasal cycle (*Svara-Yoga*): normally dominance of the left (*Ida* / parasympathetic) and right (*Pingala* / sympathetic) nostril switches on its own every ~1.5–3 hours; *Anuloma-Viloma* releases stuck dominance and widens the brief point of equilibrium
             - Nostrils are only an external lever, not the *nadis* themselves: congestion introduces background noise from below, while deeper balance is regulated at the level of the pranic body, autonomic nervous system (extended exhalation, diaphragm), and attention
           - *Kapalabhati* (breath of fire)
@@ -1015,6 +1062,7 @@ markmap:
           - Disconnecting the external sensory channels — the fuel for dopaminergic novelty-seeking
           - Halting the outward leakage of attention and turning it inward
           - Everyday example — sleep: the sense organs are still there, yet you feel nothing
+        - Thoughts are also external
         - 2.55. From this — supreme command over the sense organs
         - Removes the very need to fight distractions at the next limb
     - Internal limbs (6–8): working with attention itself
@@ -1026,12 +1074,21 @@ markmap:
         - 112 *dharanas* of the *Vigyana Bhairava Tantra*
           - Corresponding to the 112 chakras in the body
           - Osho's *The Book of Secrets*
+        - The ultimate *dharana* (Gurdjieff's self-remembering)
+          - On the subtlest possible object of observation — the sense of "I am"
+          - A double-headed arrow of attention: one tip sees the action / object, while the other simultaneously senses the one who is present / the subject
       - *Dhyana* (*Zen*) — unbroken flow of attention
         - 3.2. *Dhyana* is the unbroken flow of attention toward that [domain]
         - When *Dharana* becomes an unbroken, effortless stream, a reflexive release of the spasm occurs
         - What becomes primary is the continuity of the stream of awareness itself (rather than the effort of holding onto the anchor-object)
-        - Gurdjieff's self-remembering
-          - The ultimate *dharana* on the subtlest possible object of observation — the sense "I am"
+        - Commonly translated as "meditation," though it has nothing in common with the Latin root *meditatio* (reflection / thinking)
+        - No one can meditate, yet anyone can become meditative
+        - Falling out of meditativeness
+          - someone starts speaking and your attention is pulled to it → *dhyana* drops back to *dharana*
+          - you start thinking about it → a drop back to *pratyahara*
+          - you identify with the thought → a drop back to *pranayama*
+          - the breath loses its rhythm → a drop back to *asana*
+          - the body trembles → even *asana* gives way
       - *Samadhi* — trance
         - 3.3. That very [*dhyana*], when it shines as the object alone and is as if devoid of its own nature, is trance
         - In the still mirror of self-reflection, attention discovers its own Source
