@@ -149,13 +149,19 @@ markmap:
       - At the foundation of reality, there are no "building blocks"
       - The "bottom" (isolated atoms) cannot be severed from the "top" (the indivisible Whole)
   - Holographic determinism of the Whole
-    - At the physical level, the wave function of the entire Universe evolves continuously and deterministically (Schrödinger equation)
+    - Synthesis of Sapolsky and Faggin: dissolves the contradiction between biological determinism (Sapolsky, 2023) and the quantum ontology of consciousness (Faggin, 2024) — dropping local materialism on one side and the libertarian "free will" of a separate subject on the other
+    - Quantum "randomness" is no loophole for free will
+      - Physics still leaves open whether it is fundamental or merely reflects the limited perspective of a local observer — yet "free will" cannot be ascribed to a separate agent (a particle, an ego, or Faggin's conscious subject) either way
+      - An agent cannot steer outcome probabilities: doing so would violate the Born rule and, across entangled pairs, enable faster-than-light signaling
+      - Even a choice that leaves quantum statistics untouched runs into the logical deadlock of the will (see "Determinism and the Refutation of Free Will")
+        - Choosing *A* over *B* because of understanding, memory, or motives means the choice is already conditioned by what preceded it
+        - Choosing *A* over *B* in the exact same prior state for no reason at all is blind chance, not authorship
+    - The Schrödinger equation and the holographic order (D. Bohm)
+      - In core quantum dynamics, the wave function (Ψ) evolves continuously and deterministically — random "collapse" is not required
+      - That is how determinism survives the breakdown of local realism: Bohm's non-local, contextual mechanics (1952) is fully compatible with the Bell and Kochen–Specker theorems and underpins his holographic concept of the *implicate* order (1980)
       - Establishes the unbroken wholeness of the physical fabric with no independent parts, yet does not reduce all of reality to physics (see "The Meta-Logical Deadlock")
-    - Quantum uncertainty is no loophole for free will
-      - Sapolsky defends strict biological determinism, while Faggin (2024) argues for quantum indeterminism of consciousness as the source of free will
-      - Yet the quantum "randomness" that indeterminism leans on appears only when a local observer artificially cuts a slice of the system out of the Whole
-      - Ascribing "free will" to a separate ego based on quantum uncertainty is a logical fallacy
-      - A separate "I" lacks free will not because of dead atoms from below, but because no part of a hologram changes independently of the entire picture (holographic order, Bohm, 1980)
+    - "Top-down" causation
+      - A separate "I" lacks free will not because of dead atoms from below, but because no part of a hologram changes independently of the entire picture
       - A single wave cannot move separately from the entire ocean
   - Question
     - If locally independent building blocks of matter do not exist and physical properties arise only contextually within an indivisible Whole, yet subjective experience still cannot be derived even from non-local physical structure (see "The Meta-Logical Deadlock"), what is the true role of the brain?
@@ -196,9 +202,9 @@ markmap:
         - Microtubule resonances (Penrose & Hameroff, 2014; Bandyopadhyay, 2020) and UV bursts in networks of the amino acid tryptophan inside microtubules (Babcock et al., 2024) — candidates for signaling faster than nerve impulses
     - Exact mechanics remain open for further mapping
     - R&D Front #1 (see "Invisible College 2.0")
-  - Biochemistry of the Prison: The Brain as Structural Addiction
+  - Biochemistry of the Filter: The Brain as Structural Addiction
     - Addiction — a progressive narrowing of the things that bring you pleasure (Conti, Huberman)
-    - The brain's evolutionary mandate is survival and genetic expansion, not fulfillment
+    - The brain's biological mandate is survival and genetic expansion, not fulfillment
       - Outside the filter's defensive spasm (in neurobiology: *DMN* drop and global 40 Hz synchrony), what contemplative traditions describe as an uncaused, self-sufficient fullness of being (*Ananda*) opens up
       - A being overflowing with such fullness has no reason to run, fear, or compete
       - So the filter dampens access to baseline fullness (*Ananda*), holding consciousness in chronic deficiency to drive survival
@@ -221,12 +227,12 @@ markmap:
       - The very mechanics of the loop become evident
       - What is gained fails to satisfy, laying bare the futility of the chase
   - Question
-    - Yet if this filter generates the illusory tail of "I," can it be hacked and shed from within using logic, self-analysis, and intellect alone?
+    - If this filter generates the illusory tail of "I" and turns into a prison, why is it there in the first place, and can it be hacked from the inside using logic, self-analysis, and the intellect alone?
 - The Meta-Logical Deadlock: Why Baron Munchausen Cannot Pull Himself Out by His Hair
   - Closed loop of the mind and spiritual bypassing
     - You cannot pull yourself and your horse out of a swamp by your own hair without an external fulcrum
     - The intellect is not a free observer on the outside, but a deterministic gear inside the filter itself
-    - Any attempt by the mind to "liberate itself" through logic or willpower only reproduces the same cage
+    - Any attempt by the mind to "liberate itself" through logic, analysis, or willpower only reproduces the same cage
     - Spiritual bypassing
       - Any concept of "liberation" or "ego-emptiness" you encounter is instantly hijacked by the same dopaminergic filter
       - It becomes a new toy for the mind and only reinforces the prison walls
@@ -248,7 +254,7 @@ markmap:
     - Logical levels of context (Bateson, 1972) — a deadlock is never broken by actions inside the old frame; the context itself must shift
     - Law of transition to the Supersystem (Altshuller, TRIZ, 1979) — a problem cannot be solved at the same level and with the same tools that created it
   - Question
-    - Yet if logic and willpower are powerless to hack this filter from within, how is the process of Neolution triggered and how is this tail shed in practice?
+    - If logic and willpower are powerless to hack this filter from within, is it possible to shed the "tail" of the ego at all? And if so, why did it arise and how is it shed in practice?
 
 ## 2. Mechanics of Liberation
 - How Neolution Is Triggered
@@ -331,7 +337,7 @@ markmap:
     - From the seed, nature unfolds cellular life
     - Builds the innate ego of animals — a basic bodily survival loop without conceptual reflection
     - Nervous-system complexity reaches its biological ceiling — the human neocortex
-    - Here blind biological evolution concludes and passes the baton to Neolution
+    - Here blind biological evolution concludes and passes the baton to Neolution — a qualitatively new stage where development proceeds through self-awareness rather than genes and mutations
 - Neolution: The Two-Stroke Engine of the Neocortical Mirror
   - By itself, the neocortex is pure hardware — a potential mirror
   - Stroke 1. Social Tradition via Parents (activating the mirror and building the cocoon)
@@ -369,7 +375,7 @@ markmap:
         - What one likes
       - Aversion (*dvesha*)
         - What follows upon suffering
-        - Together with attachment, they lock the pull toward fullness into the dopaminergic pendulum (see "Diagnosis" → "Biochemistry of the Prison")
+        - Together with attachment, they lock the pull toward fullness into the dopaminergic pendulum (see "Diagnosis" → "Biochemistry of the Filter")
         - What one dislikes
       - Fear of non-being (*abhinivesha*)
         - The deep, momentum-driven grip on one's own identity
@@ -477,9 +483,9 @@ markmap:
   - 1.21. For those whose aspiration is intense, [trance] is near
   - 1.22. And even within that [nearness], there is a distinction — whether [the practice is] mild, moderate, or utmost
 - The essence of unlocking the filter is the capacity to do nothing, brought by the accumulation of ***antihabits***
-  - Conscious practice (*kriya yoga*\*, 2.1–2.2) leaves an antihabit that weakens old *samskaras* and habits
+  - Only conscious practice (*kriya yoga*\*, 2.1–2.2) leaves an antihabit that weakens old *samskaras* and habits
     - \* *Kriya* (kriyā, √kṛ "to do, act" — the same root as in *karma*, 1.24) — unlike *karma* (action that binds through consequences), *kriya* is conscious action leading toward liberation
-  - An old habit cannot be erased by command, nor does replacing it with "good" habits suffice (they merely trade one automatism for another)
+  - An old habit cannot be erased by command, nor does replacing it with "good" habits suffice — any habit is mechanical and merely breeds another automatism
   - A habit is displaced only by a competing inhibitory imprint of cessation itself
     - *nirodha-samskara* (3.9–3.10) — the imprint of cessation
     - in neurobiology — extinction learning

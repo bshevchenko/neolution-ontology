@@ -125,7 +125,7 @@ The immediate reflex of a developed intellect upon discovering the filter is to 
 3. **Logical Levels of Context and Transition to the Supersystem (G. Bateson, 1972; G. Altshuller, TRIZ):** A fundamental contradiction within a system cannot be resolved at the same logical level and with the same instruments that generated it; resolution requires a shift of context or transition to the *Supersystem* [39, 40].
 4. **The Baron Munchausen Paradox:** The intellect is merely a deterministic gear *inside* the dopaminergic filter (Node 3), possessing no independent agency of its own (Nodes 1 and 2). An attempt by the mind to liberate itself is Baron Munchausen trying to pull himself and his horse out of a swamp by his own hair, lacking an external fulcrum. Worse still, any conceptual knowledge about "enlightenment" or "ego-emptiness" is immediately hijacked by the filter and turned into a new dopaminergic toy (spiritual bypassing), only reinforcing the prison walls.
 
-> **Core Question of Node 4:** *If logic and willpower are powerless to hack this filter from within, is it possible to shed the "tail" of the ego at all, and if so, how?*
+> **Core Question of Node 4:** *If logic and willpower are powerless to hack this filter from within, is it possible to shed the "tail" of the ego at all? And if so, why did it arise and how is it shed in practice?*
 
 ---
 
