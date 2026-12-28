@@ -265,9 +265,10 @@ markmap:
 - Cosmology: Involution and Evolution
   - The Ramanujan Phenomenon and Newton's Paradox
     - Srinivasa Ramanujan and theoretical physics
-      - Key pillars of string theory and black hole entropy calculations draw on his modular functions and summation of divergent series
+      - Key constructions in string theory and quantum black hole entropy calculations draw on his modular and mock theta functions, as well as his summation of divergent series
         - In particular, Ramanujan summation `1 + 2 + 3 + ... = −1/12` (consistent with zeta regularization `ζ(−1) = −1/12`) plays a central role in deriving the critical dimension of bosonic string theory
-      - Consistently reported receiving these formulas not through linear deduction, but directly in states of deep contemplative absorption
+      - Although he spent hours covering a slate with calculations, he described his deepest formulas (arriving whole, without formal proof) as revelations in dreams and visions (goddess Namagiri)
+        - In this model — direct intuitive insight (loosening of the filter), irreducible to linear deduction alone
     - Isaac Newton and the *Zohar*
       - Studied cosmic architecture alongside the Latin compendium of the Kabbalistic *Zohar* (*Kabbala Denudata*)
       - Formalized the downward law of the falling apple — gravity
