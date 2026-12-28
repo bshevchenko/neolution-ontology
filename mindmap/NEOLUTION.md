@@ -170,7 +170,7 @@ markmap:
   - A reductive valve, not a generator of consciousness (Bergson, Huxley, Kastrup)
     - The brain does not "produce" consciousness; it compresses an unbounded field of perception into a narrow corridor of biological survival
     - Weakening filtering hubs expands experience
-      - Simple cortical *disinhibition* falls short in limit cases: blurred boundaries between networks, global 40 Hz synchrony, and lucid experiences reported after severe hypoxia
+      - Simple cortical *disinhibition* falls short in limit cases: blurred boundaries between networks, sustained long-distance cortical gamma synchrony (25–42 Hz), and lucid experiences reported after severe hypoxia
       - Under classic psychedelics (Carhart-Harris et al., 2012, 2014; Siegel et al., 2024, *Nature*), synchronized activity breaks down within the *DMN* while boundaries between cortical networks blur, tracking an oceanic expansion of experience
       - Near-death experiences (NDEs) in cardiac arrest (van Lommel et al., 2001): lucid, structured experience linked to an episode of severe hypoxia
         - Attempts to reduce NDEs to terminal gamma surges (Borjigin et al., 2013; Xu et al., 2023) do not yet settle the question: surges have been documented primarily in animals and non-surviving patients, and exact NDE timing remains uncertain
@@ -178,8 +178,8 @@ markmap:
       - After trauma or dementia in higher inhibitory circuits, the filter's control weakens
       - Mathematical, musical, or artistic abilities suddenly emerge where none existed before
     - The 40 Hz phenomenon (Davidson & Lutz, 2004)
-      - In ordinary waking life, localized 40 Hz rhythms stitch together a narrow frame of perception inside the filter
-      - In non-dual meditation masters, global high-amplitude 40 Hz synchrony emerges across the entire cortex simultaneously
+      - In ordinary waking and dreaming states, thalamocortical rhythms around 40 Hz bind sensory inputs into a unified frame of perception inside the filter
+      - In non-dual meditation masters, extraordinarily high-amplitude gamma oscillations (25–42 Hz) and sustained long-distance frontoparietal phase synchrony emerge
       - No contradiction with *DMN* desynchronization: the filter is not a master volume knob for brain power, but a "censor" chopping experience into small pieces for ego tasks
     - *Tunable interface* (M. Levin hypothesis, 2026)
       - The body and brain are not a "factory" assembling form and mind bottom-up from molecules, but more like a "radio receiver"
@@ -207,7 +207,7 @@ markmap:
   - Biochemistry of the Filter: The Brain as Structural Addiction
     - Addiction — a progressive narrowing of the things that bring you pleasure (Conti, Huberman)
     - The brain's biological mandate is survival and genetic expansion, not fulfillment
-      - Outside the filter's defensive spasm (in neurobiology: *DMN* drop and global 40 Hz synchrony), what contemplative traditions describe as an uncaused, self-sufficient fullness of being (*Ananda*) opens up
+      - Outside the filter's defensive spasm (in neurobiology: *DMN* drop and long-distance 25–42 Hz gamma synchrony), what contemplative traditions describe as an uncaused, self-sufficient fullness of being (*Ananda*) opens up
       - A being overflowing with such fullness has no reason to run, fear, or compete
       - So the filter dampens access to baseline fullness (*Ananda*), holding consciousness in chronic deficiency to drive survival
     - Dopamine loop and hedonic adaptation (Lembke, 2021)
@@ -597,7 +597,7 @@ markmap:
         - Smooth vocal continuum `A–U–M`
           - From open somatic and cranial resonance into dissolution in the silence of *turiya* (the source of sounds)
           - Produced without any obstruction by the tongue — the organ of articulation that chops reality into conceptual labels
-        - The same foundational sonic formula of surrender in Abrahamic traditions — *Amen / Amin*
+        - The same open-to-closed sonic core of surrender opens the prayerful *Amen / Amin* of Abrahamic traditions
       - 1.28. Repetition [of the *pranava*] is immersion in its essence
         - Vocal or internal practice (*japa*)
         - Anchored in devotion, it operates through the biophysical interface between soul and body (see "Diagnosis")
@@ -639,7 +639,7 @@ markmap:
       - Fighting fire with fire — tension to release tension
       - A chronically spasmed muscle ignores commands to relax
       - Intentional, targeted isometric tension brings tone to its threshold
-      - The Golgi tendon reflex fires, reflexively releasing muscular hypertonus
+      - This triggers a neuromuscular release (classically attributed to the Golgi tendon reflex, and in contemporary data also to central resetting of stretch tolerance), letting the spasm go
     - Purpose
       - Stabilizes the organism in active life and progressively exhausts the ego-mechanism until it can do nothing
       - Where devotion is not yet accessible
@@ -888,7 +888,7 @@ markmap:
           - Switching on the internal biochemical laboratory
             - An external object contains no pleasure — it is merely a conditional trigger for the brain to release endogenous compounds:
             - Anandamide — cannabinoid
-              - literally named by its discoverer R. Mechoulam after Sanskrit *Ananda* (bliss)
+              - literally named by its discoverers (W. Devane & R. Mechoulam's group) after Sanskrit *Ananda* (bliss)
             - Endorphins — opioids
             - Serotonin — ecstasy
             - DMT — psychedelic
