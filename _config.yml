@@ -118,14 +118,14 @@ defaults:
   - scope:
       path: "mindmap/NEOLUTION.md"
     values:
-      description: "Complete structured NEOlution visual atlas (~1,286 nodes) mapping Diagnosis, Mechanics of Liberation, and the Invisible College 2.0 consortium architecture."
+      description: "Complete structured NEOlution visual atlas (~1,450 nodes) mapping Diagnosis, Mechanics of Liberation, and the Invisible College 2.0 consortium architecture."
       lang: "en"
       locale: "en_US"
 
   - scope:
       path: "mindmap/NEOLUTION.ru.md"
     values:
-      description: "Полная структурированная карта системы «Неолюция» (~1 286 узлов): Диагноз, Механика освобождения и архитектура Консорциума «Невидимый Колледж 2.0»."
+      description: "Полная структурированная карта системы «Неолюция» (~1 450 узлов): Диагноз, Механика освобождения и архитектура Консорциума «Невидимый Колледж 2.0»."
       lang: "ru"
       locale: "ru_RU"
 
