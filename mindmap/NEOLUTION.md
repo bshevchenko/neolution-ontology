@@ -550,12 +550,13 @@ markmap:
   - Route A: The Direct Shortcut — *Ishvara Pranidhana*
     - Direct exit without preliminary stages — surrender to the Source
       - For a mind ripened in the confinement of life to genuine devotion and stripped of faith in personal control
-    - Empirical proof: Alcoholics Anonymous (Steps 1–3) and Carl Jung (*Spiritus contra spiritum*)
-      - Correspondence between Carl Jung and Bill Wilson and nearly a century of AA practice across millions of cases
-      - In severe, refractory addiction, escaping the deadlock of willpower rarely succeeds through egoic struggle and self-control alone
-      - Step 1 — complete admission of personal powerlessness ("I am bankrupt; I do not control this filter")
-      - Handing over management to "a Higher Power, as each person understands It"
-        - A psychological bypass of religious dogmatism: the sole requirement is recognizing a Power beyond one's own ego
+    - Clinical parallel: Alcoholics Anonymous (Steps 1–3) and Carl Jung (*Spiritus contra spiritum*)
+      - Correspondence between Carl Jung and Bill Wilson and nearly a century of AA practice (millions of members)
+      - In severe, refractory addiction, trying to pull oneself out through egoic struggle and self-control alone repeatedly breaks down
+      - Conceptual pivot of the AA model (alongside peer support)
+        - Step 1 — admitting complete personal powerlessness ("I am bankrupt; I do not control this filter")
+        - Steps 2–3 — acknowledging a "Higher Power" as each person understands it and turning over control
+          - A psychological bypass of religious dogmatism: rather than any religious creed, it asks only that one recognize a Power beyond one's own ego
     - Neurobiology of surrender
       - Shifting from resistance to "acceptance" in meditation-naïve adults (Kober et al., 2019)
         - Down-regulates amygdala reactivity and neural pain signatures without recruiting top-down prefrontal control
