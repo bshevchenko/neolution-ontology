@@ -593,7 +593,7 @@ markmap:
               - Cranial resonance of "M" acts on the occipital region — source of *amrita* (lit. "nectar of immortality," elixir of rejuvenation)
         - Smooth vocal continuum `A–U–M`
           - From open somatic and cranial resonance into dissolution in the silence of *turiya* (the source of sounds)
-          - Produced entirely without the tongue — the organ of articulation that chops reality into conceptual labels
+          - Produced without any obstruction by the tongue — the organ of articulation that chops reality into conceptual labels
         - The same foundational sonic formula of surrender in Abrahamic traditions — *Amen / Amin*
       - 1.28. Repetition [of the *pranava*] is immersion in its essence
         - Vocal or internal practice (*japa*)
