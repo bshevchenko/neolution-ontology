@@ -122,9 +122,10 @@ markmap:
     - In ancient traditions, the absence of a doer was transmitted strictly alongside disidentification from the body
     - Materialism served this truth halfway — demolishing the doer while leaving rigid identification with a helpless biological mechanism
     - The only way out Sapolsky offers is social adaptation to the role of a biological puppet
-    - Recipe for learned helplessness (Seligman, 1975)
-      - Sapolsky himself openly discusses decades of depression since youth, attributing it to "bad biological luck"
-      - Regardless of individual biochemistry, a worldview of "zero control" combined with bodily identification reliably leads to depression
+    - Structural risk of learned helplessness (Seligman, 1975)
+      - Near the close of *Determined*, Sapolsky himself sums up his worldview: "there is no meaning," only "an empty, indifferent universe" in which atoms temporarily assemble into "Me"
+      - Determinism does not logically entail fatalism, yet stripping away ultimate agency while leaving identification with a vulnerable body intact creates a structural analogue of learned helplessness — loss of motivation, passivity, and depressive withdrawal
+      - Meta-analysis (152 samples, 33,224 adults, 18 cultural regions; Cheng et al., 2013): a stable perception of low personal control robustly correlates with elevated symptoms of depression and anxiety
     - Sapolsky bit into the green, sour fruit of determinism and declared the entire tree bitter
   - Question
     - If human suffering arises from the conflict between a fully determined nature and the illusion of "I," could this illusion be like an evolutionary tail — one that need not be "comforted," but can be shed entirely?
