@@ -392,14 +392,14 @@ markmap:
     - Thus what begins as a protective cocoon for maturation eventually hardens into a cramped cell
   - Stroke 2. Antitradition ("fighting fire with fire": using illusion for its own self-liquidation)
     - External fulcrum for Baron Munchausen
-      - In a deterministic system, an external fulcrum fights fire with fire, driving out social tradition with the tradition of the *Guru*'s dimension (Antitradition)
+      - In a deterministic system, social tradition (the transmission that assembles the illusion of "I") is driven out by Antitradition — a counter-transmission from outside the ego-cocoon
       - *Guru* — not a "teacher" or "instructor," but one in whose light the darkness of ignorance vanishes
     - The sole operational criterion of authenticity
       - Counterfeit (social tradition dressed in spiritual robes)
         - Offers psychological security
         - Breeds decay and binds the seeker into perpetual dependence
       - Genuine Antitradition
-        - Systematically dissolves dependence on the tool, the community, and the teacher alike
+        - Systematically dissolves dependence on any support — including a method, a community, or a teacher
         - The stick used to stir the funeral pyre ultimately burns up along with the pyre itself (Ramana Maharshi)
     - Determinism of awakening ("when the student is ready, the master appears")
       - Readiness comes when a crack opens in the dopaminergic illusion (see "Diagnosis" → "The Turkey Problem (Taleb, 2007) and the Crack in the Illusion")
