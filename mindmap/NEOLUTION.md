@@ -170,16 +170,16 @@ markmap:
   - A reductive valve, not a generator of consciousness (Bergson, Huxley, Kastrup)
     - The brain does not "produce" consciousness; it compresses an unbounded field of perception into a narrow corridor of biological survival
     - Weakening filtering hubs expands experience
-      - Suppressing the Default Mode Network (*DMN*, the ego-narrative hub) under classic psychedelics (Carhart-Harris et al., 2012, 2014) is accompanied by an oceanic expansion of experience
-      - Near-death experiences and deep hypoxia produce vivid, expanded awareness during global metabolic failure
-      - The mechanism of cortical *disinhibition* struggles to explain hypercoherent expanded experience during cardiac arrest (NDE) or global cortical synchrony (40 Hz)
+      - Under classic psychedelics (Carhart-Harris et al., 2012, 2014; Siegel et al., 2024, *Nature*), synchronized activity breaks down within the *DMN* while boundaries between cortical networks blur, tracking an oceanic expansion of experience
+      - Near-death experiences (NDEs) in cardiac arrest (van Lommel et al., 2001): lucid, structured experience linked to an episode of severe hypoxia
+      - Exact NDE timing remains uncertain, and terminal gamma surges with heightened connectivity have been documented primarily in animals and non-surviving patients (Borjigin et al., 2013; Xu et al., 2023): whether they explain survivors' lucid reports (rather than delirium) remains unproven, while simple cortical *disinhibition* also falls short for global 40 Hz synchrony
     - Acquired Savant Syndrome (Snyder, Treffert)
       - After trauma or dementia in higher inhibitory circuits, the filter's control weakens
       - Mathematical, musical, or artistic abilities suddenly emerge where none existed before
     - The 40 Hz phenomenon (Davidson & Lutz, 2004)
       - In ordinary waking life, localized 40 Hz rhythms stitch together a narrow frame of perception inside the filter
       - In non-dual meditation masters, global high-amplitude 40 Hz synchrony emerges across the entire cortex simultaneously
-      - No contradiction with *DMN* quieting: the filter is not a master volume knob for brain power, but a "censor" chopping experience into small pieces for ego tasks
+      - No contradiction with *DMN* desynchronization: the filter is not a master volume knob for brain power, but a "censor" chopping experience into small pieces for ego tasks
     - *Tunable interface* (M. Levin hypothesis, 2026)
       - The body and brain are not a "factory" assembling form and mind bottom-up from molecules, but more like a "radio receiver"
       - The body's physical configuration sets which patterns of form and behavior it couples to (see "Tissue level" below)
