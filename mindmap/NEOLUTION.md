@@ -170,9 +170,10 @@ markmap:
   - A reductive valve, not a generator of consciousness (Bergson, Huxley, Kastrup)
     - The brain does not "produce" consciousness; it compresses an unbounded field of perception into a narrow corridor of biological survival
     - Weakening filtering hubs expands experience
+      - Simple cortical *disinhibition* falls short in limit cases: blurred boundaries between networks, global 40 Hz synchrony, and lucid experiences reported after severe hypoxia
       - Under classic psychedelics (Carhart-Harris et al., 2012, 2014; Siegel et al., 2024, *Nature*), synchronized activity breaks down within the *DMN* while boundaries between cortical networks blur, tracking an oceanic expansion of experience
       - Near-death experiences (NDEs) in cardiac arrest (van Lommel et al., 2001): lucid, structured experience linked to an episode of severe hypoxia
-      - Exact NDE timing remains uncertain, and terminal gamma surges with heightened connectivity have been documented primarily in animals and non-surviving patients (Borjigin et al., 2013; Xu et al., 2023): whether they explain survivors' lucid reports (rather than delirium) remains unproven, while simple cortical *disinhibition* also falls short for global 40 Hz synchrony
+        - Attempts to reduce NDEs to terminal gamma surges (Borjigin et al., 2013; Xu et al., 2023) do not yet settle the question: surges have been documented primarily in animals and non-surviving patients, and exact NDE timing remains uncertain
     - Acquired Savant Syndrome (Snyder, Treffert)
       - After trauma or dementia in higher inhibitory circuits, the filter's control weakens
       - Mathematical, musical, or artistic abilities suddenly emerge where none existed before
