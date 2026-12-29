@@ -15,7 +15,11 @@ markmap:
       - Surrendered the material domain
         - Shramana revolution (6th–5th c. BCE): the ideal shifted from right action in the world to retreating into the forest or a cave
         - "Game of telephone" around Shankara's philosophy (8th c.): the subtle insight into the indivisibility of world and consciousness degenerated at mass scale into "the world isn't real, matter doesn't matter"
-        - Instead of fearless action in the world, mass escape into "nirvana" became an anesthetic and an excuse to flee life and responsibility
+        - Mass vulgarization of *bhakti* (6th–16th c. wave) and *karma* into passive fatalism: "it's all God's will / such is karma"
+          - Over time, most temples lost their original science of working with energy and turned into sites of passive worship
+            - The science itself survived only in narrow closed lineages and living consecrated spaces (see "Core vs. Shell" in "Invisible College 2.0")
+          - Devotion to the Source without building a vessel capable of powerful action in the world (see Route A vs. Route B)
+        - Instead of fearless action in the world, mass escape into "nirvana" and fatalism ("nothing need be done") became an anesthetic and an excuse to flee life and responsibility
       - Rare attempt to unite spirit and matter — Madhava Vidyaranya (14th c.)
         - Spiritual and civic architect of the Vijayanagara Empire (from 1336), who rescued the living tradition
         - Yet the synthesis remained tied to a centralized hierarchy
@@ -549,9 +553,10 @@ markmap:
         - Trance [with seed]
         - Understanding
 - Two Routes to Total Non-Doing
+  - Two routes to *samadhi* that do not exclude each other: devotion to the Source to unlock the filter itself (Route A), and building a vessel capable of powerful action in the world on the foundation of that same devotion (Route B)
   - Route A: The Direct Shortcut — *Ishvara Pranidhana*
     - Direct exit without preliminary stages — surrender to the Source
-      - For a mind ripened in the confinement of life to genuine devotion and stripped of faith in personal control
+      - For someone who, in the confinement of life, has exhausted faith in personal control and ripened for genuine devotion
     - Clinical parallel: Alcoholics Anonymous (Steps 1–3) and Carl Jung (*Spiritus contra spiritum*)
       - Correspondence between Carl Jung and Bill Wilson and nearly a century of AA practice (millions of members)
       - In severe, refractory addiction, trying to pull oneself out through egoic struggle and self-control alone repeatedly breaks down
@@ -635,16 +640,15 @@ markmap:
       - 1.39. Or — through *dhyana* (unbroken flow of attention, see Limb 7) on what is close to one
       - 1.40. The dominion of such [a steady mind] [spans] from the infinitesimally small to the infinitely great
   - Route B: *Ashtanga* (the eight limbs of *yoga*, 2.29)
-    - Principle of PIR massage (post-isometric relaxation)
+    - Principle of PIR massage (post-isometric relaxation; analogy)
       - Fighting fire with fire — tension to release tension
       - A chronically spasmed muscle ignores commands to relax
       - Intentional, targeted isometric tension brings tone to its threshold
-      - This triggers a neuromuscular release (classically attributed to the Golgi tendon reflex, and in contemporary data also to central resetting of stretch tolerance), letting the spasm go
+      - This triggers a neuromuscular release (classically attributed to the Golgi tendon reflex, and in contemporary data also to central modulation of stretch tolerance), letting the spasm go
     - Purpose
-      - Stabilizes the organism in active life and progressively exhausts the ego-mechanism until it can do nothing
-      - Where devotion is not yet accessible
-      - Releasing autonomic overload and psychosomatic resistance that persist even after the illusion of the doer has been seen through
-      - A distinct freedom, effectiveness, and grace in embodied life. Perfections (see below)
+      - Where complete devotion is not yet accessible: progressively exhausting the ego-mechanism until it can do nothing
+      - Releasing overload and psychosomatic resistance that persist in an unprepared vessel even after the illusion of the doer has been seen through
+      - Powerful action in the world: a distinct freedom, effectiveness, and grace in embodied life. Perfections (see below)
       - Liberation while living is not a single toggle switch, but stages (*Jivanmukti Viveka*, Vidyaranya, 14th c.)
         - *Tattva-jnana* (direct insight that no separate doer exists) does not automatically dissolve impure *vasanas*
         - Even after insight, living work with the vessel, its purification, proper diet, a supportive environment, etc. remain necessary
@@ -778,7 +782,7 @@ markmap:
             - "Do not try and bend the spoon — there is no spoon."
               - the truth that lets you "bend the spoon"
         - *Asteya* (non-stealing)
-          - Absence of selfish appropriation and taking without giving back
+          - Not appropriating what does not belong to you and not taking without giving back
           - Removing resources from a destructive ego can serve the restoration of balance
           - 2.37. Before one established in non-stealing, treasures of every kind present themselves
             - Nourished by *yajna*, the *devas* will grant you the gifts you desire; yet one who enjoys what they have given without offering anything in return is truly a thief (*Gita* 3.12)
@@ -927,10 +931,19 @@ markmap:
           - Principle: anything I can see as a mechanical schema of my body-mind is not Me (the Subject)
         - *Ishvara Pranidhana*
           - 2.45. From surrender to *Ishvara* — perfection of trance
-          - Intentionally repeated by Patanjali across the practice chapter and placed as the crown of *Niyama* (Sutras 2.1, 2.32, 2.45)
-          - Sets the vector of the entire discipline in active life: offering actions (*yajna*) to the Source without claiming their fruits
-          - Work on body and psyche serves to surrender the ego-controller rather than fortify it
-          - (see Route A)
+          - Intentionally repeated across the practice chapter (see Route A) and placed as the crown of *Niyama* (Sutras 2.1, 2.32, 2.45)
+          - Sets the vector of the entire discipline in active life: acting as an offering (*yajna*) to the Source
+          - The offering is made not to "give away what is yours," but precisely to acknowledge that neither the action itself nor its fruit belongs to you
+            - Vedic *yajna* formula: *idam na mama* (`idaṃ na mama`) — "this is not mine"
+            - Traditional reading of *namah* (`namaḥ`): literally "bowing" (`√nam`), unpacked as `na + ma` — "not mine / not me"
+            - Sadhguru (*Giving: The Ultimate Transaction*): "there is nothing here to give; we have picked up everything from here"
+            - Essence of genuine gratitude
+              - English *gratitude* ← Latin *grātitūdō*, from *grātus* (same root as *grātia* / *Grace*)
+              - Russian *blago-darnost* ("giving goodness in return"; calque of Greek *eucharistia*: *eu* "good" + *charis* "grace")
+          - Strikes a balance between two extremes
+            - The false ego of a "responsible doer" (cf. "Moving the overseer inside the skull / fatigue society" in "Diagnosis")
+            - Fatalistic passivity ("if I am not the doer, nothing need be done" or "it's not on me, it's all God's will")
+              - Example: turning away a hungry person saying "it's God's will" (cf. the historical imbalance of the East in "Diagnosis")
       - *Asana* — posture
         - `√ās` — to abide, sit
         - 2.46. *Asana* is a steady and comfortable posture
@@ -1123,7 +1136,7 @@ markmap:
           - \* *Mantra* (`√man` "mind, consciousness" + `-tra` "instrument, liberator") — precise sound as an instrument for acting upon reality
 - Finale: Shedding the Tail
   - Shedding the illusory ego nullifies the obscuration of *asmita* and the chain of *kleshas* — the root of psychological suffering vanishes while the body still lives (*jivanmukti*)
-    - Without calibrating the vessel (see Route B), sustaining the body after such a shift often becomes fragile or impossible
+    - Without preparing the vessel (see Route B), sustaining the body after such a shift often becomes fragile or impossible
   - Contrast of the cocoon's confinement
     - The confinement passed through merely throws freedom into relief upon awakening
     - Stepping out of the dopamine chase frees lived experience from finite substitutes and restores its immediate taste
