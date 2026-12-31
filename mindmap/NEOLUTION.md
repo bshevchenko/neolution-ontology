@@ -490,7 +490,7 @@ markmap:
   - 1.21. For those whose aspiration is intense, [trance] is near
   - 1.22. And even within that [nearness], there is a distinction — whether [the practice is] mild, moderate, or utmost
 - The essence of unlocking the filter is the capacity to do nothing, brought by the accumulation of ***antihabits***
-  - Only conscious practice (*kriya yoga*\*, 2.1–2.2) leaves an antihabit that weakens old *samskaras* and habits
+  - Conscious practice (*kriya yoga*\*, 2.1–2.2) and initiations (*dikshas*, see *Niyama* → *Tapas*) from Antitradition leave antihabits, weakening old *samskaras* and habits
     - \* *Kriya* (kriyā, √kṛ "to do, act" — the same root as in *karma*, 1.24) — unlike *karma* (action that binds through consequences), *kriya* is conscious action leading toward liberation
   - An old habit cannot be erased by command, nor does replacing it with "good" habits suffice — any habit is mechanical and merely breeds another automatism
   - A habit is displaced only by a competing inhibitory imprint of cessation itself
@@ -901,18 +901,21 @@ markmap:
               - Rick Strassman's hypothesis (*The Spirit Molecule*): endogenous DMT modulates the vividness and depth of the experienced world
         - *Tapas* (internal heat)
           - `√tap` — to burn, heat
-          - Intensity through endurance
-            - Neither suppression (judgment and tension) nor self-mortification
-            - Not letting off steam, but staying in the heat and letting it bake you
-            - Not discharging a rising impulse into a habitual reaction — for example, simply sitting still with eyes closed
-          - Boiling
-            - Sustained intensity brings the system to the boiling point
+          - Halting a habit's inertia turns the impulse's energy into internal heat — just as braking converts motion into heat
+            - For example, simply sitting still with eyes closed, without giving in to the urge to fidget or get distracted
+            - Or not slipping into habitual sexual release, redirecting the rising heat upward (see *brahmacharya*)
+            - Stepping out of comfort in measured doses (heat/cold, hunger, refraining from speech — Vyasa's comm. on 2.32) tempers the system (antifragility)
+          - Neither suppression (judgment and tension) nor self-mortification
+            - Grounded in non-harming (*ahimsa*, see above)
+            - Without harming clarity and composure of mind (Vyasa's comm. on 2.1)
+            - Tormenting the body is tormenting the Source within (*Gita* 17.5–6)
+          - Boiling and "roasting"
+            - Continuous heat brings the system to the boiling point
             - "Water bubbles" — latent *samskaras* and automatisms rise from the bottom (burning away inertia and impurities)
             - Boiling, water turns into steam (spirit) and begins to rise upward
-          - "Roasting"
-            - On an intensive path, especially after certain initiations, instead of one problem every (roughly) 6 months, a new one surfaces every 6 hours
-            - Problems haven't increased — the dormant backlog has simply risen from the bottom
-            - Initiation turns on the "burner" and cracks open the storehouse (*sanchita*), while daily practice serves as the "skillet" — so rising seeds get roasted rather than sprouting outward into suffering
+            - On an intensive path, especially after certain initiations (*diksha*), instead of one problem every (roughly) 6 months, a new one surfaces every 6 hours
+              - Problems haven't increased — the dormant backlog has simply risen from the bottom
+              - Initiation turns on the "burner" and cracks open the storehouse of accumulated karma (*sanchita*), while daily practice roasts the rising seeds — without it, they sprout outward into suffering more fiercely than usual
           - Original *ascesis* (Greek *áskēsis* — "training, tempering") and simplicity
           - Brings through the dwindling of impurities (2.43)
             - perfection of the bodies
