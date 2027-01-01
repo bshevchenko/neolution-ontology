@@ -553,7 +553,7 @@ markmap:
         - Trance [with seed]
         - Understanding
 - Two Routes to Total Non-Doing
-  - Two routes to *samadhi* that do not exclude each other: devotion to the Source to unlock the filter itself (Route A), and building a vessel capable of powerful action in the world on the foundation of that same devotion (Route B)
+  - Two complementary routes to *samadhi* — one of receptivity (devotion to the Source to unlock the filter itself; Route A) and one of activity (building a vessel capable of powerful action in the world on the foundation of that same devotion; Route B)
   - Route A: The Direct Shortcut — *Ishvara Pranidhana*
     - Direct exit without preliminary stages — surrender to the Source
       - For someone who, in the confinement of life, has exhausted faith in personal control and ripened for genuine devotion
@@ -934,7 +934,7 @@ markmap:
           - Principle: anything I can see as a mechanical schema of my body-mind is not Me (the Subject)
         - *Ishvara Pranidhana*
           - 2.45. From surrender to *Ishvara* — perfection of trance
-          - Intentionally repeated across the practice chapter (see Route A) and placed as the crown of *Niyama* (Sutras 2.1, 2.32, 2.45)
+          - Intentionally repeated in Route B (in addition to Route A) and placed as the crown of *Niyama* (Sutras 2.1, 2.32, 2.45)
           - Sets the vector of the entire discipline in active life: acting as an offering (*yajna*) to the Source
           - The offering is made not to "give away what is yours," but precisely to acknowledge that neither the action itself nor its fruit belongs to you
             - Vedic *yajna* formula: *idam na mama* (`idaṃ na mama`) — "this is not mine"
@@ -947,6 +947,7 @@ markmap:
             - The false ego of a "responsible doer" (cf. "Moving the overseer inside the skull / fatigue society" in "Diagnosis")
             - Fatalistic passivity ("if I am not the doer, nothing need be done" or "it's not on me, it's all God's will")
               - Example: turning away a hungry person saying "it's God's will" (cf. the historical imbalance of the East in "Diagnosis")
+          - When clarity fades and the mind stalls in indecision (a loop of the internal controller that cannot be "offered" as an action), through recognition of the decider's helplessness *Ishvara Pranidhana* shifts one from here into Route A, which restores clarity
       - *Asana* — posture
         - `√ās` — to abide, sit
         - 2.46. *Asana* is a steady and comfortable posture
