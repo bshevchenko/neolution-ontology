@@ -650,7 +650,7 @@ markmap:
       - Releasing overload and psychosomatic resistance that persist in an unprepared vessel even after the illusion of the doer has been seen through
       - Powerful action in the world: a distinct freedom, effectiveness, and grace in embodied life. Perfections (see below)
       - Liberation while living is not a single toggle switch, but stages (*Jivanmukti Viveka*, Vidyaranya, 14th c.)
-        - *Tattva-jnana* (direct insight that no separate doer exists) does not automatically dissolve impure *vasanas*
+        - *Tattva-jnana* (direct insight that no separate doer exists) does not automatically dissolve obscured *samskaras* and impure *vasanas*
         - Even after insight, living work with the vessel, its purification, proper diet, a supportive environment, etc. remain necessary
         - Confusion of levels
           - *Prarabdha-karma* — the body's already-launched destiny: the released arrow will reach its mark, practice cannot cancel it
@@ -658,8 +658,8 @@ markmap:
             - Old age
             - Financial ruin
             - Encountering rudeness
-          - Impure *vasanas* — the mind's automatic internal reaction to that *prarabdha*: not part of destiny, but uncleared debris that can be cleared
-            - Emotional reactivity
+          - Obscured *samskaras* and impure *vasanas* — not inevitable destiny, but uncleared debris that can be cleared (reactions to *prarabdha*, proactive cravings, and dormant seeds)
+            - Emotional
               - anger
               - anxiety
               - resentment
@@ -669,18 +669,18 @@ markmap:
             - Social
               - craving for recognition and status
               - dependence on others' opinions
-              - fear of judgment
+              - fear of judgment, etc.
             - Bodily
               - clinging to appearance and comfort
               - chasing sensory pleasures
-              - fear of illness and aging
+              - fear of illness, aging, etc.
             - Intellectual
               - need to be right
               - intellectual pride
               - obsession with concepts
               - addiction to endless study
-              - formalism / nitpicking
-        - Clearing impure *vasanas* removes noise and leaks of attention — opening the way to steady *samadhi* (and from there to *samyama* / perfections)
+              - formalism / nitpicking, etc.
+        - Clearing obscured *samskaras* and impure *vasanas* removes noise and leaks of attention — opening the way to steady *samadhi* (and from there to *samyama* / perfections)
         - Point of no return
           - *dharma-megha-samadhi* ("*samadhi* of the cloud of *dharma*", 4.29–4.30): a stage beyond initial insight (*tattva-jnana* / the *brahmavid* level), after which seeds are physically incapable of yielding a harvest (both *kleshas* and *karma* cease)
       - Living contrast of two masters
