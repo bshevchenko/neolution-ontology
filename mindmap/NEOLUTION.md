@@ -339,6 +339,11 @@ markmap:
     - Architecture of the cycle
       - Heaven (8 × 9 = 72, 5° step) and Earth (8 × 8 = 64, 5.625° step)
       - The gap (72 − 64 = 8): the 9th unmanifest axis; grid alignment every 45° as the engine of development
+    - Apparent calendar "seams" and Taleb's principle
+      - Indic *Adhika Masa* (where tradition and lived observation note distinct physiological and energetic shifts), phase repetition in Hebrew Adar II, or computing the 9 *grahas* on the Gregorian calendar (DD.MM.YYYY) appear from the outside like technical "crutches"
+      - Why this cannot be cheaply dismissed as "fooling the gullible": a local scam easily survives inside one closed group or on vague horoscopes, whereas sustaining a persistent consensus across independent practitioners and participants in different cultures and generations at global scale (from Western hermeticism to Indic tantra and Soviet schools) is orders of magnitude harder to fabricate
+      - Taleb's principle ("birds fly before aerodynamics textbooks are written"): lacking a finished theoretical mechanism does not invalidate an observed phenomenon — it only exposes the incompleteness of our model
+      - Under holomovement logic (see "Holographic Determinism of the Whole"), a historical time-grid is not separate from the cosmos — making these very "seams" the cleanest proving ground for open blind testing (see "Engineering audit of individual mechanics (R&D Front #2)")
     - Open structural hypothesis: whether an exact formal isomorphism underlies these independent architectures
   - The Ceiling of Biological Evolution
     - From the seed, nature unfolds cellular life
@@ -1208,6 +1213,9 @@ markmap:
     - You cannot build a healthy autonomous environment by populating it with minds running legacy, conflict-driven firmware
     - Ontological foundation — Neolution (see "Diagnosis" and "Mechanics of Liberation")
       - R&D Front #1 — scientific proof of the soul (*prana* as an organizing field; see "Diagnosis" → "Biophysical interface between soul and body")
+        - Where to strike (avoiding the "extended physics" trap)
+          - Finding another "fast wire" or quantum effect in the body is not enough — materialists will simply absorb it into extended physics
+          - Target the hard limits of local materialism: verifiable conscious perception during brain shutdown, and cells/tissues (Michael Levin's line) solving evolutionarily novel problems faster and cheaper than blind local search allows
         - Strategy: don't build labs from scratch — connect existing breakthrough teams and drive independent replications within a single framework
         - Where it leads
           - Collapse of 400 years of nihilistic materialism
@@ -1259,6 +1267,7 @@ markmap:
       - Method and verification strategy
         - Models are treated not as fortune-telling, but as testable schemas cross-checked against actual behavior
         - Open synthesis algorithm and blind testing on large datasets (`AstroDatabank`, chronobiology, open cohorts) with independent statisticians
+        - First rapid protocol with zero labs or budgets — a blind AI test of the core *varna* algorithm by birth date (directly on the Gregorian calendar, requiring no birth time) across thousands of anonymized 19th-century biographies controlled for season and climate; open-source code reproducible on any laptop
       - Personal-level output — a working map of the "spacesuit"
         - Shows where a person fights their own nature through self-coercion
         - Shows where their natural function and leverage lie
