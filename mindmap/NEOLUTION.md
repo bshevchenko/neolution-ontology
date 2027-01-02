@@ -1192,13 +1192,17 @@ markmap:
       - From fundamental science to rebuilding the world (1666)
         - After the Great Fire of London (1666), practitioners from this circle (Wren — appointed a King's Commissioner for Rebuilding London and, from 1669, Surveyor-General of the King's Works — and Hooke as City Surveyor) designed and led the capital's reconstruction
         - Limit: economics remained tied to royal appointments, and the Society itself soon hardened into status bureaucracy
+    - Overlooked detail: the 17th-century founders were not flat materialists
+      - Boyle (alchemy and theology), Royal Society co-founder Elias Ashmole (astrologer and Rosicrucian), Newton (the *Zohar* and a translation of the Hermetic *Emerald Tablet*)
+      - Robert Hooke's 1663 draft statutes: "not meddling with Divinity, Metaphysics, Moralls, Politicks" — a tactical quarantine after the English Civil War
+      - Later scientism turned this temporary boundary into ontological dogma, keeping their equations while excising the living subject
   - Synthesis of two historical lessons
     - East (Vidyaranya, see "Diagnosis")
       - Proved that non-duality is compatible with building and defending the material world
       - Limit: a centralized hierarchy dies when its apex falls
     - West (Invisible College, 1645)
       - Showed how a distributed network of practitioners can rewire a civilization without a throne or dean's office
-      - Limit: confined itself to external material objects
+      - Limit: institutionally confined itself to external material objects
     - Mission of Invisible College 2.0 — unite the science of consciousness with the science of matter, living education, and a harmonious, autonomous physical environment in a distributed network
   - Shift of the primary instrument and dissolution of the "credentialed scientist" caste
     - External instruments (microscopes, telescopes, supercomputers) are merely extensions of the single primary instrument of knowing: Consciousness
