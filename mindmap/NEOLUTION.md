@@ -340,7 +340,7 @@ markmap:
       - Heaven (8 × 9 = 72, 5° step) and Earth (8 × 8 = 64, 5.625° step)
       - The gap (72 − 64 = 8): the 9th unmanifest axis; grid alignment every 45° as the engine of development
     - Apparent calendar "seams" and Taleb's principle
-      - Indic *Adhika Masa* (where tradition and lived observation note distinct physiological and energetic shifts), phase repetition in Hebrew Adar II, or computing the 9 *grahas* on the Gregorian calendar (DD.MM.YYYY) appear from the outside like technical "crutches"
+      - Indic *Adhika Masa* (where tradition and lived observation note distinct physiological and energetic shifts), phase repetition in Hebrew Adar II, or computing the 9 *grahas* on the Gregorian calendar (DD.MM.YYYY) appear from the outside like technical "crutches" or outright arbitrary conventions
       - Why this cannot be cheaply dismissed as "fooling the gullible": a local scam easily survives inside one closed group or on vague horoscopes, whereas sustaining a persistent consensus across independent practitioners and participants in different cultures and generations at global scale (from Western hermeticism to Indic tantra and Soviet schools) is orders of magnitude harder to fabricate
       - Taleb's principle ("birds fly before aerodynamics textbooks are written"): lacking a finished theoretical mechanism does not invalidate an observed phenomenon — it only exposes the incompleteness of our model
       - Under holomovement logic (see "Holographic Determinism of the Whole"), a historical time-grid is not separate from the cosmos — making these very "seams" the cleanest proving ground for open blind testing (see "Engineering audit of individual mechanics (R&D Front #2)")
